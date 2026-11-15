@@ -69,12 +69,15 @@ function renderLangSwitch(lang, basePath) {
 
 function renderHeader(lang, basePath) {
   const t = UI[lang];
+  const callLabel = { fr: "Appeler", en: "Call us", ar: "اتصلوا بنا" }[lang];
   return `
     <header class="site-header">
       <a class="brand" href="${localizedPath("/", lang)}" aria-label="${t.nav.home}">
         <img src="/logo.png" alt="" class="brand-mark" loading="lazy" width="40" height="40" />
         <span>Gazon Tunisie</span>
       </a>
+
+      <a class="header-call" href="tel:${SITE.phoneE164}" aria-label="${callLabel} Gazon Tunisie"><span aria-hidden="true">☎</span> ${callLabel} <strong>${SITE.phoneDisplay}</strong></a>
 
       ${renderLangSwitch(lang, basePath)}
 

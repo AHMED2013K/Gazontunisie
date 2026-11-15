@@ -20,6 +20,9 @@
 .availability-badge.is-out-of-stock { color: #9b2424; background: #fff0f0; border: 1px solid #f0bcbc; }
 .premium-product-copy .availability-list { margin: 10px 0 12px; }
 .premium-product-copy .availability-badge { padding: 6px 8px; }
+.header-call { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; color: var(--forest); font-size: .76rem; font-weight: 800; text-decoration: none; white-space: nowrap; }
+.header-call span { color: #19713f; font-size: 1rem; }
+.page-hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
 
 * {
   box-sizing: border-box;
@@ -871,6 +874,9 @@ h3 { font-size: clamp(1.1rem, 1.8vw, 1.4rem); line-height: 1.1; font-weight: 800
 }
 
 @media (max-width: 760px) {
+  .header-call { order: 3; width: 100%; justify-content: center; margin: 8px 0 0; padding: 9px 12px; border: 1px solid #b8e4c7; border-radius: 10px; background: #e7f6ec; }
+  .page-hero-actions { align-items: stretch; flex-direction: column; }
+  .page-hero-actions .pill-button { width: 100%; }
   .section-shell { width: min(var(--v3-content), calc(100% - 36px)); }
   .site-header { width: calc(100% - 36px); min-height: 68px; }
   .brand { font-size: .9rem; }

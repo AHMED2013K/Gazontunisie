@@ -69,6 +69,10 @@ function renderContentPage(page) {
         <h1>${page.h1}</h1>
         <p class="hero-copy">${page.intro}</p>
         ${page.availability && page.availability.length ? renderAvailability(page.availability, lang) : ""}
+        <div class="page-hero-actions">
+          <a class="pill-button" href="tel:${SITE.phoneE164}">${{ fr: "Appeler maintenant", en: "Call now", ar: "اتصلوا الآن" }[lang]} · ${SITE.phoneDisplay}</a>
+          <a class="pill-button pill-button-ghost" href="${SITE.social.whatsapp}">${{ fr: "WhatsApp", en: "WhatsApp", ar: "واتساب" }[lang]}</a>
+        </div>
       </div>
       ${
         page.heroImage

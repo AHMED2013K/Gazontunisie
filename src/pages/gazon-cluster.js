@@ -123,8 +123,8 @@ function gazonCta(lang) {
 function pillarPage(lang) {
   const T = {
     fr: {
-      title: "Gazon Tunisie | Prix gazon naturel, pose et livraison en Tunisie",
-      metaDescription: "Gazon Tunisie : gazon naturel en rouleau à prix clair, livraison partout en Tunisie, conseils pour la pose et devis rapide selon votre surface.",
+      title: "Gazon naturel Tunisie : prix au m², livraison et devis",
+      metaDescription: "Gazon naturel en Tunisie : Paspalum ou gazon américain, prix au m², livraison et pose. Appelez Gazon Tunisie ou demandez votre devis WhatsApp.",
       eyebrow: "Gazon américain & Paspalum",
       h1: "Gazon Tunisie : gazon naturel en rouleau, prix, pose et livraison",
       intro: "Gazon Tunisie aide les particuliers et les professionnels à choisir le bon gazon naturel en Tunisie, à calculer le prix au m² et à obtenir un devis rapide avant toute commande. Nous livrons du gazon en rouleau dans toute la Tunisie avec des conseils clairs, un tarif transparent et un accompagnement avant la pose.",
@@ -370,8 +370,8 @@ function gazonEnRouleauPage(lang) {
 function gazonNaturelPage(lang) {
   const T = {
     fr: {
-      title: "Gazon naturel Tunisie | Prix, variétés et conseils de pose",
-      metaDescription: "Tout savoir sur le gazon naturel en Tunisie : variétés adaptées au climat, prix au m², préparation du sol, pose et livraison selon votre région.",
+      title: "Gazon naturel en Tunisie : prix au m², Paspalum ou américain",
+      metaDescription: "Gazon naturel en Tunisie : comparez Paspalum et gazon américain, consultez le prix au m², la pose et la livraison. Conseil par téléphone ou WhatsApp.",
       eyebrow: "Gazon naturel",
       h1: "Gazon naturel en Tunisie : variétés, prix et entretien",
       intro: "Le gazon naturel reste le choix privilégié pour créer un jardin plus beau, plus frais et plus agréable à vivre en Tunisie. Pour bien choisir, il faut tenir compte du climat, du type de sol, de la surface et du budget. Gazon Tunisie vous aide à comparer les solutions disponibles, à estimer le prix au m² et à préparer votre commande sereinement.",
@@ -464,8 +464,8 @@ function gazonNaturelPage(lang) {
 function acheterGazonPage(lang) {
   const T = {
     fr: {
-      title: "Acheter du gazon naturel en Tunisie | Gazon Tunisie",
-      metaDescription: "Acheter du gazon naturel en Tunisie : 15 ou 9 DT/m² selon la surface, livraison partout, commande simple par WhatsApp en 3 étapes.",
+      title: "Acheter du gazon naturel en Tunisie : prix et livraison",
+      metaDescription: "Achetez du gazon naturel en Tunisie : prix au m², livraison selon votre ville et commande par téléphone ou WhatsApp en 3 étapes.",
       eyebrow: "Commander",
       h1: "Acheter du gazon naturel en Tunisie avec Gazon Tunisie",
       intro: "Commander du gazon naturel en Tunisie n'a jamais été aussi simple : un prix clair au m², des frais de livraison annoncés avant confirmation et une commande finalisée directement par WhatsApp.",
