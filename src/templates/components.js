@@ -9,7 +9,7 @@ function renderCta({ heading, text, buttonLabel, whatsappMessage, secondary }) {
         <p>${text}</p>
       </div>
       <div class="content-cta-actions">
-        <a class="pill-button" href="${buildWhatsAppUrl(whatsappMessage)}" target="_blank" rel="noreferrer">${buttonLabel}</a>
+        <a class="pill-button" data-conversion="whatsapp-cta" href="${buildWhatsAppUrl(whatsappMessage)}" target="_blank" rel="noreferrer">${buttonLabel}</a>
         ${secondary ? `<a class="pill-button pill-button-ghost" href="${secondary.path}">${secondary.label}</a>` : ""}
       </div>
     </section>`;
@@ -98,7 +98,7 @@ function renderImageText({ h2, paragraphs, image, reverse, cta }) {
         ${paragraphs.map((p) => `<p>${p}</p>`).join("")}
         ${
           cta
-            ? `<a class="pill-button" href="${buildWhatsAppUrl(cta.whatsappMessage)}" target="_blank" rel="noreferrer">${cta.label}</a>`
+            ? `<a class="pill-button" data-conversion="whatsapp-cta" href="${buildWhatsAppUrl(cta.whatsappMessage)}" target="_blank" rel="noreferrer">${cta.label}</a>`
             : ""
         }
       </div>
@@ -157,12 +157,26 @@ function renderQuote({ h2, intro, config }) {
       <script type="application/json" data-quote-config>${JSON.stringify(config).replace(/</g, "\\u003c")}</script>
       <form class="quote-form" data-quote novalidate>
         <label class="quote-field">
+          <span>${config.labels.name}</span>
+          <input type="text" name="name" autocomplete="name" placeholder="${config.labels.namePlaceholder}" />
+        </label>
+        <label class="quote-field">
+          <span>${config.labels.phone}</span>
+          <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="${config.labels.phonePlaceholder}" />
+        </label>
+        <label class="quote-field">
           <span>${config.labels.surface}</span>
           <input type="number" name="surface" min="1" step="1" inputmode="numeric" placeholder="50" />
         </label>
         <label class="quote-field">
           <span>${config.labels.city}</span>
           <input type="text" name="city" autocomplete="address-level2" placeholder="${config.labels.cityPlaceholder}" />
+        </label>
+        <label class="quote-field">
+          <span>${config.labels.project}</span>
+          <select name="project">
+            ${config.labels.projects.map((project) => `<option value="${project}">${project}</option>`).join("")}
+          </select>
         </label>
         <label class="quote-field">
           <span>${config.labels.type}</span>
@@ -185,7 +199,7 @@ function renderQuote({ h2, intro, config }) {
         </label>
       </form>
       <div class="content-cta-actions">
-        <a class="pill-button" data-quote-cta href="${buildWhatsAppUrl(config.labels.fallbackMessage)}" target="_blank" rel="noreferrer">${config.labels.cta}</a>
+        <a class="pill-button" data-conversion="whatsapp-quote" data-quote-cta href="${buildWhatsAppUrl(config.labels.fallbackMessage)}" target="_blank" rel="noreferrer">${config.labels.cta}</a>
       </div>
       <p class="quote-note">${config.labels.note}</p>
     </section>`;

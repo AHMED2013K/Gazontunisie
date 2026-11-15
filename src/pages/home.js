@@ -431,7 +431,7 @@ function renderHome(lang) {
         <span class="premium-kicker">${t.kicker}</span>
         <h1>${t.title}</h1>
         <p>${t.intro}</p>
-        <div class="premium-actions"><a class="premium-button premium-button-primary" href="${wa}" target="_blank" rel="noreferrer">${t.primary}</a><a class="premium-button premium-button-light" href="tel:${SITE.phoneE164}">${{ fr: "Appeler maintenant", en: "Call now", ar: "اتصلوا الآن" }[lang]}</a><a class="premium-button premium-button-light" href="#solutions">${t.secondary}</a></div>
+        <div class="premium-actions"><a class="premium-button premium-button-primary" data-conversion="whatsapp-hero" href="${wa}" target="_blank" rel="noreferrer">${t.primary}</a><a class="premium-button premium-button-light" data-conversion="phone-call" href="tel:${SITE.phoneE164}">${{ fr: "Appeler maintenant", en: "Call now", ar: "اتصلوا الآن" }[lang]}</a><a class="premium-button premium-button-light" href="#solutions">${t.secondary}</a></div>
         <div class="premium-trust-line"><span>✓</span> ${t.trust[0]} <i></i><span>✓</span> ${t.trust[1]}</div>
       </div>
     </section>

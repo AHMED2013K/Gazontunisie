@@ -30,7 +30,11 @@
 
   function render() {
     var brut = form.elements.surface.value.trim();
+    var name = form.elements.name ? form.elements.name.value.trim() : "";
+    var phone = form.elements.phone ? form.elements.phone.value.trim() : "";
     var city = form.elements.city ? form.elements.city.value.trim() : "";
+    var projectSelect = form.elements.project;
+    var projectLabel = projectSelect ? projectSelect.options[projectSelect.selectedIndex].text : "";
     var epaisseur = form.elements.terre.value;
     var typeSelect = form.elements.type;
     var typeLabel = typeSelect.options[typeSelect.selectedIndex].text;
@@ -48,7 +52,10 @@
     ctaEl.href = waUrl(
       fill(epaisseur ? L.message : L.messageNoTerre, {
         surface: brut,
+        name: name || "à préciser",
+        phone: phone || "à préciser",
         city: city || "à préciser",
+        project: projectLabel || "à préciser",
         type: typeLabel,
         service: serviceLabel,
         terre: epaisseur

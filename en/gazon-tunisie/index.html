@@ -54,7 +54,7 @@
         <span>Gazon Tunisie</span>
       </a>
 
-      <a class="header-call" href="tel:+21658233020" aria-label="Call us Gazon Tunisie"><span aria-hidden="true">☎</span> Call us <strong>+216 58 233 020</strong></a>
+      <a class="header-call" data-conversion="phone-call" href="tel:+21658233020" aria-label="Call us Gazon Tunisie"><span aria-hidden="true">☎</span> Call us <strong>+216 58 233 020</strong></a>
 
       
     <nav class="lang-switch" aria-label="Change language">
@@ -133,8 +133,16 @@
     <section class="content-block quote-calc" id="devis">
       <h2>Request your quote in a few seconds</h2>
       <p>Tell us your area, your city and the lawn type you want. We will send you the price, the delivery cost and the right recommendation before any order.</p>
-      <script type="application/json" data-quote-config>{"lang":"en","whatsappNumber":"21658233020","types":[{"key":"americain","label":"American lawn"},{"key":"paspalum","label":"Paspalum lawn"}],"services":[{"key":"1","label":"Lawn with delivery only"},{"key":"2","label":"Lawn with delivery and installation"},{"key":"3","label":"Collect the lawn in Grombalia"}],"packs":[{"epaisseurCm":10,"label":"10 cm deep"},{"epaisseurCm":15,"label":"15 cm deep"},{"epaisseurCm":20,"label":"20 cm deep"}],"labels":{"surface":"Lawn area to cover (sqm)","city":"Delivery city","cityPlaceholder":"Ex. Tunis, Nabeul, Sousse","type":"Type of natural lawn","service":"Order option","terre":"Topsoil (depth)","terreNone":"No topsoil","cta":"Send my request on WhatsApp","note":"The price and delivery fees are confirmed on WhatsApp before you place your order.","fallbackMessage":"Hello Gazon Tunisie, I would like a quote for natural lawn. Here is my area: ","message":"Hello Gazon Tunisie, I would like a quote.\n• Natural lawn: {type}\n• Area: {surface} sqm\n• Delivery city: {city}\n• Selected option: {service}\n• Topsoil: {terre} cm\nCould you confirm the price and the delivery fees?","messageNoTerre":"Hello Gazon Tunisie, I would like a quote.\n• Natural lawn: {type}\n• Area: {surface} sqm\n• Delivery city: {city}\n• Selected option: {service}\nCould you confirm the price and the delivery fees?"}}</script>
+      <script type="application/json" data-quote-config>{"lang":"en","whatsappNumber":"21658233020","types":[{"key":"americain","label":"American lawn"},{"key":"paspalum","label":"Paspalum lawn"}],"services":[{"key":"1","label":"Lawn with delivery only"},{"key":"2","label":"Lawn with delivery and installation"},{"key":"3","label":"Collect the lawn in Grombalia"}],"packs":[{"epaisseurCm":10,"label":"10 cm deep"},{"epaisseurCm":15,"label":"15 cm deep"},{"epaisseurCm":20,"label":"20 cm deep"}],"labels":{"name":"Your name","namePlaceholder":"Ex. Mohamed Ben Ali","phone":"Your phone number","phonePlaceholder":"Ex. 58 233 020","surface":"Lawn area to cover (sqm)","city":"Delivery city","cityPlaceholder":"Ex. Tunis, Nabeul, Sousse","project":"Project type","projects":["Villa garden","Swimming pool","Hotel or business","Sports field","Other project"],"type":"Type of natural lawn","service":"Order option","terre":"Topsoil (depth)","terreNone":"No topsoil","cta":"Send my request on WhatsApp","note":"The price and delivery fees are confirmed on WhatsApp before you place your order.","fallbackMessage":"Hello Gazon Tunisie, I would like a quote for natural lawn. Here is my area: ","message":"Hello Gazon Tunisie, I would like a quote.\n• Name: {name}\n• Phone: {phone}\n• Natural lawn: {type}\n• Area: {surface} sqm\n• Delivery city: {city}\n• Project: {project}\n• Selected option: {service}\n• Topsoil: {terre} cm\nCould you confirm the price and the delivery fees?","messageNoTerre":"Hello Gazon Tunisie, I would like a quote.\n• Name: {name}\n• Phone: {phone}\n• Natural lawn: {type}\n• Area: {surface} sqm\n• Delivery city: {city}\n• Project: {project}\n• Selected option: {service}\nCould you confirm the price and the delivery fees?"}}</script>
       <form class="quote-form" data-quote novalidate>
+        <label class="quote-field">
+          <span>Your name</span>
+          <input type="text" name="name" autocomplete="name" placeholder="Ex. Mohamed Ben Ali" />
+        </label>
+        <label class="quote-field">
+          <span>Your phone number</span>
+          <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="Ex. 58 233 020" />
+        </label>
         <label class="quote-field">
           <span>Lawn area to cover (sqm)</span>
           <input type="number" name="surface" min="1" step="1" inputmode="numeric" placeholder="50" />
@@ -142,6 +150,12 @@
         <label class="quote-field">
           <span>Delivery city</span>
           <input type="text" name="city" autocomplete="address-level2" placeholder="Ex. Tunis, Nabeul, Sousse" />
+        </label>
+        <label class="quote-field">
+          <span>Project type</span>
+          <select name="project">
+            <option value="Villa garden">Villa garden</option><option value="Swimming pool">Swimming pool</option><option value="Hotel or business">Hotel or business</option><option value="Sports field">Sports field</option><option value="Other project">Other project</option>
+          </select>
         </label>
         <label class="quote-field">
           <span>Type of natural lawn</span>
@@ -164,7 +178,7 @@
         </label>
       </form>
       <div class="content-cta-actions">
-        <a class="pill-button" data-quote-cta href="https://wa.me/21658233020?text=Hello%20Gazon%20Tunisie%2C%20I%20would%20like%20a%20quote%20for%20natural%20lawn.%20Here%20is%20my%20area%3A" target="_blank" rel="noreferrer">Send my request on WhatsApp</a>
+        <a class="pill-button" data-conversion="whatsapp-quote" data-quote-cta href="https://wa.me/21658233020?text=Hello%20Gazon%20Tunisie%2C%20I%20would%20like%20a%20quote%20for%20natural%20lawn.%20Here%20is%20my%20area%3A" target="_blank" rel="noreferrer">Send my request on WhatsApp</a>
       </div>
       <p class="quote-note">The price and delivery fees are confirmed on WhatsApp before you place your order.</p>
     </section>
@@ -200,7 +214,7 @@
         <p>Sur devis sous 50 m² · à partir de 9 DT/m² dès 50 m², delivery quoted by address anywhere in Tunisia.</p>
       </div>
       <div class="content-cta-actions">
-        <a class="pill-button" href="https://wa.me/21658233020?text=Bonjour%20Gazon%20Tunisie%2C%20Hello%2C%20I%20would%20like%20to%20order%20natural%20rolled%20lawn.%20Here%20is%20the%20area%20to%20cover%3A" target="_blank" rel="noreferrer">Order on WhatsApp</a>
+        <a class="pill-button" data-conversion="whatsapp-cta" href="https://wa.me/21658233020?text=Bonjour%20Gazon%20Tunisie%2C%20Hello%2C%20I%20would%20like%20to%20order%20natural%20rolled%20lawn.%20Here%20is%20the%20area%20to%20cover%3A" target="_blank" rel="noreferrer">Order on WhatsApp</a>
         <a class="pill-button pill-button-ghost" href="/en/livraison/">See delivery zones</a>
       </div>
     </section>
@@ -298,7 +312,7 @@
             <span>Gazon Tunisie</span>
           </a>
           <p>Grombalia, Nabeul — American and Paspalum lawn sales with delivery across Tunisia</p>
-          <p><a href="tel:+21658233020">+216 58 233 020</a></p>
+          <p><a data-conversion="phone-call" href="tel:+21658233020">+216 58 233 020</a></p>
           <p><a href="mailto:contact@dcbag.net">contact@dcbag.net</a></p>
           <p>Every day, 8am - 7pm</p>
         </div>
@@ -354,7 +368,7 @@
       </div>
     </footer>
     
-    <a class="sticky-whatsapp" href="https://wa.me/21658233020?text=Hello%20Gazon%20Tunisie%2C%20I%20would%20like%20a%20quote%20for%20natural%20lawn.%20Could%20you%20help%20me%3F" target="_blank" rel="noreferrer" aria-label="WhatsApp Gazon Tunisie">
+    <a class="sticky-whatsapp" data-conversion="whatsapp-sticky" href="https://wa.me/21658233020?text=Hello%20Gazon%20Tunisie%2C%20I%20would%20like%20a%20quote%20for%20natural%20lawn.%20Could%20you%20help%20me%3F" target="_blank" rel="noreferrer" aria-label="WhatsApp Gazon Tunisie">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.7-1.4 1.3-2 1.4-.6.1-1.4.2-4.1-.9-3.4-1.4-5.6-4.9-5.8-5.1-.2-.2-1.4-1.9-1.4-3.5s.9-2.5 1.2-2.8c.3-.3.7-.4.9-.4h.7c.2 0 .5 0 .7.6l1 2.4c.1.3.1.5 0 .7l-.5.8c-.2.2-.3.4-.1.7.2.3.8 1.3 1.8 2.1 1.2 1.1 2.2 1.4 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.5-.3.8-.2l2.4 1.1c.3.2.6.3.7.5.1.1.1.8-.1 1.3Z" /></svg>
       <span>WhatsApp</span>
     </a>
