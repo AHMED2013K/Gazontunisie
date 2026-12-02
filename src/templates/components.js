@@ -9,8 +9,7 @@ function renderCta({ heading, text, buttonLabel, whatsappMessage, secondary }) {
         <p>${text}</p>
       </div>
       <div class="content-cta-actions">
-        <a class="pill-button" data-conversion="whatsapp-cta" href="${buildWhatsAppUrl(whatsappMessage)}" target="_blank" rel="noreferrer">${buttonLabel}</a>
-        ${secondary ? `<a class="pill-button pill-button-ghost" href="${secondary.path}">${secondary.label}</a>` : ""}
+        <a class="pill-button" data-conversion="whatsapp-cta" href="${buildWhatsAppUrl(whatsappMessage)}" target="_blank" rel="noreferrer">${buttonLabel}</a>${secondary ? `<a class="pill-button pill-button-ghost" href="${secondary.path}">${secondary.label}</a>` : ""}
       </div>
     </section>`;
 }
@@ -58,17 +57,11 @@ function renderFaq({ h2, items }) {
   return `
     <section class="content-block faq-block">
       <h2>${h2 || "Questions fréquentes"}</h2>
-      <div class="faq-list">
-        ${items
-          .map(
-            (item) => `
+      <div class="faq-list">${items.map((item) => `
           <details class="faq-item">
             <summary>${item.q}</summary>
             <p>${item.a}</p>
-          </details>`
-          )
-          .join("")}
-      </div>
+          </details>`).join("")}</div>
     </section>`;
 }
 
