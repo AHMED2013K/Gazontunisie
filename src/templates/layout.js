@@ -290,6 +290,7 @@ function renderPage({
     ${renderStickyWhatsApp(lang)}
 
     <script src="/nav.js?v=${SITE.assetVersion}" defer></script>
+    <script src="/conversion.js?v=${SITE.assetVersion}" defer></script>
     ${extraScripts}
   </body>
 </html>

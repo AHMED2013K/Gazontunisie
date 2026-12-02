@@ -4,7 +4,7 @@ const { renderSections, collectFaqItems, renderAvailability } = require("./compo
 const { faqPage, product: productSchema, service: serviceSchema } = require("./schema");
 const { localizedPath } = require("../data/i18n");
 const { UI } = require("../data/ui-strings");
-const { SITE } = require("../data/site");
+const { SITE, buildWhatsAppUrl } = require("../data/site");
 const { sizeAttrs } = require("../data/image-size");
 
 // Garde les pages SEO historiques cohérentes avec la grille tarifaire actuelle
@@ -70,8 +70,8 @@ function renderContentPage(page) {
         <p class="hero-copy">${page.intro}</p>
         ${page.availability && page.availability.length ? renderAvailability(page.availability, lang) : ""}
         <div class="page-hero-actions">
-          <a class="pill-button" href="tel:${SITE.phoneE164}">${{ fr: "Appeler maintenant", en: "Call now", ar: "اتصلوا الآن" }[lang]} · ${SITE.phoneDisplay}</a>
-          <a class="pill-button pill-button-ghost" href="${SITE.social.whatsapp}">${{ fr: "WhatsApp", en: "WhatsApp", ar: "واتساب" }[lang]}</a>
+          <a class="pill-button" data-conversion="phone-call" href="tel:${SITE.phoneE164}">${{ fr: "Appeler maintenant", en: "Call now", ar: "اتصلوا الآن" }[lang]} · ${SITE.phoneDisplay}</a>
+          <a class="pill-button pill-button-ghost" data-conversion="whatsapp-hero" href="${buildWhatsAppUrl({ fr: "Bonjour Gazon Tunisie, je souhaite un devis pour mon projet. Ma ville et ma surface sont : ", en: "Hello Gazon Tunisie, I would like a quote for my project. My city and area are: ", ar: "مرحباً Gazon Tunisie، أريد عرض سعر لمشروعي. مدينتي ومساحتي: " }[lang])}" target="_blank" rel="noreferrer">${{ fr: "WhatsApp", en: "WhatsApp", ar: "واتساب" }[lang]}</a>
         </div>
       </div>
       ${

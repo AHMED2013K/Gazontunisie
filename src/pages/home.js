@@ -416,6 +416,11 @@ const PREMIUM_HOME_TEXT = {
 
 function renderHome(lang) {
   const t = PREMIUM_HOME_TEXT[lang];
+  const answer = {
+    fr: { kicker: "Réponses rapides", title: "Les réponses recherchées avant de commander", cards: [["Quel gazon choisir en Tunisie ?", "Le Paspalum et le gazon américain se choisissent selon le soleil, le sol, l’arrosage, l’usage et la surface.", "/difference-paspalum-gazon-americain/"], ["Quel est le prix du gazon en Tunisie ?", "À partir de 9 DT/m² dès 50 m². Sous 50 m², le tarif est sur devis ; la livraison dépend de l’adresse.", "/blog/prix-gazon-tunisie-m2/"], ["Livrez-vous à Sfax, Sousse et Tunis ?", "Oui, la livraison est organisée selon la ville, la quantité et l’accès.", "/livraison/"], ["Comment recevoir un devis ?", "Envoyez votre ville, votre surface, le type de gazon et une photo du terrain par WhatsApp.", "/acheter-gazon/"]] },
+    en: { kicker: "Quick answers", title: "What people ask before ordering", cards: [["Which lawn should I choose in Tunisia?", "Choose between Paspalum and American lawn according to sunlight, soil, watering, use and area.", "/difference-paspalum-gazon-americain/"], ["What is the lawn price in Tunisia?", "From 9 DT/sqm from 50 sqm. Under 50 sqm, the rate is quoted; delivery depends on your address.", "/blog/prix-gazon-tunisie-m2/"], ["Do you deliver to Sfax, Sousse and Tunis?", "Yes, delivery is arranged according to city, quantity and access.", "/livraison/"], ["How can I get a quote?", "Send your city, area, lawn type and a photo of the land on WhatsApp.", "/acheter-gazon/"]] },
+    ar: { kicker: "إجابات سريعة", title: "أجوبة قبل طلب العشب", cards: [["أي عشب تختارون في تونس؟", "يُختار الباسبالوم أو العشب الأمريكي حسب الشمس والتربة والري والاستعمال والمساحة.", "/difference-paspalum-gazon-americain/"], ["ما هو سعر العشب في تونس؟", "ابتداءً من 9 دنانير/م² من 50 م². أقل من 50 م² حسب عرض السعر، والتوصيل حسب العنوان.", "/blog/prix-gazon-tunisie-m2/"], ["هل توصلون إلى صفاقس وسوسة وتونس؟", "نعم، ينظم التوصيل حسب المدينة والكمية وظروف الوصول.", "/livraison/"], ["كيف أحصل على عرض سعر؟", "أرسلوا المدينة والمساحة ونوع العشب وصورة الأرض عبر واتساب.", "/acheter-gazon/"]] }
+  }[lang];
   const p = (path) => localizedPath(path, lang);
   const project = {
     fr: { kicker: "Réalisation réelle", title: "Un chantier de gazon américain, avant et après.", text: "Une préparation de terrain, une pose en rouleaux et un résultat visible. Découvrez une réalisation photographiée par notre équipe.", before: "Avant la pose", after: "Après la pose" },
@@ -434,6 +439,11 @@ function renderHome(lang) {
         <div class="premium-actions"><a class="premium-button premium-button-primary" data-conversion="whatsapp-hero" href="${wa}" target="_blank" rel="noreferrer">${t.primary}</a><a class="premium-button premium-button-light" data-conversion="phone-call" href="tel:${SITE.phoneE164}">${{ fr: "Appeler maintenant", en: "Call now", ar: "اتصلوا الآن" }[lang]}</a><a class="premium-button premium-button-light" href="#solutions">${t.secondary}</a></div>
         <div class="premium-trust-line"><span>✓</span> ${t.trust[0]} <i></i><span>✓</span> ${t.trust[1]}</div>
       </div>
+    </section>
+
+    <section class="premium-order section-shell" aria-labelledby="quick-answers-title">
+      <div class="premium-heading"><span class="premium-kicker">${answer.kicker}</span><h2 id="quick-answers-title">${answer.title}</h2></div>
+      <div class="premium-order-grid">${answer.cards.map(([title, text, path], i) => `<a class="premium-order-card" href="${p(path)}"><span>0${i + 1}</span><h3>${title}</h3><p>${text}</p></a>`).join("")}</div>
     </section>
 
     <section class="premium-trust section-shell" aria-label="${t.productsKicker}">${t.trust.map((item, i) => `<div class="premium-trust-item"><span>0${i + 1}</span><strong>${item}</strong></div>`).join("")}</section>
