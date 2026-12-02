@@ -1,6 +1,7 @@
 const { renderContentPage } = require("../templates/page");
 const { plantesInterieur } = require("../data/produits");
 const { localizedPath } = require("../data/i18n");
+const { SITE } = require("../data/site");
 
 const HUB_TEXT = {
   fr: {
@@ -189,6 +190,11 @@ const CATEGORY_TEXT = {
 
 function categoryPage(key, basePath, lang) {
   const t = CATEGORY_TEXT[key][lang];
+  const product = key === "gazon"
+    ? { key: "gazon-naturel", name: SITE.products.gazon.name, price: SITE.products.gazon.priceFrom, currency: SITE.products.gazon.currency, unit: SITE.products.gazon.unit, description: t.intro, image: SITE.products.gazon.image }
+    : key === "palmiers"
+      ? { key: "palmier-decoratif", name: SITE.products.palmier.name, price: SITE.products.palmier.price, currency: SITE.products.palmier.currency, unit: SITE.products.palmier.unit, description: t.intro, image: SITE.products.palmier.image }
+      : undefined;
   return renderContentPage({
     basePath,
     lang,
@@ -197,6 +203,7 @@ function categoryPage(key, basePath, lang) {
     eyebrow: t.eyebrow,
     h1: t.h1,
     intro: t.intro,
+    product,
     breadcrumb: [
       { label: HUB_TEXT[lang].label, path: localizedPath("/produits/", lang) },
       { label: t.label, path: localizedPath(basePath, lang) },
@@ -580,6 +587,8 @@ function lightCategoryPage(key, lang) {
 
 function build(registerPage, lang) {
   registerPage(localizedPath("/produits/", lang), hubPage(lang));
+  registerPage(localizedPath("/produits/gazon/", lang), categoryPage("gazon", "/produits/gazon/", lang));
+  registerPage(localizedPath("/produits/palmiers/", lang), categoryPage("palmiers", "/produits/palmiers/", lang));
 }
 
 module.exports = { build };

@@ -4,7 +4,7 @@ const { SITE } = require("../data/site");
 const { sizeAttrs } = require("../data/image-size");
 const { localizedPath } = require("../data/i18n");
 const { buildWhatsAppUrl } = require("../data/site");
-const { faqPage } = require("../templates/schema");
+const { faqPage, product: productSchema } = require("../templates/schema");
 
 const HOME_TEXT = {
   fr: {
@@ -356,8 +356,8 @@ function renderLegacyHome(lang) {
 const PREMIUM_HOME_TEXT = {
   fr: {
     kicker: "Gazon naturel · Grombalia, Nabeul",
-    title: "Un gazon naturel. Un extérieur qui change tout.",
-    intro: "Gazon Paspalum et gazon américain en rouleau, avec accompagnement, livraison et pose selon votre projet en Tunisie.",
+    title: "Gazon Tunisie : gazon naturel en rouleau, prix, livraison et pose",
+    intro: "Gazon Paspalum et gazon américain en rouleau en Tunisie : prix à partir de 9 DT/m² dès 50 m², conseil, livraison et pose selon votre projet.",
     primary: "Demander un devis",
     secondary: "Découvrir nos solutions",
     trust: ["Gazon naturel", "Conseil professionnel", "Devis selon votre terrain", "Livraison selon disponibilité"],
@@ -392,8 +392,8 @@ const PREMIUM_HOME_TEXT = {
   },
   en: {
     kicker: "Natural lawn · Grombalia, Nabeul",
-    title: "Natural lawn. An outdoor space that changes everything.",
-    intro: "Paspalum and American rolled lawn, with guidance, delivery and installation according to your project in Tunisia.",
+    title: "Gazon Tunisie: natural rolled lawn, price, delivery and installation",
+    intro: "Paspalum and American rolled lawn in Tunisia: from 9 DT/sqm from 50 sqm, with advice, delivery and installation according to your project.",
     primary: "Request a quote",
     secondary: "Explore our solutions",
     trust: ["Natural lawn", "Professional advice", "Quote for your land", "Delivery by availability"],
@@ -417,9 +417,9 @@ const PREMIUM_HOME_TEXT = {
 function renderHome(lang) {
   const t = PREMIUM_HOME_TEXT[lang];
   const answer = {
-    fr: { kicker: "Réponses rapides", title: "Les réponses recherchées avant de commander", cards: [["Quel gazon choisir en Tunisie ?", "Le Paspalum et le gazon américain se choisissent selon le soleil, le sol, l’arrosage, l’usage et la surface.", "/difference-paspalum-gazon-americain/"], ["Quel est le prix du gazon en Tunisie ?", "À partir de 9 DT/m² dès 50 m². Sous 50 m², le tarif est sur devis ; la livraison dépend de l’adresse.", "/blog/prix-gazon-tunisie-m2/"], ["Livrez-vous à Sfax, Sousse et Tunis ?", "Oui, la livraison est organisée selon la ville, la quantité et l’accès.", "/livraison/"], ["Comment recevoir un devis ?", "Envoyez votre ville, votre surface, le type de gazon et une photo du terrain par WhatsApp.", "/acheter-gazon/"]] },
-    en: { kicker: "Quick answers", title: "What people ask before ordering", cards: [["Which lawn should I choose in Tunisia?", "Choose between Paspalum and American lawn according to sunlight, soil, watering, use and area.", "/difference-paspalum-gazon-americain/"], ["What is the lawn price in Tunisia?", "From 9 DT/sqm from 50 sqm. Under 50 sqm, the rate is quoted; delivery depends on your address.", "/blog/prix-gazon-tunisie-m2/"], ["Do you deliver to Sfax, Sousse and Tunis?", "Yes, delivery is arranged according to city, quantity and access.", "/livraison/"], ["How can I get a quote?", "Send your city, area, lawn type and a photo of the land on WhatsApp.", "/acheter-gazon/"]] },
-    ar: { kicker: "إجابات سريعة", title: "أجوبة قبل طلب العشب", cards: [["أي عشب تختارون في تونس؟", "يُختار الباسبالوم أو العشب الأمريكي حسب الشمس والتربة والري والاستعمال والمساحة.", "/difference-paspalum-gazon-americain/"], ["ما هو سعر العشب في تونس؟", "ابتداءً من 9 دنانير/م² من 50 م². أقل من 50 م² حسب عرض السعر، والتوصيل حسب العنوان.", "/blog/prix-gazon-tunisie-m2/"], ["هل توصلون إلى صفاقس وسوسة وتونس؟", "نعم، ينظم التوصيل حسب المدينة والكمية وظروف الوصول.", "/livraison/"], ["كيف أحصل على عرض سعر؟", "أرسلوا المدينة والمساحة ونوع العشب وصورة الأرض عبر واتساب.", "/acheter-gazon/"]] }
+    fr: { kicker: "Réponses rapides", title: "Les réponses recherchées avant de commander", cards: [["Quel gazon choisir en Tunisie ?", "Le Paspalum et le gazon américain se choisissent selon le soleil, le sol, l’arrosage, l’usage et la surface.", "/difference-paspalum-gazon-americain/"], ["Quel est le prix du gazon en Tunisie ?", "À partir de 9 DT/m² dès 50 m². Sous 50 m², le tarif est sur devis ; la livraison dépend de l’adresse.", "/blog/prix-gazon-tunisie-m2/"], ["Livrez-vous à Tunis, Grand Tunis et Nabeul ?", "Oui, la livraison est organisée selon la ville, la quantité et l’accès, depuis notre base de Grombalia.", "/livraison/"], ["Comment recevoir un devis ?", "Envoyez votre ville, votre surface, le type de gazon et une photo du terrain par WhatsApp.", "/acheter-gazon/"]] },
+    en: { kicker: "Quick answers", title: "What people ask before ordering", cards: [["Which lawn should I choose in Tunisia?", "Choose between Paspalum and American lawn according to sunlight, soil, watering, use and area.", "/difference-paspalum-gazon-americain/"], ["What is the lawn price in Tunisia?", "From 9 DT/sqm from 50 sqm. Under 50 sqm, the rate is quoted; delivery depends on your address.", "/blog/prix-gazon-tunisie-m2/"], ["Do you deliver to Tunis, Greater Tunis and Nabeul?", "Yes, delivery is arranged from our Grombalia base according to city, quantity and access.", "/livraison/"], ["How can I get a quote?", "Send your city, area, lawn type and a photo of the land on WhatsApp.", "/acheter-gazon/"]] },
+    ar: { kicker: "إجابات سريعة", title: "أجوبة قبل طلب العشب", cards: [["أي عشب تختارون في تونس؟", "يُختار الباسبالوم أو العشب الأمريكي حسب الشمس والتربة والري والاستعمال والمساحة.", "/difference-paspalum-gazon-americain/"], ["ما هو سعر العشب في تونس؟", "ابتداءً من 9 دنانير/م² من 50 م². أقل من 50 م² حسب عرض السعر، والتوصيل حسب العنوان.", "/blog/prix-gazon-tunisie-m2/"], ["هل توصلون إلى تونس الكبرى ونابل؟", "نعم، ينظم التوصيل من قاعدتنا في قرمبالية حسب المدينة والكمية وظروف الوصول.", "/livraison/"], ["كيف أحصل على عرض سعر؟", "أرسلوا المدينة والمساحة ونوع العشب وصورة الأرض عبر واتساب.", "/acheter-gazon/"]] }
   }[lang];
   const p = (path) => localizedPath(path, lang);
   const project = {
@@ -473,7 +473,11 @@ function renderHome(lang) {
     title: HOME_TEXT[lang].title,
     description: HOME_TEXT[lang].description,
     bodyHtml,
-    jsonLd: [faqPage(t.faq.map(([q, a]) => ({ q, a })))],
+    jsonLd: [
+      faqPage(t.faq.map(([q, a]) => ({ q, a }))),
+      productSchema({ key: "gazon-naturel", name: SITE.products.gazon.name, price: SITE.products.gazon.priceFrom, currency: SITE.products.gazon.currency, unit: SITE.products.gazon.unit, description: t.intro, image: SITE.products.gazon.image, path: p("/gazon-tunisie/") }),
+      productSchema({ key: "palmier-decoratif", name: SITE.products.palmier.name, price: SITE.products.palmier.price, currency: SITE.products.palmier.currency, unit: SITE.products.palmier.unit, description: t.products.find((item) => item[4] === "palmier")?.[1] || "Decorative palm tree in Tunisia", image: SITE.products.palmier.image, path: p("/palmier-tunisie/") }),
+    ],
   });
 }
 
