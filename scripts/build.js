@@ -29,6 +29,14 @@ function cleanLegacyProductPages() {
   });
 }
 
+function cleanRemovedSeoRoutes() {
+  // Pages locales retirées de la stratégie commerciale : elles ne doivent pas
+  // rester publiées après une régénération du site.
+  ["gazon-sfax", "en/gazon-sfax", "ar/gazon-sfax"].forEach((relativeDir) => {
+    fs.rmSync(path.join(ROOT, relativeDir), { recursive: true, force: true });
+  });
+}
+
 function registerPage(routePath, html) {
   const dir = routePath === "/" ? ROOT : path.join(ROOT, routePath);
   fs.mkdirSync(dir, { recursive: true });
@@ -160,6 +168,7 @@ function buildForLanguage(lang) {
 
 function build() {
   cleanLegacyProductPages();
+  cleanRemovedSeoRoutes();
   LANGUAGE_LIST.forEach((lang) => buildForLanguage(lang.code));
 
   build404();

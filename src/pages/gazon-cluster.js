@@ -15,7 +15,7 @@ function relatedCluster(lang) {
         ["Gazon Grand Tunis", "/gazon-grand-tunis/", "Livraison rapide dans le Grand Tunis"],
         ["Gazon Nabeul", "/gazon-nabeul/", "Livraison rapide depuis notre dépôt de Nabeul"],
         ["Gazon Tunis", "/gazon-tunis/", "Gazon naturel et devis pour Tunis"],
-        ["Gazon Sfax", "/gazon-sfax/", "Gazon naturel livré à Sfax sur devis"],
+        ["Gazon Grombalia", "/gazon-grombalia/", "Notre base à Grombalia, dans le gouvernorat de Nabeul"],
         ["Palmier décoratif", "/palmier-tunisie/", "Notre autre produit phare, 500 DT/m"],
         ["Toutes les zones de livraison", "/livraison/", "Sousse, Monastir, Sfax, Bizerte, Gabès, Hammamet..."],
       ],
@@ -30,7 +30,7 @@ function relatedCluster(lang) {
         ["Lawn Greater Tunis", "/gazon-grand-tunis/", "Fast delivery in Greater Tunis"],
         ["Lawn Nabeul", "/gazon-nabeul/", "Fast delivery from our Nabeul depot"],
         ["Lawn Tunis", "/gazon-tunis/", "Natural lawn and quote for Tunis"],
-        ["Lawn Sfax", "/gazon-sfax/", "Natural lawn delivered to Sfax on quote"],
+        ["Lawn Grombalia", "/gazon-grombalia/", "Our base in Grombalia, Nabeul governorate"],
         ["Decorative palm tree", "/palmier-tunisie/", "Our other flagship product, 500 DT/m"],
         ["All delivery zones", "/livraison/", "Sousse, Monastir, Sfax, Bizerte, Gabes, Hammamet..."],
       ],
@@ -45,7 +45,7 @@ function relatedCluster(lang) {
         ["عشب تونس الكبرى", "/gazon-grand-tunis/", "توصيل سريع في تونس الكبرى"],
         ["عشب نابل", "/gazon-nabeul/", "توصيل سريع من مستودعنا بنابل"],
         ["عشب تونس", "/gazon-tunis/", "عشب طبيعي وعرض سعر لتونس"],
-        ["عشب صفاقس", "/gazon-sfax/", "عشب طبيعي يُوصّل إلى صفاقس حسب الطلب"],
+        ["عشب قرمبالية", "/gazon-grombalia/", "قاعدتنا في قرمبالية بولاية نابل"],
         ["نخيل زينة", "/palmier-tunisie/", "منتجنا الرئيسي الآخر، 500 دينار/م"],
         ["كل مناطق التوصيل", "/livraison/", "سوسة، المنستير، صفاقس، بنزرت، قابس، الحمامات..."],
       ],
@@ -745,21 +745,22 @@ function cityGazonPage(city, lang) {
       en: ["Natural lawn in Tunis | Price, delivery and installation", "Buy natural lawn in Tunis", "Gazon Tunisie supplies Paspalum and American lawn in Tunis and Greater Tunis. Send your area, address and a photo of the land to receive a tailored quote.", "Tunis, Bardo, El Menzah, La Soukra, La Marsa and nearby areas"],
       ar: ["عشب طبيعي في تونس | السعر والتوصيل والتركيب", "شراء العشب الطبيعي في تونس", "توفر Gazon Tunisie عشب الباسبالوم والعشب الأمريكي في تونس وتونس الكبرى. أرسلوا المساحة والعنوان وصورة الأرض للحصول على عرض سعر مناسب.", "تونس، باردو، المنزه، سكرة، المرسى والمناطق المجاورة"],
     },
-    sfax: {
-      fr: ["Gazon Sfax | Prix, livraison et pose de gazon naturel", "Acheter du gazon naturel à Sfax", "Gazon Tunisie livre du gazon Paspalum et du gazon américain à Sfax sur devis. Donnez-nous votre surface, votre quartier et une photo du terrain pour vérifier la solution et le coût de transport.", "Sfax, Sakiet Ezzit, Sakiet Eddaïer, Chihia et les environs"],
-      en: ["Natural lawn in Sfax | Price, delivery and installation", "Buy natural lawn in Sfax", "Gazon Tunisie delivers Paspalum and American lawn to Sfax on quote. Send your area, neighbourhood and a photo of the land so we can check the solution and transport cost.", "Sfax, Sakiet Ezzit, Sakiet Eddaïer, Chihia and nearby areas"],
-      ar: ["عشب طبيعي في صفاقس | السعر والتوصيل والتركيب", "شراء العشب الطبيعي في صفاقس", "توصل Gazon Tunisie عشب الباسبالوم والعشب الأمريكي إلى صفاقس حسب عرض السعر. أرسلوا المساحة والحي وصورة الأرض للتحقق من الحل وتكلفة النقل.", "صفاقس، ساقية الزيت، ساقية الداير، الشيحية والمناطق المجاورة"],
+    grombalia: {
+      fr: ["Gazon Grombalia | Vente, prix et livraison de gazon naturel", "Acheter du gazon naturel à Grombalia", "Gazon Tunisie est basé à Grombalia, dans le gouvernorat de Nabeul. Nous proposons du gazon Paspalum et du gazon américain, avec retrait sur place ou livraison selon votre adresse.", "Grombalia, Soliman, Menzel Bouzelfa, Nabeul, Hammamet et le gouvernorat de Nabeul"],
+      en: ["Natural lawn in Grombalia | Price, collection and delivery", "Buy natural lawn in Grombalia", "Gazon Tunisie is based in Grombalia, Nabeul governorate. We offer Paspalum and American lawn, with collection on site or delivery according to your address.", "Grombalia, Soliman, Menzel Bouzelfa, Nabeul, Hammamet and Nabeul governorate"],
+      ar: ["عشب طبيعي في قرمبالية | السعر والاستلام والتوصيل", "شراء العشب الطبيعي في قرمبالية", "توجد Gazon Tunisie في قرمبالية بولاية نابل. نوفر عشب الباسبالوم والعشب الأمريكي مع إمكانية الاستلام من الموقع أو التوصيل حسب عنوانكم.", "قرمبالية، سليمان، منزل بوزلفة، نابل، الحمامات وولاية نابل"],
     },
   }[city][lang];
   const [title, h1, intro, area] = content;
   const basePath = `/gazon-${city}/`;
   const isAr = lang === "ar";
   const isEn = lang === "en";
+  const cityName = city === "grombalia" ? (isAr ? "قرمبالية" : "Grombalia") : isAr ? "تونس" : "Tunis";
   const faq = isEn
-    ? [[`What is the natural lawn price in ${city === "sfax" ? "Sfax" : "Tunis"}?`, "Lawn starts from 9 DT/sqm from 50 sqm. Under 50 sqm, the price is quoted. Delivery depends on the address and quantity."], ["Do you deliver lawn to this city?", "Yes. We arrange delivery according to quantity, exact address and access conditions."], ["Which lawn should I choose?", "Paspalum and American lawn should be compared according to sunlight, soil, watering, use and the desired finish."]]
+    ? [[`What is the natural lawn price in ${cityName}?`, "Lawn starts from 9 DT/sqm from 50 sqm. Under 50 sqm, the price is quoted. Delivery depends on the address and quantity."], ["Do you deliver lawn to this city?", "Yes. We arrange delivery according to quantity, exact address and access conditions."], ["Which lawn should I choose?", "Paspalum and American lawn should be compared according to sunlight, soil, watering, use and the desired finish."]]
     : isAr
-      ? [[`ما هو سعر العشب الطبيعي في ${city === "sfax" ? "صفاقس" : "تونس"}؟`, "يبدأ السعر من 9 دنانير/م² من 50 م². أقل من 50 م² حسب عرض السعر. يعتمد التوصيل على العنوان والكمية."], ["هل توصلون العشب إلى هذه المدينة؟", "نعم. ننظم التوصيل حسب الكمية والعنوان الدقيق وظروف الوصول."], ["أي عشب أختار؟", "تتم مقارنة الباسبالوم والعشب الأمريكي حسب الشمس والتربة والري والاستعمال والمظهر المطلوب."]]
-      : [[`Quel est le prix du gazon naturel à ${city === "sfax" ? "Sfax" : "Tunis"} ?`, "Le gazon est à partir de 9 DT/m² dès 50 m². Sous 50 m², le prix est sur devis. La livraison dépend de l’adresse et de la quantité."], ["Livrez-vous le gazon dans cette ville ?", "Oui. Nous organisons la livraison selon la quantité, l’adresse exacte et les conditions d’accès."], ["Quel gazon choisir ?", "Le Paspalum et le gazon américain se comparent selon le soleil, le sol, l’arrosage, l’usage et le rendu souhaité."]];
+      ? [[`ما هو سعر العشب الطبيعي في ${cityName}؟`, "يبدأ السعر من 9 دنانير/م² من 50 م². أقل من 50 م² حسب عرض السعر. يعتمد التوصيل على العنوان والكمية."], ["هل توصلون العشب إلى هذه المدينة؟", "نعم. ننظم التوصيل حسب الكمية والعنوان الدقيق وظروف الوصول."], ["أي عشب أختار؟", "تتم مقارنة الباسبالوم والعشب الأمريكي حسب الشمس والتربة والري والاستعمال والمظهر المطلوب."]]
+      : [[`Quel est le prix du gazon naturel à ${cityName} ?`, "Le gazon est à partir de 9 DT/m² dès 50 m². Sous 50 m², le prix est sur devis. La livraison dépend de l’adresse et de la quantité."], ["Livrez-vous le gazon dans cette ville ?", "Oui. Nous organisons la livraison selon la quantité, l’adresse exacte et les conditions d’accès."], ["Quel gazon choisir ?", "Le Paspalum et le gazon américain se comparent selon le soleil, le sol, l’arrosage, l’usage et le rendu souhaité."]];
   return renderContentPage({
     basePath, lang, title: `${title} | Gazon Tunisie`, metaDescription: intro,
     eyebrow: isEn ? "Natural lawn delivery area" : isAr ? "منطقة توصيل العشب" : "Zone de livraison de gazon",
@@ -787,7 +788,7 @@ function build(registerPage, lang) {
   registerPage(localizedPath("/gazon-grand-tunis/", lang), gazonGrandTunisPage(lang));
   registerPage(localizedPath("/gazon-nabeul/", lang), gazonNabeulPage(lang));
   registerPage(localizedPath("/gazon-tunis/", lang), cityGazonPage("tunis", lang));
-  registerPage(localizedPath("/gazon-sfax/", lang), cityGazonPage("sfax", lang));
+  registerPage(localizedPath("/gazon-grombalia/", lang), cityGazonPage("grombalia", lang));
 }
 
 module.exports = { build };
