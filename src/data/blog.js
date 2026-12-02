@@ -1065,4 +1065,7 @@ const articles = [
   },
 ];
 
+const { careGuides } = require("./care-guides");
+articles.push(...careGuides);
+
 module.exports = { categories, articles };
