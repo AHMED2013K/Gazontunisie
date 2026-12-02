@@ -14,6 +14,8 @@ function relatedCluster(lang) {
         ["Acheter du gazon", "/acheter-gazon/", "Comment commander en 3 étapes"],
         ["Gazon Grand Tunis", "/gazon-grand-tunis/", "Livraison rapide dans le Grand Tunis"],
         ["Gazon Nabeul", "/gazon-nabeul/", "Livraison rapide depuis notre dépôt de Nabeul"],
+        ["Gazon Tunis", "/gazon-tunis/", "Gazon naturel et devis pour Tunis"],
+        ["Gazon Sfax", "/gazon-sfax/", "Gazon naturel livré à Sfax sur devis"],
         ["Palmier décoratif", "/palmier-tunisie/", "Notre autre produit phare, 500 DT/m"],
         ["Toutes les zones de livraison", "/livraison/", "Sousse, Monastir, Sfax, Bizerte, Gabès, Hammamet..."],
       ],
@@ -27,6 +29,8 @@ function relatedCluster(lang) {
         ["Buy lawn", "/acheter-gazon/", "How to order in 3 steps"],
         ["Lawn Greater Tunis", "/gazon-grand-tunis/", "Fast delivery in Greater Tunis"],
         ["Lawn Nabeul", "/gazon-nabeul/", "Fast delivery from our Nabeul depot"],
+        ["Lawn Tunis", "/gazon-tunis/", "Natural lawn and quote for Tunis"],
+        ["Lawn Sfax", "/gazon-sfax/", "Natural lawn delivered to Sfax on quote"],
         ["Decorative palm tree", "/palmier-tunisie/", "Our other flagship product, 500 DT/m"],
         ["All delivery zones", "/livraison/", "Sousse, Monastir, Sfax, Bizerte, Gabes, Hammamet..."],
       ],
@@ -40,6 +44,8 @@ function relatedCluster(lang) {
         ["شراء العشب", "/acheter-gazon/", "كيفية الطلب في 3 خطوات"],
         ["عشب تونس الكبرى", "/gazon-grand-tunis/", "توصيل سريع في تونس الكبرى"],
         ["عشب نابل", "/gazon-nabeul/", "توصيل سريع من مستودعنا بنابل"],
+        ["عشب تونس", "/gazon-tunis/", "عشب طبيعي وعرض سعر لتونس"],
+        ["عشب صفاقس", "/gazon-sfax/", "عشب طبيعي يُوصّل إلى صفاقس حسب الطلب"],
         ["نخيل زينة", "/palmier-tunisie/", "منتجنا الرئيسي الآخر، 500 دينار/م"],
         ["كل مناطق التوصيل", "/livraison/", "سوسة، المنستير، صفاقس، بنزرت، قابس، الحمامات..."],
       ],
@@ -732,6 +738,44 @@ function comparisonPage(kind, lang) {
   return renderContentPage({ basePath, lang, title: t.title, metaDescription: `${t.intro} ${t.price}`, eyebrow: t.eyebrow, h1: t.h1, intro: t.intro, heroImage: { src: heroImage, alt: t.h1 }, breadcrumb: [{ label: t.eyebrow, path: localizedPath(basePath, lang) }], sections: [{ type: "text", h2: t.h2, paragraphs: [t.body, t.price] }, { type: "cta", ...gazonCta(lang) }, { type: "faq", h2: "Questions fréquentes", items: [{ q: lang === "en" ? "What is the exact price in Tunisia?" : lang === "ar" ? "ما هو السعر الدقيق في تونس؟" : "Quel est le prix exact en Tunisie ?", a: t.price }, { q: "La livraison est-elle gratuite ?", a: "Non. La livraison est sur devis selon l’adresse, la quantité et les conditions d’accès." }, { q: "Comment demander le prix exact ?", a: "Envoyez votre ville, votre surface et le type de gazon sur WhatsApp en commençant par Bonjour Gazon Tunisie." }] }] });
 }
 
+function cityGazonPage(city, lang) {
+  const content = {
+    tunis: {
+      fr: ["Gazon Tunis | Prix, livraison et pose de gazon naturel", "Acheter du gazon naturel à Tunis", "Gazon Tunisie fournit du gazon Paspalum et du gazon américain à Tunis et dans le Grand Tunis. Envoyez votre surface, votre adresse et une photo du terrain pour recevoir un devis adapté.", "Tunis, Le Bardo, El Menzah, La Soukra, La Marsa et les environs"],
+      en: ["Natural lawn in Tunis | Price, delivery and installation", "Buy natural lawn in Tunis", "Gazon Tunisie supplies Paspalum and American lawn in Tunis and Greater Tunis. Send your area, address and a photo of the land to receive a tailored quote.", "Tunis, Bardo, El Menzah, La Soukra, La Marsa and nearby areas"],
+      ar: ["عشب طبيعي في تونس | السعر والتوصيل والتركيب", "شراء العشب الطبيعي في تونس", "توفر Gazon Tunisie عشب الباسبالوم والعشب الأمريكي في تونس وتونس الكبرى. أرسلوا المساحة والعنوان وصورة الأرض للحصول على عرض سعر مناسب.", "تونس، باردو، المنزه، سكرة، المرسى والمناطق المجاورة"],
+    },
+    sfax: {
+      fr: ["Gazon Sfax | Prix, livraison et pose de gazon naturel", "Acheter du gazon naturel à Sfax", "Gazon Tunisie livre du gazon Paspalum et du gazon américain à Sfax sur devis. Donnez-nous votre surface, votre quartier et une photo du terrain pour vérifier la solution et le coût de transport.", "Sfax, Sakiet Ezzit, Sakiet Eddaïer, Chihia et les environs"],
+      en: ["Natural lawn in Sfax | Price, delivery and installation", "Buy natural lawn in Sfax", "Gazon Tunisie delivers Paspalum and American lawn to Sfax on quote. Send your area, neighbourhood and a photo of the land so we can check the solution and transport cost.", "Sfax, Sakiet Ezzit, Sakiet Eddaïer, Chihia and nearby areas"],
+      ar: ["عشب طبيعي في صفاقس | السعر والتوصيل والتركيب", "شراء العشب الطبيعي في صفاقس", "توصل Gazon Tunisie عشب الباسبالوم والعشب الأمريكي إلى صفاقس حسب عرض السعر. أرسلوا المساحة والحي وصورة الأرض للتحقق من الحل وتكلفة النقل.", "صفاقس، ساقية الزيت، ساقية الداير، الشيحية والمناطق المجاورة"],
+    },
+  }[city][lang];
+  const [title, h1, intro, area] = content;
+  const basePath = `/gazon-${city}/`;
+  const isAr = lang === "ar";
+  const isEn = lang === "en";
+  const faq = isEn
+    ? [[`What is the natural lawn price in ${city === "sfax" ? "Sfax" : "Tunis"}?`, "Lawn starts from 9 DT/sqm from 50 sqm. Under 50 sqm, the price is quoted. Delivery depends on the address and quantity."], ["Do you deliver lawn to this city?", "Yes. We arrange delivery according to quantity, exact address and access conditions."], ["Which lawn should I choose?", "Paspalum and American lawn should be compared according to sunlight, soil, watering, use and the desired finish."]]
+    : isAr
+      ? [[`ما هو سعر العشب الطبيعي في ${city === "sfax" ? "صفاقس" : "تونس"}؟`, "يبدأ السعر من 9 دنانير/م² من 50 م². أقل من 50 م² حسب عرض السعر. يعتمد التوصيل على العنوان والكمية."], ["هل توصلون العشب إلى هذه المدينة؟", "نعم. ننظم التوصيل حسب الكمية والعنوان الدقيق وظروف الوصول."], ["أي عشب أختار؟", "تتم مقارنة الباسبالوم والعشب الأمريكي حسب الشمس والتربة والري والاستعمال والمظهر المطلوب."]]
+      : [[`Quel est le prix du gazon naturel à ${city === "sfax" ? "Sfax" : "Tunis"} ?`, "Le gazon est à partir de 9 DT/m² dès 50 m². Sous 50 m², le prix est sur devis. La livraison dépend de l’adresse et de la quantité."], ["Livrez-vous le gazon dans cette ville ?", "Oui. Nous organisons la livraison selon la quantité, l’adresse exacte et les conditions d’accès."], ["Quel gazon choisir ?", "Le Paspalum et le gazon américain se comparent selon le soleil, le sol, l’arrosage, l’usage et le rendu souhaité."]];
+  return renderContentPage({
+    basePath, lang, title: `${title} | Gazon Tunisie`, metaDescription: intro,
+    eyebrow: isEn ? "Natural lawn delivery area" : isAr ? "منطقة توصيل العشب" : "Zone de livraison de gazon",
+    h1, intro, heroImage: { src: city === "sfax" ? "/chantier-americain-after.jpeg" : "/paspalum-04.jpeg", alt: h1 },
+    breadcrumb: [{ label: isEn ? "Lawn Tunisia" : isAr ? "عشب تونس" : "Gazon Tunisie", path: localizedPath("/gazon-tunisie/", lang) }, { label: h1, path: localizedPath(basePath, lang) }],
+    product: { key: `gazon-${city}`, name: SITE.products.gazon.name, price: SITE.products.gazon.priceFrom, currency: SITE.products.gazon.currency, unit: SITE.products.gazon.unit, description: intro, image: SITE.products.gazon.image },
+    sections: [
+      { type: "text", h2: isEn ? "Natural lawn delivery in this area" : isAr ? "توصيل العشب الطبيعي في هذه المنطقة" : "Livraison de gazon naturel dans cette zone", paragraphs: [intro, `${isEn ? "We serve" : isAr ? "نخدم" : "Nous livrons"} ${area}. ${isEn ? "The delivery price is confirmed according to the exact address, quantity and access." : isAr ? "تُؤكد مصاريف التوصيل حسب العنوان الدقيق والكمية وظروف الوصول." : "Les frais de livraison sont confirmés selon l’adresse exacte, la quantité et les conditions d’accès."}`] },
+      { type: "list", h2: isEn ? "What to send for a quote" : isAr ? "ما الذي ترسلونه للحصول على عرض سعر؟" : "Les informations à envoyer pour un devis", items: isEn ? ["Your exact city and address", "The surface to cover in sqm", "A photo of the soil or current garden", "Your preference: Paspalum, American lawn or advice"] : isAr ? ["المدينة والعنوان الدقيق", "المساحة المطلوب تغطيتها بالمتر المربع", "صورة للتربة أو الحديقة الحالية", "اختياركم: باسبالوم أو عشب أمريكي أو طلب نصيحة"] : ["Votre ville et votre adresse précise", "La surface à couvrir en m²", "Une photo du sol ou du jardin actuel", "Votre préférence : Paspalum, gazon américain ou conseil"] },
+      { type: "cta", heading: isEn ? "Request your lawn quote" : isAr ? "اطلبوا عرض سعر العشب" : "Demandez votre devis de gazon", text: intro, buttonLabel: isEn ? "Get a quote on WhatsApp" : isAr ? "اطلبوا العرض عبر واتساب" : "Recevoir un devis sur WhatsApp", whatsappMessage: `${isEn ? "Hello" : isAr ? "مرحباً" : "Bonjour"} Gazon Tunisie, ${isEn ? "I would like a lawn quote for" : isAr ? "أريد عرض سعر للعشب في" : "je souhaite un devis de gazon pour"} ${city}.` },
+      { type: "faq", h2: isEn ? "Frequently asked questions" : isAr ? "أسئلة شائعة" : "Questions fréquentes", items: faq.map(([q, a]) => ({ q, a })) },
+      { type: "related", ...relatedCluster(lang) },
+    ],
+  });
+}
+
 function build(registerPage, lang) {
   registerPage(localizedPath("/gazon-paspalum/", lang), comparisonPage("paspalum", lang));
   registerPage(localizedPath("/gazon-americain/", lang), comparisonPage("americain", lang));
@@ -742,6 +786,8 @@ function build(registerPage, lang) {
   registerPage(localizedPath("/acheter-gazon/", lang), acheterGazonPage(lang));
   registerPage(localizedPath("/gazon-grand-tunis/", lang), gazonGrandTunisPage(lang));
   registerPage(localizedPath("/gazon-nabeul/", lang), gazonNabeulPage(lang));
+  registerPage(localizedPath("/gazon-tunis/", lang), cityGazonPage("tunis", lang));
+  registerPage(localizedPath("/gazon-sfax/", lang), cityGazonPage("sfax", lang));
 }
 
 module.exports = { build };
