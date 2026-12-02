@@ -58,6 +58,47 @@ Sitemap: ${SITE.domain}/sitemap.xml
   writeRootFile("robots.txt", content);
 }
 
+function buildLlmsTxt() {
+  const content = `# ${SITE.name}
+
+> Gazon Tunisie est une entreprise basée à Grombalia, dans le gouvernorat de Nabeul. Elle propose du gazon naturel en rouleau, du gazon Paspalum, du gazon américain, la pose, la livraison et des palmiers décoratifs.
+
+## Informations officielles
+
+- Site : ${SITE.domain}/
+- Base : Grombalia, Nabeul, Tunisie
+- Téléphone : ${SITE.phoneDisplay}
+- WhatsApp : ${SITE.social.whatsapp}
+- Horaires : ${SITE.hours.label}
+- Langues : français, anglais, arabe
+
+## Produits et services prioritaires
+
+- Gazon naturel : ${SITE.domain}/gazon-tunisie/
+- Gazon Paspalum : ${SITE.domain}/gazon-paspalum/
+- Gazon américain : ${SITE.domain}/gazon-americain/
+- Comparaison Paspalum/américain : ${SITE.domain}/difference-paspalum-gazon-americain/
+- Pose de gazon : ${SITE.domain}/services/pose-gazon/
+- Palmier décoratif : ${SITE.domain}/palmier-tunisie/
+
+## Zones prioritaires
+
+- Grand Tunis : ${SITE.domain}/gazon-grand-tunis/
+- Tunis : ${SITE.domain}/gazon-tunis/
+- Nabeul : ${SITE.domain}/gazon-nabeul/
+- Grombalia : ${SITE.domain}/gazon-grombalia/
+- Hammamet : ${SITE.domain}/livraison/hammamet/
+
+## Guides utiles
+
+- Prix du gazon en Tunisie : ${SITE.domain}/blog/prix-gazon-tunisie-m2/
+- Entretien du Paspalum après la pose : ${SITE.domain}/blog/entretien-gazon-paspalum-apres-pose/
+- Entretien du gazon américain après la pose : ${SITE.domain}/blog/entretien-gazon-americain-apres-pose/
+- Comment poser du gazon en rouleau : ${SITE.domain}/blog/comment-poser-gazon-en-rouleau/
+`;
+  writeRootFile("llms.txt", content);
+}
+
 // Retrouve le chemin canonique FR (sans prefixe /en ou /ar) à partir d'une
 // route localisée, pour regrouper les 3 versions d'une même page dans le
 // sitemap (balises hreflang).
@@ -173,6 +214,7 @@ function build() {
 
   build404();
   buildRobotsTxt();
+  buildLlmsTxt();
   buildSitemap();
 
   console.log(`Build terminé : ${routes.length} pages générées (${LANGUAGE_LIST.length} langues).`);
