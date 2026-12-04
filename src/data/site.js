@@ -100,6 +100,11 @@ const SITE = {
       deliveryNote: "Livraison calculée selon votre adresse, communiquée avant confirmation de commande.",
       image: "/palmier-classique.jpeg",
     },
+    arbresDecoration: {
+      strelitzia: { name: "Strelitzia Augusta", priceFrom: 250, currency: "TND" },
+      olivierBonsai: { name: "Olivier bonsaï", priceFrom: 4000, currency: "TND" },
+      quoteNote: "Frais de livraison et main-d'œuvre calculés à part selon l'emplacement, sur devis.",
+    },
     // Proposée uniquement en complément d'une commande de gazon.
     terreVegetale: {
       name: "Terre végétale en complément du gazon",

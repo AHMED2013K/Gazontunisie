@@ -15,6 +15,7 @@ const HUB_TEXT = {
       ["Gazon Paspalum", "À partir de 9 DT/m² dès 50 m². Sous 50 m² : sur devis.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
       ["Gazon américain", "Une solution naturelle à comparer selon votre terrain.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
       ["Palmier", "500 DT/m, sur devis avec prix de livraison.", "/palmier-tunisie/", "/palmier-classique.jpeg"],
+      ["Arbres de décoration", "Strelitzia Augusta dès 250 TND et olivier bonsaï dès 4 000 TND, sur devis.", "/produits/arbres/", "/palmier-classique.jpeg"],
     ],
     relatedH2: "Nos pages les plus demandées",
     related: [
@@ -35,6 +36,7 @@ const HUB_TEXT = {
       ["Paspalum lawn", "From 9 DT/sqm from 50 sqm. Under 50 sqm: quoted.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
       ["American lawn", "A natural solution to compare according to your land.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
       ["Palm tree", "500 DT/m, quoted with delivery price.", "/palmier-tunisie/", "/palmier-classique.jpeg"],
+      ["Decorative trees", "Strelitzia Augusta from 250 TND and bonsai olive tree from 4,000 TND, quoted.", "/produits/arbres/", "/palmier-classique.jpeg"],
     ],
     relatedH2: "Our most requested pages",
     related: [
@@ -55,6 +57,7 @@ const HUB_TEXT = {
       ["عشب باسبالوم", "ابتداءً من 9 دينار/م² من 50 م². أقل من ذلك: عرض سعر.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
       ["عشب أمريكي", "حل طبيعي تتم مقارنته حسب أرضكم.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
       ["نخلة", "500 دينار/م، مع عرض سعر ومصاريف التوصيل.", "/palmier-tunisie/", "/palmier-classique.jpeg"],
+      ["أشجار زينة", "ستريليتزيا أوغوستا ابتداءً من 250 دينار وزيتون بونساي ابتداءً من 4000 دينار، حسب العرض.", "/produits/arbres/", "/palmier-classique.jpeg"],
     ],
     relatedH2: "أكثر صفحاتنا طلباً",
     related: [
@@ -376,49 +379,52 @@ function engraisPage(lang) {
 const LIGHT_CATEGORY_TEXT = {
   arbres: {
     fr: {
-      title: "Arbres d'ornement | Gazon Tunisie",
-      metaDescription: "Arbres d'ornement Gazon Tunisie pour structurer, ombrager ou délimiter votre jardin en Tunisie. Variétés et prix sur demande via WhatsApp.",
-      eyebrow: "Catégorie",
-      h1: "Arbres d'ornement",
-      intro: "Au-delà du gazon et des palmiers, notre catalogue comprend aussi des arbres d'ornement pour structurer un jardin, créer de l'ombre ou marquer une allée.",
-      label: "Arbres",
-      heroImage: "/arbre-du-voyageur.jpeg",
-      listH2: "Pourquoi ajouter un arbre d'ornement à votre jardin ?",
-      list: ["Créer de l'ombre naturelle sur une terrasse ou un coin détente", "Structurer visuellement un grand jardin ou une allée", "Délimiter une propriété ou marquer une entrée", "Apporter du volume et de la verdure sur la durée"],
-      ctaHeading: "Découvrez les variétés disponibles",
-      ctaText: "Contactez-nous par WhatsApp pour connaître les arbres actuellement disponibles et leur prix selon la variété et la taille.",
-      ctaButton: "Demander les variétés disponibles",
-      ctaMessage: "Bonjour, je souhaite des informations sur les arbres d'ornement disponibles chez Gazon Tunisie.",
+      title: "Arbres de décoration | Gazon Tunisie",
+      metaDescription: "Strelitzia Augusta et olivier bonsaï en Tunisie : prix à partir de 250 TND et 4 000 TND, livraison et main-d'œuvre sur devis.",
+      eyebrow: "Arbres de décoration",
+      h1: "Arbres de décoration",
+      intro: "Découvrez nos arbres de décoration. Les prix sont indiqués à partir de ; les frais de livraison et la main-d'œuvre sont calculés séparément selon l'emplacement, sur devis.",
+      label: "Arbres de décoration",
+      heroImage: null,
+      table: { h2: "Nos arbres de décoration", headers: ["Produit", "Prix à partir de", "Livraison et main-d'œuvre"], rows: [["Strelitzia Augusta", "250 TND", "Calculées à part selon l'emplacement, sur devis"], ["Olivier bonsaï", "4 000 TND", "Calculées à part selon l'emplacement, sur devis"]] },
+      listH2: "Nos prix de départ",
+      list: ["Strelitzia Augusta : à partir de 250 TND", "Olivier bonsaï : à partir de 4 000 TND", "Frais de livraison calculés à part", "Main-d'œuvre calculée à part selon l'emplacement"],
+      ctaHeading: "Demandez votre devis via WhatsApp",
+      ctaText: "Envoyez votre ville, une photo de l'emplacement et le produit souhaité pour recevoir un devis adapté.",
+      ctaButton: "Demander un devis via WhatsApp",
+      ctaMessage: "Bonjour Gazon Tunisie, je souhaite un devis pour un Strelitzia Augusta ou un olivier bonsaï. Ma ville et l'emplacement sont : ",
     },
     en: {
       title: "Ornamental Trees | Gazon Tunisie",
       metaDescription: "Gazon Tunisie ornamental trees to structure, shade or border your garden in Tunisia. Varieties and prices on request via WhatsApp.",
       eyebrow: "Category",
       h1: "Ornamental trees",
-      intro: "Beyond lawn and palm trees, our catalog also includes ornamental trees to structure a garden, create shade or mark a driveway.",
+      intro: "Our decorative trees enhance your garden, terrace or entrance. Prices are starting prices; delivery and labour are calculated separately according to the location and quoted before confirmation.",
       label: "Trees",
-      heroImage: "/arbre-du-voyageur.jpeg",
-      listH2: "Why add an ornamental tree to your garden?",
-      list: ["Create natural shade on a terrace or relaxation area", "Visually structure a large garden or driveway", "Mark the boundary of a property or an entrance", "Add volume and greenery over time"],
-      ctaHeading: "Discover the available varieties",
-      ctaText: "Contact us on WhatsApp to find out which trees are currently available and their price by variety and size.",
-      ctaButton: "Ask about available varieties",
-      ctaMessage: "Hello, I would like information about the ornamental trees available at Gazon Tunisie.",
+      heroImage: null,
+      table: { h2: "Our decorative trees", headers: ["Product", "From", "Delivery and labour"], rows: [["Strelitzia Augusta", "250 TND", "Calculated separately according to location, quoted"], ["Bonsai olive tree", "4,000 TND", "Calculated separately according to location, quoted"]] },
+      listH2: "Our starting prices",
+      list: ["Strelitzia Augusta: from 250 TND", "Bonsai olive tree: from 4,000 TND", "Delivery fees calculated separately", "Labour calculated separately according to location"],
+      ctaHeading: "Request your quote via WhatsApp",
+      ctaText: "Send us your city, a photo of the location and the product you want to receive a tailored quote.",
+      ctaButton: "Request a quote via WhatsApp",
+      ctaMessage: "Hello Gazon Tunisie, I would like a quote for a Strelitzia Augusta or bonsai olive tree. My city and location are: ",
     },
     ar: {
       title: "أشجار الزينة | Gazon Tunisie",
       metaDescription: "أشجار زينة من Gazon Tunisie لهيكلة أو تظليل أو تحديد حديقتكم في تونس. الأصناف والأسعار عند الطلب عبر واتساب.",
       eyebrow: "الفئة",
       h1: "أشجار الزينة",
-      intro: "إلى جانب العشب والنخيل، يضم كتالوجنا أيضاً أشجار زينة لهيكلة الحديقة أو خلق الظل أو تمييز ممر.",
+      intro: "اكتشفوا أشجار الزينة لحديقتكم أو تراسكم أو مدخل منزلكم. الأسعار ابتدائية، وتُحتسب مصاريف التوصيل والعمل بشكل منفصل حسب الموقع وعبر عرض سعر.",
       label: "الأشجار",
-      heroImage: "/arbre-du-voyageur.jpeg",
-      listH2: "لماذا تضيفون شجرة زينة إلى حديقتكم؟",
-      list: ["خلق ظل طبيعي على تراس أو ركن استرخاء", "هيكلة بصرية لحديقة كبيرة أو ممر", "تحديد ملكية أو تمييز مدخل", "إضافة حجم وخضرة مع الوقت"],
-      ctaHeading: "اكتشفوا الأصناف المتوفرة",
-      ctaText: "تواصلوا معنا عبر واتساب لمعرفة الأشجار المتوفرة حالياً وسعرها حسب الصنف والحجم.",
-      ctaButton: "اطلبوا معرفة الأصناف المتوفرة",
-      ctaMessage: "مرحباً، أود معلومات حول أشجار الزينة المتوفرة لدى Gazon Tunisie.",
+      heroImage: null,
+      table: { h2: "أشجار الزينة", headers: ["المنتج", "السعر ابتداءً من", "التوصيل والعمل"], rows: [["ستريليتزيا أوغوستا", "250 دينار", "تُحتسب منفصلة حسب الموقع، حسب العرض"], ["زيتون بونساي", "4000 دينار", "تُحتسب منفصلة حسب الموقع، حسب العرض"]] },
+      listH2: "أسعارنا الابتدائية",
+      list: ["ستريليتزيا أوغوستا: ابتداءً من 250 دينار", "زيتون بونساي: ابتداءً من 4000 دينار", "مصاريف التوصيل تُحتسب بشكل منفصل", "العمل يُحتسب بشكل منفصل حسب الموقع"],
+      ctaHeading: "اطلبوا عرض السعر عبر واتساب",
+      ctaText: "أرسلوا مدينتكم وصورة المكان والمنتج المطلوب للحصول على عرض سعر مناسب.",
+      ctaButton: "اطلبوا عرض سعر عبر واتساب",
+      ctaMessage: "مرحباً Gazon Tunisie، أريد عرض سعر لستريليتزيا أوغوستا أو زيتون بونساي. مدينتي وموقع التركيب: ",
     },
   },
   arbustes: {
@@ -587,6 +593,7 @@ function lightCategoryPage(key, lang) {
       { label: t.label, path: localizedPath(basePath, lang) },
     ],
     sections: [
+      ...(t.table ? [{ type: "table", h2: t.table.h2, headers: t.table.headers, rows: t.table.rows }] : []),
       { type: "list", h2: t.listH2, items: t.list },
       {
         type: "cta",
@@ -604,6 +611,7 @@ function build(registerPage, lang) {
   registerPage(localizedPath("/produits/", lang), hubPage(lang));
   registerPage(localizedPath("/produits/gazon/", lang), categoryPage("gazon", "/produits/gazon/", lang));
   registerPage(localizedPath("/produits/palmiers/", lang), categoryPage("palmiers", "/produits/palmiers/", lang));
+  registerPage(localizedPath("/produits/arbres/", lang), lightCategoryPage("arbres", lang));
 }
 
 module.exports = { build };

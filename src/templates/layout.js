@@ -71,20 +71,20 @@ function renderHeader(lang, basePath) {
   const t = UI[lang];
   const callLabel = { fr: "Appeler", en: "Call us", ar: "اتصلوا بنا" }[lang];
   return `
-    <header class="site-header">
+    <header class="site-header header-modern">
       <a class="brand" href="${localizedPath("/", lang)}" aria-label="${t.nav.home}">
         <img src="/logo.png" alt="" class="brand-mark" loading="lazy" width="40" height="40" />
         <span>Gazon Tunisie</span>
       </a>
 
-      <a class="header-call" data-conversion="phone-call" href="tel:${SITE.phoneE164}" aria-label="${callLabel} Gazon Tunisie"><span aria-hidden="true">☎</span> ${callLabel} <strong>${SITE.phoneDisplay}</strong></a>
-
-      ${renderLangSwitch(lang, basePath)}
-
-      <button class="nav-toggle" type="button" aria-label="${t.navToggleLabel}" aria-expanded="false">
-        <span></span>
-        <span></span>
-      </button>
+      <div class="header-actions">
+        <a class="header-call" data-conversion="phone-call" href="tel:${SITE.phoneE164}" aria-label="${callLabel} Gazon Tunisie"><span aria-hidden="true">☎</span> <span class="header-call-label">${callLabel}</span> <strong>${SITE.phoneDisplay}</strong></a>
+        ${renderLangSwitch(lang, basePath)}
+        <button class="nav-toggle" type="button" aria-label="${t.navToggleLabel}" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
 
       <nav class="main-nav" aria-label="${t.nav.home}">
         ${getNav(lang).map(renderNavItem).join("")}
