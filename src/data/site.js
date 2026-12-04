@@ -113,6 +113,22 @@ const SITE = {
       unit: "m³",
       image: "/gazon.jpg",
     },
+    marbreBlanc: {
+      name: "Grain de marbre blanc",
+      priceOnRequest: true,
+      currency: "TND",
+      unit: "projet",
+      quoteOnlyWithProject: true,
+      image: null,
+    },
+    compost: {
+      name: "Compost",
+      priceOnRequest: true,
+      currency: "TND",
+      unit: "projet",
+      quoteOnlyWithProject: true,
+      image: null,
+    },
   },
 
   inventory: {
@@ -123,6 +139,8 @@ const SITE = {
     palmier: { available: true, fr: "Palmier", en: "Palm tree", ar: "نخيل" },
     strelitzia: { available: true, fr: "Strelitzia Augusta", en: "Strelitzia Augusta", ar: "ستريليتزيا أوغوستا" },
     olivierBonsai: { available: true, fr: "Olivier bonsaï", en: "Bonsai olive tree", ar: "زيتون بونساي" },
+    marbreBlanc: { available: true, fr: "Grain de marbre blanc", en: "White marble chips", ar: "حبيبات الرخام الأبيض" },
+    compost: { available: true, fr: "Compost", en: "Compost", ar: "سماد عضوي" },
   },
 
   credit: {

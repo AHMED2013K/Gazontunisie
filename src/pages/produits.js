@@ -12,11 +12,13 @@ const HUB_TEXT = {
     h1: "Nos produits",
     intro: "Gazon Tunisie propose du gazon Paspalum, du gazon américain, des palmiers décoratifs, une Strelitzia Augusta et des oliviers bonsaï. Demandez votre devis sur WhatsApp avec votre besoin et votre adresse.",
     cards: [
-      ["Gazon Paspalum", "À partir de 9.9 DT/m² dès 50 m². Sous 50 m² : sur devis.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
-      ["Gazon américain", "À partir de 9.9 DT/m² dès 50 m², au même tarif que le Paspalum.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
-      ["Palmier", "500 DT/m, sur devis avec prix de livraison.", "/palmier-tunisie/", "/palmier-classique.jpeg"],
-      ["Strelitzia Augusta", "À partir de 250 TND, selon disponibilité et emplacement.", "/produits/arbres/", "/strelitzia-augusta.jpeg", "strelitzia"],
-      ["Olivier bonsaï", "À partir de 4 000 TND, selon disponibilité et emplacement.", "/produits/arbres/", "/olivier-bonsai.jpeg", "olivierBonsai"],
+      ["Gazon Paspalum", "À partir de 9.9 DT/m² dès 50 m². Sous 50 m² : sur devis.", "/gazon-paspalum/", "/paspalum-04.jpeg", "paspalum"],
+      ["Gazon américain", "À partir de 9.9 DT/m² dès 50 m², au même tarif que le Paspalum.", "/gazon-americain/", "/chantier-americain-after.jpeg", "americain"],
+      ["Palmier", "500 DT/m, sur devis avec prix de livraison.", "/palmier-tunisie/", "/palmier-classique.jpeg", "palmier"],
+      ["Strelitzia Augusta", "À partir de 250 TND, selon disponibilité et emplacement.", "/produits/strelitzia-augusta/", "/strelitzia-augusta.jpeg", "strelitzia"],
+      ["Olivier bonsaï", "À partir de 4 000 TND, selon disponibilité et emplacement.", "/produits/olivier-bonsai/", "/olivier-bonsai.jpeg", "olivierBonsai"],
+      ["Grain de marbre blanc", "Vendu uniquement avec un chantier Gazon Tunisie. Prix sur devis.", "/produits/", null, "marbreBlanc"],
+      ["Compost", "Vendu uniquement avec un chantier Gazon Tunisie. Prix sur devis.", "/produits/", null, "compost"],
     ],
     relatedH2: "Nos pages les plus demandées",
     related: [
@@ -36,11 +38,13 @@ const HUB_TEXT = {
     h1: "Our products",
     intro: "Gazon Tunisie offers Paspalum lawn, American lawn, decorative palms, Strelitzia Augusta and bonsai olive trees. Request your WhatsApp quote with your needs and address.",
     cards: [
-      ["Paspalum lawn", "From 9.9 DT/sqm from 50 sqm. Under 50 sqm: quoted.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
-      ["American lawn", "From 9.9 DT/sqm from 50 sqm, at the same rate as Paspalum.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
-      ["Palm tree", "500 DT/m, quoted with delivery price.", "/palmier-tunisie/", "/palmier-classique.jpeg"],
-      ["Strelitzia Augusta", "From 250 TND, subject to availability and location.", "/produits/arbres/", "/strelitzia-augusta.jpeg", "strelitzia"],
-      ["Bonsai olive tree", "From 4,000 TND, subject to availability and location.", "/produits/arbres/", "/olivier-bonsai.jpeg", "olivierBonsai"],
+      ["Paspalum lawn", "From 9.9 DT/sqm from 50 sqm. Under 50 sqm: quoted.", "/gazon-paspalum/", "/paspalum-04.jpeg", "paspalum"],
+      ["American lawn", "From 9.9 DT/sqm from 50 sqm, at the same rate as Paspalum.", "/gazon-americain/", "/chantier-americain-after.jpeg", "americain"],
+      ["Palm tree", "500 DT/m, quoted with delivery price.", "/palmier-tunisie/", "/palmier-classique.jpeg", "palmier"],
+      ["Strelitzia Augusta", "From 250 TND, subject to availability and location.", "/produits/strelitzia-augusta/", "/strelitzia-augusta.jpeg", "strelitzia"],
+      ["Bonsai olive tree", "From 4,000 TND, subject to availability and location.", "/produits/olivier-bonsai/", "/olivier-bonsai.jpeg", "olivierBonsai"],
+      ["White marble chips", "Sold only with a Gazon Tunisie project. Price by quote.", "/produits/", null, "marbreBlanc"],
+      ["Compost", "Sold only with a Gazon Tunisie project. Price by quote.", "/produits/", null, "compost"],
     ],
     relatedH2: "Our most requested pages",
     related: [
@@ -62,9 +66,11 @@ const HUB_TEXT = {
     cards: [
       ["عشب باسبالوم", "ابتداءً من 9.9 دينار/م² من 50 م². أقل من ذلك: عرض سعر.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
       ["عشب أمريكي", "ابتداءً من 9.9 دينار/م² من 50 م²، بنفس سعر الباسبالوم.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
-      ["نخلة", "500 دينار/م، مع عرض سعر ومصاريف التوصيل.", "/palmier-tunisie/", "/palmier-classique.jpeg"],
-      ["ستريليتزيا أوغوستا", "ابتداءً من 250 دينار، حسب التوفر والموقع.", "/produits/arbres/", "/strelitzia-augusta.jpeg", "strelitzia"],
-      ["زيتون بونساي", "ابتداءً من 4000 دينار، حسب التوفر والموقع.", "/produits/arbres/", "/olivier-bonsai.jpeg", "olivierBonsai"],
+      ["نخلة", "500 دينار/م، مع عرض سعر ومصاريف التوصيل.", "/palmier-tunisie/", "/palmier-classique.jpeg", "palmier"],
+      ["ستريليتزيا أوغوستا", "ابتداءً من 250 دينار، حسب التوفر والموقع.", "/produits/strelitzia-augusta/", "/strelitzia-augusta.jpeg", "strelitzia"],
+      ["زيتون بونساي", "ابتداءً من 4000 دينار، حسب التوفر والموقع.", "/produits/olivier-bonsai/", "/olivier-bonsai.jpeg", "olivierBonsai"],
+      ["حبيبات الرخام الأبيض", "تباع فقط ضمن ورشة مع Gazon Tunisie. السعر حسب العرض.", "/produits/", null, "marbreBlanc"],
+      ["سماد عضوي", "يباع فقط ضمن ورشة مع Gazon Tunisie. السعر حسب العرض.", "/produits/", null, "compost"],
     ],
     relatedH2: "أكثر صفحاتنا طلباً",
     related: [
@@ -88,7 +94,7 @@ function hubPage(lang) {
     eyebrow: t.eyebrow,
     h1: t.h1,
     intro: t.intro,
-    availability: ["paspalum", "americain", "terre", "palmier", "strelitzia", "olivierBonsai"],
+    availability: ["paspalum", "americain", "terre", "palmier", "strelitzia", "olivierBonsai", "marbreBlanc", "compost"],
     breadcrumb: [{ label: t.label, path: localizedPath("/produits/", lang) }],
     sections: [
       {
@@ -587,6 +593,40 @@ const LIGHT_CATEGORY_TEXT = {
   },
 };
 
+const PLANT_PAGE_TEXT = {
+  strelitzia: {
+    fr: { title: "Strelitzia Augusta en Tunisie | Prix et disponibilité", meta: "Strelitzia Augusta en Tunisie : photos réelles, prix à partir de 250 TND, disponibilité et devis pour jardin ou terrasse.", eyebrow: "Plante décorative", h1: "Strelitzia Augusta : une plante architecturale pour votre extérieur", intro: "Découvrez notre Strelitzia Augusta en stock, avec photos réelles. Le prix commence à 250 TND ; livraison et installation sont calculées selon votre chantier.", gallery: "Photos réelles de Strelitzia Augusta", bodyH2: "Pourquoi choisir une Strelitzia Augusta ?", body: ["Ses grandes feuilles donnent immédiatement une présence tropicale et structurée à un jardin, une terrasse ou l'entrée d'une villa.", "Envoyez votre ville, une photo de l'emplacement et la quantité souhaitée : nous confirmons la disponibilité, le transport et l'installation selon votre projet."], price: "À partir de 250 TND · livraison et main-d'œuvre sur devis", cta: "Bonjour Gazon Tunisie, je suis intéressé par une Strelitzia Augusta. Ma ville et mon emplacement sont : ", faq: [["La Strelitzia Augusta est-elle disponible ?", "Oui, elle est indiquée comme disponible, avec une mise à jour du stock au 03/12/2026."], ["Quel est le prix ?", "Le prix commence à 250 TND. La livraison et la main-d'œuvre dépendent de l'emplacement et du chantier."]] },
+    en: { title: "Strelitzia Augusta in Tunisia | Price and availability", meta: "Strelitzia Augusta in Tunisia: real photos, from 250 TND, availability and quote for gardens or terraces.", eyebrow: "Decorative plant", h1: "Strelitzia Augusta: an architectural plant for your outdoor space", intro: "Discover our Strelitzia Augusta with real photos. Prices start at 250 TND; delivery and installation depend on your project.", gallery: "Real Strelitzia Augusta photos", bodyH2: "Why choose Strelitzia Augusta?", body: ["Its large leaves bring a tropical, structured presence to a garden, terrace or villa entrance.", "Send your city, a photo of the location and the quantity you need: we confirm availability, transport and installation for your project."], price: "From 250 TND · delivery and labour quoted", cta: "Hello Gazon Tunisie, I am interested in Strelitzia Augusta. My city and location are: ", faq: [["Is Strelitzia Augusta available?", "Yes, it is marked available, with stock updated on 03/12/2026."], ["What is the price?", "Prices start at 250 TND. Delivery and labour depend on the location and project."]] },
+    ar: { title: "ستريليتزيا أوغوستا في تونس | السعر والتوفر", meta: "ستريليتزيا أوغوستا في تونس: صور حقيقية، ابتداءً من 250 دينار، التوفر وعرض السعر للحدائق والتراسات.", eyebrow: "نبتة زينة", h1: "ستريليتزيا أوغوستا: نبتة مميزة لمساحتكم الخارجية", intro: "اكتشفوا ستريليتزيا أوغوستا المتوفرة لدينا مع صور حقيقية. يبدأ السعر من 250 دينار، ويُحتسب التوصيل والتركيب حسب مشروعكم.", gallery: "صور حقيقية لستريليتزيا أوغوستا", bodyH2: "لماذا تختارون ستريليتزيا أوغوستا؟", body: ["تمنح أوراقها الكبيرة الحديقة أو التراس أو مدخل الفيلا حضوراً استوائياً ومنظماً.", "أرسلوا مدينتكم وصورة المكان والكمية المطلوبة لنؤكد التوفر والنقل والتركيب حسب مشروعكم."], price: "ابتداءً من 250 دينار · التوصيل والعمل حسب العرض", cta: "مرحباً Gazon Tunisie، أنا مهتم بستريليتزيا أوغوستا. مدينتي وموقعي: ", faq: [["هل ستريليتزيا أوغوستا متوفرة؟", "نعم، تظهر كمنتج متوفر، وآخر تحديث للمخزون هو 03/12/2026."], ["ما هو السعر؟", "يبدأ السعر من 250 دينار. يعتمد التوصيل والعمل على الموقع والمشروع."]] },
+  },
+  olivier: {
+    fr: { title: "Olivier bonsaï en Tunisie | Pièces disponibles et devis", meta: "Olivier bonsaï en Tunisie : pièces décoratives, photos, numéros d'articles et devis à partir de 4 000 TND.", eyebrow: "Arbre décoratif", h1: "Olivier bonsaï : choisissez votre pièce", intro: "Chaque olivier bonsaï est une pièce unique. Consultez la photo et indiquez son numéro dans votre message WhatsApp pour demander sa disponibilité.", gallery: "Oliviers bonsaï disponibles", bodyH2: "Un olivier bonsaï unique pour votre projet", body: ["La forme du tronc, la ramification et la taille donnent à chaque pièce son caractère. Le prix commence à 4 000 TND.", "La livraison, la manutention et l'installation sont calculées selon votre adresse et les contraintes du chantier."], price: "À partir de 4 000 TND · prix exact sur devis", cta: "Bonjour Gazon Tunisie, je suis intéressé par l'olivier bonsaï la pièce numéro __NUMBER__. Je souhaite connaître sa disponibilité. Ma ville est : ", faq: [["Comment commander une pièce précise ?", "Choisissez le numéro affiché sous la photo puis envoyez le message WhatsApp correspondant. Nous confirmons la disponibilité avant la commande."], ["Le prix est-il fixe ?", "Le prix commence à 4 000 TND. Le prix exact dépend de la pièce, de la livraison et de l'installation."]] },
+    en: { title: "Bonsai olive tree in Tunisia | Available pieces and quote", meta: "Bonsai olive trees in Tunisia: decorative pieces, photos, item numbers and quotes from 4,000 TND.", eyebrow: "Decorative tree", h1: "Bonsai olive tree: choose your piece", intro: "Each bonsai olive tree is unique. Check the photo and include its item number in your WhatsApp message to ask about availability.", gallery: "Available bonsai olive trees", bodyH2: "A unique bonsai olive tree for your project", body: ["The trunk shape, branches and size give each piece its own character. Prices start at 4,000 TND.", "Delivery, handling and installation are quoted according to your address and site constraints."], price: "From 4,000 TND · exact price by quote", cta: "Hello Gazon Tunisie, I am interested in bonsai olive tree piece number __NUMBER__. Please confirm its availability. My city is: ", faq: [["How do I order a specific piece?", "Choose the number shown under the photo and send the matching WhatsApp message. We confirm availability before ordering."], ["Is the price fixed?", "Prices start at 4,000 TND. The exact price depends on the piece, delivery and installation."]] },
+    ar: { title: "زيتون بونساي في تونس | قطع متوفرة وعرض سعر", meta: "زيتون بونساي في تونس: قطع زينة، صور، أرقام القطع وعروض أسعار ابتداءً من 4000 دينار.", eyebrow: "شجرة زينة", h1: "زيتون بونساي: اختاروا قطعتكم", intro: "كل زيتون بونساي قطعة فريدة. اطلعوا على الصورة وأذكروا رقم القطعة في رسالة واتساب للاستفسار عن التوفر.", gallery: "قطع زيتون بونساي المتوفرة", bodyH2: "زيتون بونساي فريد لمشروعكم", body: ["شكل الجذع والفروع والحجم يمنح كل قطعة طابعها الخاص. يبدأ السعر من 4000 دينار.", "تُحتسب مصاريف التوصيل والمناولة والتركيب حسب العنوان وظروف الورشة."], price: "ابتداءً من 4000 دينار · السعر الدقيق حسب العرض", cta: "مرحباً Gazon Tunisie، أنا مهتم بزيتون بونساي القطعة رقم __NUMBER__. أريد التأكد من توفرها. مدينتي: ", faq: [["كيف أطلب قطعة محددة؟", "اختاروا الرقم الظاهر تحت الصورة وأرسلوا رسالة واتساب المطابقة. نؤكد التوفر قبل الطلب."], ["هل السعر ثابت؟", "يبدأ السعر من 4000 دينار. يعتمد السعر الدقيق على القطعة والتوصيل والتركيب."]] },
+  },
+};
+
+function dedicatedPlantPage(key, lang) {
+  const t = PLANT_PAGE_TEXT[key][lang];
+  const isStrelitzia = key === "strelitzia";
+  const basePath = isStrelitzia ? "/produits/strelitzia-augusta/" : "/produits/olivier-bonsai/";
+  const images = isStrelitzia ? ["/strelitzia-1.jpg", "/strelitzia-2.jpeg", "/strelitzia-3.jpeg"] : ["/olivier-bonsai-01.jpeg", "/olivier-bonsai-02.jpeg", "/olivier-bonsai-03.jpeg", "/olivier-bonsai-04.jpeg", "/olivier-bonsai-05.jpeg", "/olivier-bonsai-06.jpeg", "/olivier-bonsai-07.jpeg", "/olivier-bonsai-08.jpeg", "/olivier-bonsai-09.jpeg", "/olivier-bonsai-10.jpeg", "/olivier-bonsai-11.jpeg", "/olivier-bonsai-12.jpeg", "/olivier-bonsai-13.jpeg", "/olivier-bonsai-14.jpeg"];
+  const items = images.map((image, index) => ({ image, alt: `${t.h1} ${index + 1}`, label: isStrelitzia ? `${t.h1} · Photo ${index + 1}` : `${t.h1} · Pièce ${index + 1}`, message: isStrelitzia ? t.cta + `Photo ${index + 1}.` : t.cta.replace("__NUMBER__", String(index + 1)) }));
+  const product = isStrelitzia ? { key: "strelitzia-augusta", name: "Strelitzia Augusta", price: 250, currency: "TND", unit: "plant", description: t.meta, image: images[0] } : { key: "olivier-bonsai", name: "Olivier bonsaï", price: 4000, currency: "TND", unit: "plant", description: t.meta, image: images[0] };
+  return renderContentPage({
+    basePath, lang, title: t.title, metaDescription: t.meta, eyebrow: t.eyebrow, h1: t.h1, intro: t.intro,
+    availability: [isStrelitzia ? "strelitzia" : "olivierBonsai"], heroImage: { src: images[0], alt: t.h1 }, product,
+    extraScripts: `<script src="/plant-gallery.js?v=${SITE.assetVersion}" defer></script>`,
+    breadcrumb: [{ label: HUB_TEXT[lang].label, path: localizedPath("/produits/", lang) }, { label: t.h1, path: localizedPath(basePath, lang) }],
+    sections: [
+      { type: "gallery", id: "galerie", h2: t.gallery, intro: isStrelitzia ? (lang === "fr" ? "Faites défiler les photos de cette même plante." : lang === "en" ? "Scroll through photos of this same plant." : "تصفحوا صور النبتة نفسها.") : (lang === "fr" ? "Chaque numéro correspond à une pièce à sélectionner." : lang === "en" ? "Each number corresponds to a piece you can select." : "كل رقم يوافق قطعة يمكنكم اختيارها."), items, lang },
+      { type: "text", h2: t.bodyH2, paragraphs: [...t.body, t.price] },
+      { type: "faq", h2: lang === "fr" ? "Questions fréquentes" : lang === "en" ? "Frequently asked questions" : "أسئلة شائعة", items: t.faq.map(([q, a]) => ({ q, a })) },
+      { type: "cta", heading: lang === "fr" ? "Demandez la disponibilité" : lang === "en" ? "Ask about availability" : "اطلبوا معرفة التوفر", text: t.intro, buttonLabel: lang === "fr" ? "Commander sur WhatsApp" : lang === "en" ? "Order on WhatsApp" : "اطلبوا عبر واتساب", whatsappMessage: t.cta },
+    ],
+  });
+}
+
 function lightCategoryPage(key, lang) {
   const t = LIGHT_CATEGORY_TEXT[key][lang];
   const basePath = `/produits/${key}/`;
@@ -627,6 +667,8 @@ function lightCategoryPage(key, lang) {
 
 function build(registerPage, lang) {
   registerPage(localizedPath("/produits/", lang), hubPage(lang));
+  registerPage(localizedPath("/produits/strelitzia-augusta/", lang), dedicatedPlantPage("strelitzia", lang));
+  registerPage(localizedPath("/produits/olivier-bonsai/", lang), dedicatedPlantPage("olivier", lang));
   registerPage(localizedPath("/produits/gazon/", lang), categoryPage("gazon", "/produits/gazon/", lang));
   registerPage(localizedPath("/produits/palmiers/", lang), categoryPage("palmiers", "/produits/palmiers/", lang));
   registerPage(localizedPath("/produits/arbres/", lang), lightCategoryPage("arbres", lang));

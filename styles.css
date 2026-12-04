@@ -10,6 +10,25 @@
   --shadow: 0 24px 70px rgba(26, 51, 30, 0.12);
 }
 
+/* Product galleries: automatic 3-second rotation, manual controls and no layout shift. */
+.product-gallery-frame { position: relative; overflow: hidden; border-radius: 24px; background: #edf4ef; min-height: min(68vw, 620px); }
+.product-gallery-slide { display: none; position: relative; margin: 0; min-height: min(68vw, 620px); }
+.product-gallery-slide.is-active { display: block; }
+.product-gallery-slide img { display: block; width: 100%; height: min(68vw, 620px); object-fit: cover; }
+.product-gallery-slide figcaption { position: absolute; inset: auto 0 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 24px; color: #fff; background: linear-gradient(transparent, rgba(8, 34, 21, .86)); }
+.product-gallery-slide figcaption strong { font-size: 1.1rem; text-shadow: 0 1px 8px rgba(0,0,0,.35); }
+.product-gallery-control { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border: 0; border-radius: 50%; color: #fff; background: rgba(11, 62, 36, .78); font-size: 2rem; line-height: 1; cursor: pointer; }
+.product-gallery-prev { left: 16px; }
+.product-gallery-next { right: 16px; }
+.product-gallery-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 14px; }
+.product-gallery-dots button { min-width: 34px; min-height: 34px; border: 1px solid #b8cbbd; border-radius: 50%; color: #174d32; background: #fff; cursor: pointer; }
+.product-gallery-dots button[aria-selected="true"] { color: #fff; background: #174d32; }
+@media (max-width: 640px) {
+  .product-gallery-frame, .product-gallery-slide { min-height: 118vw; }
+  .product-gallery-slide img { height: 118vw; }
+  .product-gallery-slide figcaption { align-items: flex-start; flex-direction: column; padding: 18px; }
+}
+
 /* Disponibilité produit : information opérationnelle visible sans modifier
    les données structurées Product. */
 .availability-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 14px; }

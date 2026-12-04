@@ -135,6 +135,27 @@ function renderAvailability(keys, lang = "fr") {
   }).join("")}</div>`;
 }
 
+function renderProductGallery({ id, h2, intro, items, lang = "fr" }) {
+  const labels = {
+    fr: { previous: "Photo précédente", next: "Photo suivante", order: "Commander cette pièce sur WhatsApp" },
+    en: { previous: "Previous photo", next: "Next photo", order: "Order this piece on WhatsApp" },
+    ar: { previous: "الصورة السابقة", next: "الصورة التالية", order: "اطلبوا هذه القطعة عبر واتساب" },
+  }[lang];
+  return `
+    <section class="content-block product-gallery" id="${id}" data-gallery data-interval="3000" aria-label="${h2}">
+      ${h2 ? `<h2>${h2}</h2>` : ""}${intro ? `<p>${intro}</p>` : ""}
+      <div class="product-gallery-frame">
+        ${items.map((item, index) => `<figure class="product-gallery-slide${index === 0 ? " is-active" : ""}" data-gallery-slide>
+          <img src="${item.image}" alt="${item.alt}" loading="${index === 0 ? "eager" : "lazy"}" decoding="async"${sizeAttrs(item.image)} />
+          <figcaption><strong>${item.label}</strong><a class="pill-button" data-conversion="whatsapp-product" href="${buildWhatsAppUrl(item.message)}" target="_blank" rel="noreferrer">${labels.order}</a></figcaption>
+        </figure>`).join("")}
+        <button class="product-gallery-control product-gallery-prev" type="button" data-gallery-prev aria-label="${labels.previous}">‹</button>
+        <button class="product-gallery-control product-gallery-next" type="button" data-gallery-next aria-label="${labels.next}">›</button>
+      </div>
+      <div class="product-gallery-dots" role="tablist" aria-label="${h2}">${items.map((item, index) => `<button type="button" data-gallery-dot="${index}" role="tab" aria-label="${item.label}" aria-selected="${index === 0 ? "true" : "false"}">${index + 1}</button>`).join("")}</div>
+    </section>`;
+}
+
 // Formulaire de demande de devis. Il n'affiche AUCUN montant : le client fait
 // son propre calcul à partir des tarifs publiés sur la page, le formulaire ne
 // sert qu'à composer sa demande WhatsApp, que le vendeur chiffre ensuite.
@@ -206,6 +227,7 @@ const RENDERERS = {
   quote: renderQuote,
   "image-text": renderImageText,
   cards: renderCards,
+  gallery: renderProductGallery,
 };
 
 function renderSections(sections = []) {
@@ -216,4 +238,4 @@ function collectFaqItems(sections = []) {
   return sections.filter((s) => s.type === "faq").flatMap((s) => s.items);
 }
 
-module.exports = { renderSections, collectFaqItems, renderCards, renderCta, renderFaq, renderAvailability };
+module.exports = { renderSections, collectFaqItems, renderCards, renderCta, renderFaq, renderAvailability, renderProductGallery };

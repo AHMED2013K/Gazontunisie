@@ -100,9 +100,7 @@ function renderContentPage(page) {
     bodyHtml,
     jsonLd,
     ogImage: page.heroImage ? page.heroImage.src : undefined,
-    extraScripts: hasQuote
-      ? `<script src="/quote.js?v=${SITE.assetVersion}" defer></script>`
-      : "",
+    extraScripts: `${hasQuote ? `<script src="/quote.js?v=${SITE.assetVersion}" defer></script>` : ""}${page.extraScripts || ""}`,
   });
 }
 

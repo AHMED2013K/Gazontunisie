@@ -14,8 +14,8 @@ function getNav(lang) {
       children: [
         { label: t.productsMenu.gazon, path: localizedPath("/gazon-tunisie/", lang) },
         { label: t.productsMenu.palmiers, path: localizedPath("/palmier-tunisie/", lang) },
-        { label: t.productsMenu.strelitzia, path: localizedPath("/produits/arbres/", lang) },
-        { label: t.productsMenu.olivier, path: localizedPath("/produits/arbres/", lang) },
+        { label: t.productsMenu.strelitzia, path: localizedPath("/produits/strelitzia-augusta/", lang) },
+        { label: t.productsMenu.olivier, path: localizedPath("/produits/olivier-bonsai/", lang) },
         { label: t.productsMenu.all, path: localizedPath("/produits/", lang) },
       ],
     },
@@ -116,6 +116,8 @@ function renderFooter(lang) {
           <ul class="footer-links">
             <li><a href="${localizedPath("/gazon-tunisie/", lang)}">${f.gazonLink}</a></li>
             <li><a href="${localizedPath("/palmier-tunisie/", lang)}">${f.palmierLink}</a></li>
+            <li><a href="${localizedPath("/produits/strelitzia-augusta/", lang)}">${f.strelitziaLink}</a></li>
+            <li><a href="${localizedPath("/produits/olivier-bonsai/", lang)}">${f.olivierLink}</a></li>
           </ul>
         </div>
 

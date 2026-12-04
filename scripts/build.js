@@ -82,6 +82,9 @@ function buildLlmsTxt() {
 - Palmier décoratif : ${SITE.domain}/palmier-tunisie/
 - Strelitzia Augusta : ${SITE.domain}/produits/arbres/
 - Olivier bonsaï : ${SITE.domain}/produits/arbres/
+- Fiche Strelitzia Augusta : ${SITE.domain}/produits/strelitzia-augusta/
+- Fiche Olivier bonsaï : ${SITE.domain}/produits/olivier-bonsai/
+- Grain de marbre blanc et compost : disponibles uniquement avec un chantier, sur devis, via ${SITE.domain}/produits/
 
 ## Zones prioritaires
 
