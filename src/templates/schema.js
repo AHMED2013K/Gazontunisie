@@ -31,6 +31,9 @@ function organization() {
       "Pose de gazon naturel",
       "Livraison de gazon dans le Grand Tunis",
       "Palmiers décoratifs en Tunisie",
+      "Strelitzia Augusta en Tunisie",
+      "Olivier bonsaï en Tunisie",
+      "Approvisionnement de projets paysagers",
     ],
   };
 }
@@ -83,6 +86,9 @@ function localBusiness({ areaServed } = {}) {
       "Gazon américain",
       "Pose et livraison de gazon",
       "Palmiers décoratifs",
+      "Strelitzia Augusta",
+      "Olivier bonsaï",
+      "Grain de marbre blanc et compost sur devis",
     ],
   };
 }

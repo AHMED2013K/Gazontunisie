@@ -25,7 +25,7 @@ const SITE = {
   language: "fr",
   country: "Tunisie",
   description:
-    "Gazon Tunisie, basé à Grombalia dans le gouvernorat de Nabeul, propose du gazon Paspalum, du gazon américain, la pose et la livraison sur toute la Tunisie.",
+    "Gazon Tunisie, basé à Grombalia dans le gouvernorat de Nabeul, propose du gazon Paspalum, du gazon américain, des palmiers et arbres décoratifs, la pose et la livraison sur toute la Tunisie.",
 
   phoneDisplay: "+216 58 233 020",
   phoneE164: "+21658233020",

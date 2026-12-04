@@ -7,10 +7,10 @@ const HUB_TEXT = {
   fr: {
     label: "Produits",
     title: "Nos produits | Gazon, palmiers et arbres décoratifs en Tunisie - Gazon Tunisie",
-    metaDescription: "Découvrez les produits Gazon Tunisie : gazon Paspalum, gazon américain, palmier décoratif, Strelitzia Augusta et olivier bonsaï, avec livraison sur devis en Tunisie.",
+    metaDescription: "Découvrez les produits Gazon Tunisie : gazon Paspalum, gazon américain, palmier décoratif, Strelitzia Augusta, olivier bonsaï, compost et marbre blanc, avec disponibilité et livraison sur devis en Tunisie.",
     eyebrow: "Catalogue",
     h1: "Nos produits",
-    intro: "Gazon Tunisie propose du gazon Paspalum, du gazon américain, des palmiers décoratifs, une Strelitzia Augusta et des oliviers bonsaï. Demandez votre devis sur WhatsApp avec votre besoin et votre adresse.",
+    intro: "Gazon Tunisie propose du gazon Paspalum, du gazon américain, des palmiers décoratifs, des Strelitzia Augusta et des oliviers bonsaï. Les demandes de particuliers, paysagistes et projets professionnels sont étudiées selon les quantités, la disponibilité et l’adresse de livraison.",
     cards: [
       ["Gazon Paspalum", "À partir de 9.9 DT/m² dès 50 m². Sous 50 m² : sur devis.", "/gazon-paspalum/", "/paspalum-04.jpeg", "paspalum"],
       ["Gazon américain", "À partir de 9.9 DT/m² dès 50 m², au même tarif que le Paspalum.", "/gazon-americain/", "/chantier-americain-after.jpeg", "americain"],
@@ -28,15 +28,15 @@ const HUB_TEXT = {
       ["Blog jardinage", "/blog/", "Conseils de pose et d'entretien"],
     ],
     faqH2: "Questions fréquentes sur nos produits",
-    faq: [["Quels produits sont disponibles ?", "Le gazon Paspalum, le gazon américain, le palmier décoratif, la Strelitzia Augusta et l'olivier bonsaï sont indiqués comme disponibles. La terre végétale est hors stock depuis le 09/11/2026."], ["Quel est le prix du gazon américain ?", "Le gazon américain est au même tarif que le Paspalum : à partir de 9,9 DT/m² dès 50 m². Les petites surfaces sont sur devis."], ["Comment demander un prix pour un arbre décoratif ?", "Envoyez votre ville, une photo de l'emplacement et le produit souhaité par WhatsApp pour recevoir un devis adapté."]],
+    faq: [["Quels produits sont disponibles ?", "Le gazon Paspalum, le gazon américain, le palmier décoratif, la Strelitzia Augusta et l'olivier bonsaï sont indiqués comme disponibles. La terre végétale est hors stock depuis le 09/11/2026."], ["Traitez-vous les demandes en quantité ou pour un projet professionnel ?", "Oui. Envoyez la liste des produits, les quantités, votre ville et une photo ou un plan du chantier. Nous confirmons la disponibilité, le transport et le prix selon le projet."], ["Quel est le prix du gazon américain ?", "Le gazon américain est au même tarif que le Paspalum : à partir de 9,9 DT/m² dès 50 m². Les petites surfaces sont sur devis."], ["Comment demander un prix pour un arbre décoratif ?", "Envoyez votre ville, une photo de l'emplacement et le produit souhaité par WhatsApp pour recevoir un devis adapté."]],
   },
   en: {
     label: "Products",
     title: "Our products | Lawn, palms and ornamental trees in Tunisia - Gazon Tunisie",
-    metaDescription: "Discover Gazon Tunisie products: Paspalum lawn, American lawn, decorative palms, Strelitzia Augusta and bonsai olive trees, with delivery quoted across Tunisia.",
+    metaDescription: "Discover Gazon Tunisie products: Paspalum lawn, American lawn, decorative palms, Strelitzia Augusta, bonsai olive trees, compost and white marble chips, with availability and delivery quoted across Tunisia.",
     eyebrow: "Catalog",
     h1: "Our products",
-    intro: "Gazon Tunisie offers Paspalum lawn, American lawn, decorative palms, Strelitzia Augusta and bonsai olive trees. Request your WhatsApp quote with your needs and address.",
+    intro: "Gazon Tunisie offers Paspalum lawn, American lawn, decorative palms, Strelitzia Augusta and bonsai olive trees. Requests from homeowners, landscapers and professional projects are assessed according to quantities, availability and delivery address.",
     cards: [
       ["Paspalum lawn", "From 9.9 DT/sqm from 50 sqm. Under 50 sqm: quoted.", "/gazon-paspalum/", "/paspalum-04.jpeg", "paspalum"],
       ["American lawn", "From 9.9 DT/sqm from 50 sqm, at the same rate as Paspalum.", "/gazon-americain/", "/chantier-americain-after.jpeg", "americain"],
@@ -54,15 +54,15 @@ const HUB_TEXT = {
       ["Gardening blog", "/blog/", "Laying and care advice"],
     ],
     faqH2: "Frequently asked questions about our products",
-    faq: [["Which products are available?", "Paspalum lawn, American lawn, decorative palms, Strelitzia Augusta and bonsai olive trees are marked available. Topsoil has been out of stock since 09/11/2026."], ["What is the American lawn price?", "American lawn has the same rate as Paspalum: from 9.9 DT/sqm from 50 sqm. Smaller areas are quoted."], ["How do I request a price for an ornamental tree?", "Send your city, a photo of the location and the product you want on WhatsApp for a tailored quote."]],
+    faq: [["Which products are available?", "Paspalum lawn, American lawn, decorative palms, Strelitzia Augusta and bonsai olive trees are marked available. Topsoil has been out of stock since 09/11/2026."], ["Do you handle quantity orders or professional projects?", "Yes. Send the product list, quantities, city and a photo or plan of the site. We confirm availability, transport and pricing according to the project."], ["What is the American lawn price?", "American lawn has the same rate as Paspalum: from 9.9 DT/sqm from 50 sqm. Smaller areas are quoted."], ["How do I request a price for an ornamental tree?", "Send your city, a photo of the location and the product you want on WhatsApp for a tailored quote."]],
   },
   ar: {
     label: "المنتجات",
     title: "منتجاتنا | عشب ونخيل وأشجار زينة في تونس - Gazon Tunisie",
-    metaDescription: "اكتشفوا منتجات Gazon Tunisie: عشب باسبالوم، عشب أمريكي، نخيل زينة، ستريليتزيا أوغوستا وزيتون بونساي، مع توصيل حسب العرض في تونس.",
+    metaDescription: "اكتشفوا منتجات Gazon Tunisie: عشب باسبالوم، عشب أمريكي، نخيل زينة، ستريليتزيا أوغوستا، زيتون بونساي، سماد عضوي وحبيبات رخام أبيض، مع التوفر والتوصيل حسب العرض في تونس.",
     eyebrow: "الكتالوج",
     h1: "منتجاتنا",
-    intro: "توفر Gazon Tunisie عشب باسبالوم، عشباً أمريكياً، نخيل زينة، ستريليتزيا أوغوستا وزيتون بونساي. اطلبوا عرض السعر عبر واتساب مع حاجتكم والعنوان.",
+    intro: "توفر Gazon Tunisie عشب باسبالوم، عشباً أمريكياً، نخيل زينة، ستريليتزيا أوغوستا وزيتون بونساي. ندرس طلبات الأفراد ومهنيي تنسيق الحدائق والمشاريع المهنية حسب الكمية والتوفر وعنوان التوصيل.",
     cards: [
       ["عشب باسبالوم", "ابتداءً من 9.9 دينار/م² من 50 م². أقل من ذلك: عرض سعر.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
       ["عشب أمريكي", "ابتداءً من 9.9 دينار/م² من 50 م²، بنفس سعر الباسبالوم.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
@@ -80,7 +80,7 @@ const HUB_TEXT = {
       ["مدونة البستنة", "/blog/", "نصائح التركيب والعناية"],
     ],
     faqH2: "أسئلة شائعة حول منتجاتنا",
-    faq: [["ما هي المنتجات المتوفرة؟", "العشب الباسبالوم والعشب الأمريكي ونخيل الزينة وستريليتزيا أوغوستا وزيتون بونساي متوفرة حسب المعلومات الحالية. التربة الزراعية غير متوفرة منذ 09/11/2026."], ["هل سعر العشب الأمريكي مثل الباسبالوم؟", "نعم، العشب الأمريكي بنفس سعر الباسبالوم: ابتداءً من 9.9 دينار/م² من 50 م². المساحات الأصغر حسب عرض السعر."], ["كيف أطلب سعر شجرة زينة؟", "أرسلوا مدينتكم وصورة المكان والمنتج المطلوب عبر واتساب للحصول على عرض سعر مناسب." ]],
+    faq: [["ما هي المنتجات المتوفرة؟", "العشب الباسبالوم والعشب الأمريكي ونخيل الزينة وستريليتزيا أوغوستا وزيتون بونساي متوفرة حسب المعلومات الحالية. التربة الزراعية غير متوفرة منذ 09/11/2026."], ["هل تتعاملون مع الكميات والمشاريع المهنية؟", "نعم. أرسلوا قائمة المنتجات والكميات والمدينة وصورة أو مخطط الورشة. نؤكد التوفر والنقل والسعر حسب المشروع."], ["هل سعر العشب الأمريكي مثل الباسبالوم؟", "نعم، العشب الأمريكي بنفس سعر الباسبالوم: ابتداءً من 9.9 دينار/م² من 50 م². المساحات الأصغر حسب عرض السعر."], ["كيف أطلب سعر شجرة زينة؟", "أرسلوا مدينتكم وصورة المكان والمنتج المطلوب عبر واتساب للحصول على عرض سعر مناسب." ]],
   },
 };
 

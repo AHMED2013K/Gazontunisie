@@ -61,7 +61,7 @@ Sitemap: ${SITE.domain}/sitemap.xml
 function buildLlmsTxt() {
   const content = `# ${SITE.name}
 
-> Gazon Tunisie est une entreprise basée à Grombalia, dans le gouvernorat de Nabeul. Elle propose du gazon naturel en rouleau, du gazon Paspalum, du gazon américain, la pose, la livraison et des palmiers décoratifs.
+> Gazon Tunisie est une entreprise basée à Grombalia, dans le gouvernorat de Nabeul. Elle propose du gazon naturel en rouleau, du gazon Paspalum, du gazon américain, des palmiers et arbres décoratifs, la pose et la livraison.
 
 ## Informations officielles
 
@@ -71,6 +71,7 @@ function buildLlmsTxt() {
 - WhatsApp : ${SITE.social.whatsapp}
 - Horaires : ${SITE.hours.label}
 - Langues : français, anglais, arabe
+- Disponibilité : les informations de stock sont indicatives et mises à jour le 03/12/2026 ; confirmer les quantités et le transport par WhatsApp.
 
 ## Produits et services prioritaires
 
@@ -80,8 +81,8 @@ function buildLlmsTxt() {
 - Comparaison Paspalum/américain : ${SITE.domain}/difference-paspalum-gazon-americain/
 - Pose de gazon : ${SITE.domain}/services/pose-gazon/
 - Palmier décoratif : ${SITE.domain}/palmier-tunisie/
-- Strelitzia Augusta : ${SITE.domain}/produits/arbres/
-- Olivier bonsaï : ${SITE.domain}/produits/arbres/
+- Strelitzia Augusta : ${SITE.domain}/produits/strelitzia-augusta/
+- Olivier bonsaï : ${SITE.domain}/produits/olivier-bonsai/
 - Fiche Strelitzia Augusta : ${SITE.domain}/produits/strelitzia-augusta/
 - Fiche Olivier bonsaï : ${SITE.domain}/produits/olivier-bonsai/
 - Grain de marbre blanc et compost : disponibles uniquement avec un chantier, sur devis, via ${SITE.domain}/produits/
@@ -100,6 +101,10 @@ function buildLlmsTxt() {
 - Entretien du Paspalum après la pose : ${SITE.domain}/blog/entretien-gazon-paspalum-apres-pose/
 - Entretien du gazon américain après la pose : ${SITE.domain}/blog/entretien-gazon-americain-apres-pose/
 - Comment poser du gazon en rouleau : ${SITE.domain}/blog/comment-poser-gazon-en-rouleau/
+
+## Demandes professionnelles et en quantité
+
+Gazon Tunisie étudie les demandes de particuliers, paysagistes et projets professionnels. Pour obtenir une réponse exploitable, préciser le produit, la quantité, la ville, la date souhaitée et joindre une photo ou un plan du chantier. Les prix de livraison, pose, compost et grain de marbre blanc sont confirmés sur devis selon le projet.
 `;
   writeRootFile("llms.txt", content);
 }

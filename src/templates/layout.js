@@ -276,7 +276,8 @@ function renderPage({
          chargeait cinq graisses figees dont la 300, jamais utilisee, et omettait
          les 800 et 900 pourtant presentes dans styles.css : le navigateur les
          fabriquait en faux-gras. -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=Manrope:wght@500..800&display=swap" rel="stylesheet" />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=Manrope:wght@500..800&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=Manrope:wght@500..800&display=swap" /></noscript>
     <link rel="stylesheet" href="/styles.css?v=${SITE.assetVersion}" />
     ${jsonLdScript(schemas)}
   </head>
