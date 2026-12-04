@@ -41,6 +41,30 @@ function tailleJpeg(buf) {
   return null;
 }
 
+/** Dimensions des trois variantes WebP courantes (VP8, VP8L, VP8X). */
+function tailleWebp(buf) {
+  if (buf.length < 30 || buf.toString("ascii", 0, 4) !== "RIFF" || buf.toString("ascii", 8, 12) !== "WEBP") return null;
+  const chunk = buf.toString("ascii", 12, 16);
+  if (chunk === "VP8X") {
+    return {
+      width: 1 + buf[24] + (buf[25] << 8) + (buf[26] << 16),
+      height: 1 + buf[27] + (buf[28] << 8) + (buf[29] << 16),
+    };
+  }
+  if (chunk === "VP8L" && buf[20] === 0x2f) {
+    return {
+      width: 1 + buf[21] + ((buf[22] & 0x3f) << 8) + ((buf[23] & 0x03) << 14),
+      height: 1 + ((buf[23] >> 2) & 0x3f) + ((buf[24] & 0xff) << 6) + ((buf[25] & 0x0f) << 14),
+    };
+  }
+  for (let i = 20; i < Math.min(buf.length - 10, 512); i++) {
+    if (buf[i] === 0x9d && buf[i + 1] === 0x01 && buf[i + 2] === 0x2a) {
+      return { width: buf.readUInt16LE(i + 3) & 0x3fff, height: buf.readUInt16LE(i + 5) & 0x3fff };
+    }
+  }
+  return null;
+}
+
 /**
  * Dimensions d'une image du site, a partir de son chemin public ("/gazon.jpg").
  * Renvoie null si le fichier est absent ou d'un format non gere : l'appelant
@@ -55,7 +79,7 @@ function imageSize(src) {
   try {
     const buf = fs.readFileSync(path.join(RACINE, clef));
     const ext = path.extname(clef).toLowerCase();
-    res = ext === ".png" ? taillePng(buf) : ext === ".jpg" || ext === ".jpeg" ? tailleJpeg(buf) : null;
+    res = ext === ".png" ? taillePng(buf) : ext === ".jpg" || ext === ".jpeg" ? tailleJpeg(buf) : ext === ".webp" ? tailleWebp(buf) : null;
   } catch (e) {
     res = null;
   }

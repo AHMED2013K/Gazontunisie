@@ -64,7 +64,7 @@ const SITE = {
   },
 
   logo: "/logo.png",
-  defaultOgImage: "/photo-principale.png",
+  defaultOgImage: "/photo-principale.webp",
 
   products: {
     gazon: {

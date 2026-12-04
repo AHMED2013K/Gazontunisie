@@ -20,7 +20,7 @@ const HOME_TEXT = {
     flagshipIntro: "Le bon gazon, le bon prix et la bonne préparation pour réussir votre projet de jardin en Tunisie.",
     flagshipCards: [
       [`Gazon naturel — ${SITE.products.gazon.priceLabel}`, "Prix transparent, livraison selon votre adresse et conseils pour bien choisir votre type de gazon.", "/gazon-tunisie/", "/gazon.jpg"],
-      [`Palmier décoratif — ${SITE.products.palmier.priceLabel}`, "Idéal pour structurer un jardin, une allée ou une piscine avec un rendu premium.", "/palmier-tunisie/", "/palmier-eventail.jpeg"],
+      [`Palmier décoratif — ${SITE.products.palmier.priceLabel}`, "Idéal pour structurer un jardin, une allée ou une piscine avec un rendu premium.", "/palmier-tunisie/", "/palmier-eventail.webp"],
       ["Pose de gazon", "Une mise en œuvre qui tient compte du sol, de l’usage et du climat tunisien.", "/services/pose-gazon/", "/gazon.jpg"],
       ["Comparer les deux gazons", "Paspalum ou gazon américain : comparez l’usage, l’entretien et le rendu avant de demander votre devis.", "/difference-paspalum-gazon-americain/", "/gazon.jpg"],
     ],
@@ -58,7 +58,7 @@ const HOME_TEXT = {
     deliveryCards: [
       ["Grand Tunis", "Livraison rapide pour villas, maisons et projets d’aménagement urbain.", "/livraison/grand-tunis/", "/gazon.jpg"],
       ["Nabeul", "Notre base la plus proche du terrain, avec des délais et un accompagnement optimisés.", "/livraison/nabeul/", "/gazon.jpg"],
-      ["Toute la Tunisie", "Livraison sur devis pour Sousse, Sfax, Monastir, Bizerte, Gabès et bien d’autres zones.", "/livraison/", "/palmier-eventail.jpeg"],
+      ["Toute la Tunisie", "Livraison sur devis pour Sousse, Sfax, Monastir, Bizerte, Gabès et bien d’autres zones.", "/livraison/", "/palmier-eventail.webp"],
     ],
     blogH2: "Guides et conseils SEO pour choisir votre gazon",
     blogIntro: "Nos articles vous aident à comparer les types de gazon, calculer le coût, préparer le sol et éviter les erreurs de pose.",
@@ -87,7 +87,7 @@ const HOME_TEXT = {
     flagshipIntro: "The right lawn, the right price and the right preparation for a successful garden project in Tunisia.",
     flagshipCards: [
       [`Natural lawn — ${SITE.products.gazon.priceLabel}`, "Transparent pricing, delivery by address and advice to choose the right type of lawn.", "/gazon-tunisie/", "/gazon.jpg"],
-      [`Decorative palm tree — ${SITE.products.palmier.priceLabel}`, "Perfect for a garden, driveway or pool with a premium look.", "/palmier-tunisie/", "/palmier-eventail.jpeg"],
+      [`Decorative palm tree — ${SITE.products.palmier.priceLabel}`, "Perfect for a garden, driveway or pool with a premium look.", "/palmier-tunisie/", "/palmier-eventail.webp"],
       ["Lawn installation", "A setup tailored to the soil, usage and Tunisian climate.", "/services/pose-gazon/", "/gazon.jpg"],
       ["Compare both lawn types", "Paspalum or American lawn: compare use, maintenance and appearance before requesting your quote.", "/difference-paspalum-gazon-americain/", "/gazon.jpg"],
     ],
@@ -125,7 +125,7 @@ const HOME_TEXT = {
     deliveryCards: [
       ["Greater Tunis", "Fast delivery for villas, homes and urban landscaping projects.", "/livraison/grand-tunis/", "/gazon.jpg"],
       ["Nabeul", "Our closest base to the site, with optimized lead times and support.", "/livraison/nabeul/", "/gazon.jpg"],
-      ["All Tunisia", "Delivery quote for Sousse, Sfax, Monastir, Bizerte, Gabès and other regions.", "/livraison/", "/palmier-eventail.jpeg"],
+      ["All Tunisia", "Delivery quote for Sousse, Sfax, Monastir, Bizerte, Gabès and other regions.", "/livraison/", "/palmier-eventail.webp"],
     ],
     blogH2: "Guides and advice to choose the right lawn",
     blogIntro: "Our articles help you compare lawn types, calculate costs, prepare the soil and avoid installation mistakes.",
@@ -154,7 +154,7 @@ const HOME_TEXT = {
     flagshipIntro: "العشب المناسب، السعر المناسب، والتحضير المناسب لنجاح مشروعك في تونس.",
     flagshipCards: [
       [`العشب الطبيعي — ${SITE.products.gazon.priceLabel}`, "سعر شفاف، توصيل حسب العنوان ونصائح لاختيار نوع العشب المناسب.", "/gazon-tunisie/", "/gazon.jpg"],
-      [`نخيل زينة — ${SITE.products.palmier.priceLabel}`, "مثالي لتجميل الحديقة أو المدخل أو المسبح بنتيجة فاخرة.", "/palmier-tunisie/", "/palmier-eventail.jpeg"],
+      [`نخيل زينة — ${SITE.products.palmier.priceLabel}`, "مثالي لتجميل الحديقة أو المدخل أو المسبح بنتيجة فاخرة.", "/palmier-tunisie/", "/palmier-eventail.webp"],
       ["تركيب العشب", "تركيب يُراعي التربة والاستخدام والمناخ التونسي.", "/services/pose-gazon/", "/gazon.jpg"],
       ["مقارنة نوعي العشب", "قارنوا بين الباسبالوم والعشب الأمريكي من حيث الاستعمال والعناية والمظهر قبل طلب العرض.", "/difference-paspalum-gazon-americain/", "/gazon.jpg"],
     ],
@@ -192,7 +192,7 @@ const HOME_TEXT = {
     deliveryCards: [
       ["تونس الكبرى", "توصيل سريع للفيلات والمنازل ومشاريع التهيئة الحضرية.", "/livraison/grand-tunis/", "/gazon.jpg"],
       ["نابل", "قاعدة قريبة من الموقع مع أوقات تنفيذ محسّنة ودعم أفضل.", "/livraison/nabeul/", "/gazon.jpg"],
-      ["كل تونس", "توصيل حسب الطلب إلى سوسة وصفاقس والمنستير وبنزرت وقابس وغيرها.", "/livraison/", "/palmier-eventail.jpeg"],
+      ["كل تونس", "توصيل حسب الطلب إلى سوسة وصفاقس والمنستير وبنزرت وقابس وغيرها.", "/livraison/", "/palmier-eventail.webp"],
     ],
     blogH2: "أدلة ونصائح لاختيار العشب المناسب",
     blogIntro: "تساعدكم مقالاتنا على مقارنة أنواع العشب، حساب التكاليف، تحضير التربة وتجنب أخطاء التركيب.",
@@ -309,7 +309,7 @@ function renderLegacyHome(lang) {
         <p><a href="${p("/acheter-palmier/")}">${t.palmierCtaSecondary}</a></p>
       </div>
       <div class="feature-media">
-        <img src="/palmier-eventail.jpeg" alt="${t.palmierTitle}" loading="lazy" decoding="async"${sizeAttrs("/palmier-eventail.jpeg")} />
+        <img src="/palmier-eventail.webp" alt="${t.palmierTitle}" loading="lazy" decoding="async"${sizeAttrs("/palmier-eventail.webp")} />
       </div>
     </section>
 
@@ -430,7 +430,7 @@ function renderHome(lang) {
   const wa = buildWhatsAppUrl(lang === "fr" ? "Bonjour Gazon Tunisie, je souhaite obtenir un devis pour mon projet de gazon." : lang === "en" ? "Hello Gazon Tunisie, I would like a quote for my lawn project." : "مرحباً Gazon Tunisie، أود الحصول على عرض سعر لمشروع العشب.");
   const bodyHtml = `
     <section class="premium-hero section-shell">
-      <img class="premium-hero-image" src="/photo-principale.png" alt="${t.title}" loading="eager" fetchpriority="high" decoding="async"${sizeAttrs("/photo-principale.png")} />
+      <img class="premium-hero-image" src="/photo-principale.webp" alt="${t.title}" loading="eager" fetchpriority="high" decoding="async"${sizeAttrs("/photo-principale.webp")} />
       <div class="premium-hero-shade"></div>
       <div class="premium-hero-content">
         <span class="premium-kicker">${t.kicker}</span>
@@ -455,7 +455,7 @@ function renderHome(lang) {
 
     <section class="premium-story section-shell"><div class="premium-story-image"><img src="/chantier-americain-after.jpeg" alt="${t.storyTitle}" loading="lazy" decoding="async"${sizeAttrs("/chantier-americain-after.jpeg")} /><span>GZ / TN</span></div><div class="premium-story-copy"><span class="premium-kicker">${t.storyKicker}</span><h2>${t.storyTitle}</h2><p>${t.storyText}</p><ul>${t.storyPoints.map((point) => `<li><span>✓</span>${point}</li>`).join("")}</ul><a class="text-arrow" href="${wa}" target="_blank" rel="noreferrer">${t.storyCta} ↗</a></div></section>
 
-    <section class="premium-project section-shell"><div class="premium-heading"><span class="premium-kicker">${project.kicker}</span><h2>${project.title}</h2><p>${project.text}</p></div><div class="premium-before-after"><figure><div><img src="/chantier-americain-before.png" alt="${project.before}" loading="lazy" decoding="async"${sizeAttrs("/chantier-americain-before.png")} /><span>01</span></div><figcaption>${project.before}</figcaption></figure><div class="premium-project-arrow">→</div><figure><div><img src="/chantier-americain-after.jpeg" alt="${project.after}" loading="lazy" decoding="async"${sizeAttrs("/chantier-americain-after.jpeg")} /><span>02</span></div><figcaption>${project.after}</figcaption></figure></div></section>
+    <section class="premium-project section-shell"><div class="premium-heading"><span class="premium-kicker">${project.kicker}</span><h2>${project.title}</h2><p>${project.text}</p></div><div class="premium-before-after"><figure><div><img src="/chantier-americain-before.webp" alt="${project.before}" loading="lazy" decoding="async"${sizeAttrs("/chantier-americain-before.webp")} /><span>01</span></div><figcaption>${project.before}</figcaption></figure><div class="premium-project-arrow">→</div><figure><div><img src="/chantier-americain-after.jpeg" alt="${project.after}" loading="lazy" decoding="async"${sizeAttrs("/chantier-americain-after.jpeg")} /><span>02</span></div><figcaption>${project.after}</figcaption></figure></div></section>
 
     <section class="premium-process section-shell"><div class="premium-heading"><span class="premium-kicker">${t.processKicker}</span><h2>${t.processTitle}</h2></div><div class="premium-process-grid">${t.process.map(([number, title, text]) => `<div class="premium-step"><span>${number}</span><h3>${title}</h3><p>${text}</p></div>`).join("")}</div></section>
 
