@@ -59,6 +59,9 @@ function renderContentPage(page) {
   if (faqItems.length) jsonLd.push(faqPage(faqItems));
 
   if (page.product) jsonLd.push(productSchema({ ...page.product, path: localizedBase }));
+  if (page.products) {
+    page.products.forEach((item) => jsonLd.push(productSchema({ ...item, path: item.path || localizedBase })));
+  }
   if (page.service) jsonLd.push(serviceSchema({ ...page.service, path: localizedBase }));
 
   const bodyHtml = `

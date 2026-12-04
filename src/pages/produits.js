@@ -6,17 +6,17 @@ const { SITE } = require("../data/site");
 const HUB_TEXT = {
   fr: {
     label: "Produits",
-    title: "Nos produits | Gazon Paspalum, gazon américain et palmier - Gazon Tunisie",
-    metaDescription: "Découvrez les produits Gazon Tunisie : gazon Paspalum, gazon américain et palmier décoratif, avec livraison sur devis partout en Tunisie.",
+    title: "Nos produits | Gazon, palmiers et arbres décoratifs en Tunisie - Gazon Tunisie",
+    metaDescription: "Découvrez les produits Gazon Tunisie : gazon Paspalum, gazon américain, palmier décoratif, Strelitzia Augusta et olivier bonsaï, avec livraison sur devis en Tunisie.",
     eyebrow: "Catalogue",
     h1: "Nos produits",
-    intro: "Gazon Tunisie se concentre sur trois solutions pour vos extérieurs : gazon Paspalum, gazon américain et palmier décoratif. Demandez votre devis sur WhatsApp avec votre surface et votre adresse.",
+    intro: "Gazon Tunisie propose du gazon Paspalum, du gazon américain, des palmiers décoratifs, une Strelitzia Augusta et des oliviers bonsaï. Demandez votre devis sur WhatsApp avec votre besoin et votre adresse.",
     cards: [
       ["Gazon Paspalum", "À partir de 9.9 DT/m² dès 50 m². Sous 50 m² : sur devis.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
       ["Gazon américain", "À partir de 9.9 DT/m² dès 50 m², au même tarif que le Paspalum.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
       ["Palmier", "500 DT/m, sur devis avec prix de livraison.", "/palmier-tunisie/", "/palmier-classique.jpeg"],
-      ["Strelitzia Augusta", "À partir de 250 TND, selon disponibilité et emplacement.", "/produits/arbres/", null, "strelitzia"],
-      ["Olivier bonsaï", "À partir de 4 000 TND, selon disponibilité et emplacement.", "/produits/arbres/", null, "olivierBonsai"],
+      ["Strelitzia Augusta", "À partir de 250 TND, selon disponibilité et emplacement.", "/produits/arbres/", "/strelitzia-augusta.jpeg", "strelitzia"],
+      ["Olivier bonsaï", "À partir de 4 000 TND, selon disponibilité et emplacement.", "/produits/arbres/", "/olivier-bonsai.jpeg", "olivierBonsai"],
     ],
     relatedH2: "Nos pages les plus demandées",
     related: [
@@ -25,20 +25,22 @@ const HUB_TEXT = {
       ["Zones de livraison", "/livraison/", "Grand Tunis, Nabeul, Sousse, Sfax..."],
       ["Blog jardinage", "/blog/", "Conseils de pose et d'entretien"],
     ],
+    faqH2: "Questions fréquentes sur nos produits",
+    faq: [["Quels produits sont disponibles ?", "Le gazon Paspalum, le gazon américain, le palmier décoratif, la Strelitzia Augusta et l'olivier bonsaï sont indiqués comme disponibles. La terre végétale est hors stock depuis le 09/11/2026."], ["Quel est le prix du gazon américain ?", "Le gazon américain est au même tarif que le Paspalum : à partir de 9,9 DT/m² dès 50 m². Les petites surfaces sont sur devis."], ["Comment demander un prix pour un arbre décoratif ?", "Envoyez votre ville, une photo de l'emplacement et le produit souhaité par WhatsApp pour recevoir un devis adapté."]],
   },
   en: {
     label: "Products",
-    title: "Our Products | Paspalum lawn, American lawn and palm tree - Gazon Tunisie",
-    metaDescription: "Discover Gazon Tunisie products: Paspalum lawn, American lawn and decorative palm trees, with delivery quoted across Tunisia.",
+    title: "Our products | Lawn, palms and ornamental trees in Tunisia - Gazon Tunisie",
+    metaDescription: "Discover Gazon Tunisie products: Paspalum lawn, American lawn, decorative palms, Strelitzia Augusta and bonsai olive trees, with delivery quoted across Tunisia.",
     eyebrow: "Catalog",
     h1: "Our products",
-    intro: "Gazon Tunisie focuses on three outdoor solutions: Paspalum lawn, American lawn and decorative palm trees. Request your WhatsApp quote with your area and address.",
+    intro: "Gazon Tunisie offers Paspalum lawn, American lawn, decorative palms, Strelitzia Augusta and bonsai olive trees. Request your WhatsApp quote with your needs and address.",
     cards: [
       ["Paspalum lawn", "From 9.9 DT/sqm from 50 sqm. Under 50 sqm: quoted.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
       ["American lawn", "From 9.9 DT/sqm from 50 sqm, at the same rate as Paspalum.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
       ["Palm tree", "500 DT/m, quoted with delivery price.", "/palmier-tunisie/", "/palmier-classique.jpeg"],
-      ["Strelitzia Augusta", "From 250 TND, subject to availability and location.", "/produits/arbres/", null, "strelitzia"],
-      ["Bonsai olive tree", "From 4,000 TND, subject to availability and location.", "/produits/arbres/", null, "olivierBonsai"],
+      ["Strelitzia Augusta", "From 250 TND, subject to availability and location.", "/produits/arbres/", "/strelitzia-augusta.jpeg", "strelitzia"],
+      ["Bonsai olive tree", "From 4,000 TND, subject to availability and location.", "/produits/arbres/", "/olivier-bonsai.jpeg", "olivierBonsai"],
     ],
     relatedH2: "Our most requested pages",
     related: [
@@ -47,20 +49,22 @@ const HUB_TEXT = {
       ["Delivery zones", "/livraison/", "Greater Tunis, Nabeul, Sousse, Sfax..."],
       ["Gardening blog", "/blog/", "Laying and care advice"],
     ],
+    faqH2: "Frequently asked questions about our products",
+    faq: [["Which products are available?", "Paspalum lawn, American lawn, decorative palms, Strelitzia Augusta and bonsai olive trees are marked available. Topsoil has been out of stock since 09/11/2026."], ["What is the American lawn price?", "American lawn has the same rate as Paspalum: from 9.9 DT/sqm from 50 sqm. Smaller areas are quoted."], ["How do I request a price for an ornamental tree?", "Send your city, a photo of the location and the product you want on WhatsApp for a tailored quote."]],
   },
   ar: {
     label: "المنتجات",
-    title: "منتجاتنا | عشب باسبالوم وعشب أمريكي ونخيل - Gazon Tunisie",
-    metaDescription: "اكتشفوا منتجات Gazon Tunisie: عشب باسبالوم، عشب أمريكي ونخيل زينة، مع توصيل حسب العرض في كل تونس.",
+    title: "منتجاتنا | عشب ونخيل وأشجار زينة في تونس - Gazon Tunisie",
+    metaDescription: "اكتشفوا منتجات Gazon Tunisie: عشب باسبالوم، عشب أمريكي، نخيل زينة، ستريليتزيا أوغوستا وزيتون بونساي، مع توصيل حسب العرض في تونس.",
     eyebrow: "الكتالوج",
     h1: "منتجاتنا",
-    intro: "تركز Gazon Tunisie على ثلاثة حلول للمساحات الخارجية: عشب باسبالوم، عشب أمريكي ونخيل زينة. اطلبوا عرض السعر عبر واتساب مع المساحة والعنوان.",
+    intro: "توفر Gazon Tunisie عشب باسبالوم، عشباً أمريكياً، نخيل زينة، ستريليتزيا أوغوستا وزيتون بونساي. اطلبوا عرض السعر عبر واتساب مع حاجتكم والعنوان.",
     cards: [
       ["عشب باسبالوم", "ابتداءً من 9.9 دينار/م² من 50 م². أقل من ذلك: عرض سعر.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
       ["عشب أمريكي", "ابتداءً من 9.9 دينار/م² من 50 م²، بنفس سعر الباسبالوم.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
       ["نخلة", "500 دينار/م، مع عرض سعر ومصاريف التوصيل.", "/palmier-tunisie/", "/palmier-classique.jpeg"],
-      ["ستريليتزيا أوغوستا", "ابتداءً من 250 دينار، حسب التوفر والموقع.", "/produits/arbres/", null, "strelitzia"],
-      ["زيتون بونساي", "ابتداءً من 4000 دينار، حسب التوفر والموقع.", "/produits/arbres/", null, "olivierBonsai"],
+      ["ستريليتزيا أوغوستا", "ابتداءً من 250 دينار، حسب التوفر والموقع.", "/produits/arbres/", "/strelitzia-augusta.jpeg", "strelitzia"],
+      ["زيتون بونساي", "ابتداءً من 4000 دينار، حسب التوفر والموقع.", "/produits/arbres/", "/olivier-bonsai.jpeg", "olivierBonsai"],
     ],
     relatedH2: "أكثر صفحاتنا طلباً",
     related: [
@@ -69,6 +73,8 @@ const HUB_TEXT = {
       ["مناطق التوصيل", "/livraison/", "تونس الكبرى، نابل، سوسة، صفاقس..."],
       ["مدونة البستنة", "/blog/", "نصائح التركيب والعناية"],
     ],
+    faqH2: "أسئلة شائعة حول منتجاتنا",
+    faq: [["ما هي المنتجات المتوفرة؟", "العشب الباسبالوم والعشب الأمريكي ونخيل الزينة وستريليتزيا أوغوستا وزيتون بونساي متوفرة حسب المعلومات الحالية. التربة الزراعية غير متوفرة منذ 09/11/2026."], ["هل سعر العشب الأمريكي مثل الباسبالوم؟", "نعم، العشب الأمريكي بنفس سعر الباسبالوم: ابتداءً من 9.9 دينار/م² من 50 م². المساحات الأصغر حسب عرض السعر."], ["كيف أطلب سعر شجرة زينة؟", "أرسلوا مدينتكم وصورة المكان والمنتج المطلوب عبر واتساب للحصول على عرض سعر مناسب." ]],
   },
 };
 
@@ -87,13 +93,14 @@ function hubPage(lang) {
     sections: [
       {
         type: "cards",
-        cards: t.cards.map(([title, text, path, image]) => ({ title, text, path: localizedPath(path, lang), image })),
+        cards: t.cards.map(([title, text, path, image, inventoryKey]) => ({ title, text, path: localizedPath(path, lang), image, availability: inventoryKey ? [inventoryKey] : undefined, lang })),
       },
       {
         type: "related",
         h2: t.relatedH2,
         links: t.related.map(([label, path, description]) => ({ label, path: localizedPath(path, lang), description })),
       },
+      { type: "faq", h2: t.faqH2, items: t.faq.map(([q, a]) => ({ q, a })) },
     ],
   });
 }
@@ -389,7 +396,7 @@ const LIGHT_CATEGORY_TEXT = {
       h1: "Arbres de décoration",
       intro: "Découvrez nos arbres de décoration. Les prix sont indiqués à partir de ; les frais de livraison et la main-d'œuvre sont calculés séparément selon l'emplacement, sur devis.",
       label: "Arbres de décoration",
-      heroImage: null,
+      heroImage: "/strelitzia-augusta.jpeg",
       table: { h2: "Nos arbres de décoration", headers: ["Produit", "Prix à partir de", "Livraison et main-d'œuvre"], rows: [["Strelitzia Augusta", "250 TND", "Calculées à part selon l'emplacement, sur devis"], ["Olivier bonsaï", "4 000 TND", "Calculées à part selon l'emplacement, sur devis"]] },
       listH2: "Nos prix de départ",
       list: ["Strelitzia Augusta : à partir de 250 TND", "Olivier bonsaï : à partir de 4 000 TND", "Frais de livraison calculés à part", "Main-d'œuvre calculée à part selon l'emplacement"],
@@ -584,6 +591,10 @@ function lightCategoryPage(key, lang) {
   const t = LIGHT_CATEGORY_TEXT[key][lang];
   const basePath = `/produits/${key}/`;
   const availability = key === "arbres" ? ["strelitzia", "olivierBonsai"] : undefined;
+  const products = key === "arbres" ? [
+    { key: "strelitzia-augusta", name: "Strelitzia Augusta", price: 250, currency: "TND", unit: "plant", description: t.metaDescription, image: "/strelitzia-augusta.jpeg", path: `${basePath}#strelitzia-augusta` },
+    { key: "olivier-bonsai", name: "Olivier bonsaï", price: 4000, currency: "TND", unit: "plant", description: t.metaDescription, image: "/olivier-bonsai.jpeg", path: `${basePath}#olivier-bonsai` },
+  ] : undefined;
   return renderContentPage({
     basePath,
     lang,
@@ -593,6 +604,7 @@ function lightCategoryPage(key, lang) {
     h1: t.h1,
     intro: t.intro,
     availability,
+    products,
     heroImage: t.heroImage ? { src: t.heroImage, alt: t.h1 } : undefined,
     breadcrumb: [
       { label: HUB_TEXT[lang].label, path: localizedPath("/produits/", lang) },

@@ -4,7 +4,7 @@
 const UI = {
   fr: {
     nav: { home: "Accueil", products: "Produits", services: "Services", delivery: "Livraison", blog: "Blog", why: "Pourquoi nous choisir", contact: "Contact" },
-    productsMenu: { gazon: "Gazon américain & Paspalum", palmiers: "Palmier", all: "Voir les produits" },
+    productsMenu: { gazon: "Gazon américain & Paspalum", palmiers: "Palmier", strelitzia: "Strelitzia Augusta", olivier: "Olivier bonsaï", all: "Voir les produits" },
     servicesMenu: { poseGazon: "Pose de gazon", plantationPalmier: "Plantation de palmier", all: "Tous nos services" },
     deliveryMenu: { allZones: "Toutes les zones desservies" },
     footer: {
@@ -37,7 +37,7 @@ const UI = {
   },
   en: {
     nav: { home: "Home", products: "Products", services: "Services", delivery: "Delivery", blog: "Blog", why: "Why choose us", contact: "Contact" },
-    productsMenu: { gazon: "American & Paspalum lawn", palmiers: "Palm tree", all: "View products" },
+    productsMenu: { gazon: "American & Paspalum lawn", palmiers: "Palm tree", strelitzia: "Strelitzia Augusta", olivier: "Bonsai olive tree", all: "View products" },
     servicesMenu: { poseGazon: "Lawn laying", plantationPalmier: "Palm tree planting", all: "All our services" },
     deliveryMenu: { allZones: "All delivery zones" },
     footer: {
@@ -70,7 +70,7 @@ const UI = {
   },
   ar: {
     nav: { home: "الرئيسية", products: "منتجاتنا", services: "خدماتنا", delivery: "التوصيل", blog: "المدونة", why: "لماذا نحن", contact: "اتصل بنا" },
-    productsMenu: { gazon: "عشب أمريكي وباسبالوم", palmiers: "نخلة", all: "المنتجات" },
+    productsMenu: { gazon: "عشب أمريكي وباسبالوم", palmiers: "نخلة", strelitzia: "ستريليتزيا أوغوستا", olivier: "زيتون بونساي", all: "المنتجات" },
     servicesMenu: { poseGazon: "تركيب العشب", plantationPalmier: "غرس النخيل", all: "كل خدماتنا" },
     deliveryMenu: { allZones: "كل مناطق التوصيل" },
     footer: {

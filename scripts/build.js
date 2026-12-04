@@ -80,6 +80,8 @@ function buildLlmsTxt() {
 - Comparaison Paspalum/américain : ${SITE.domain}/difference-paspalum-gazon-americain/
 - Pose de gazon : ${SITE.domain}/services/pose-gazon/
 - Palmier décoratif : ${SITE.domain}/palmier-tunisie/
+- Strelitzia Augusta : ${SITE.domain}/produits/arbres/
+- Olivier bonsaï : ${SITE.domain}/produits/arbres/
 
 ## Zones prioritaires
 

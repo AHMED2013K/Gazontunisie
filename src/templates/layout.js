@@ -14,6 +14,8 @@ function getNav(lang) {
       children: [
         { label: t.productsMenu.gazon, path: localizedPath("/gazon-tunisie/", lang) },
         { label: t.productsMenu.palmiers, path: localizedPath("/palmier-tunisie/", lang) },
+        { label: t.productsMenu.strelitzia, path: localizedPath("/produits/arbres/", lang) },
+        { label: t.productsMenu.olivier, path: localizedPath("/produits/arbres/", lang) },
         { label: t.productsMenu.all, path: localizedPath("/produits/", lang) },
       ],
     },

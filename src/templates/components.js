@@ -112,8 +112,7 @@ function renderCards({ h2, intro, cards }) {
             (card) => `
           <a class="info-card" href="${card.path}">
             ${card.image ? `<div class="info-card-image"><img src="${card.image}" alt="${card.title}" loading="lazy" decoding="async"${sizeAttrs(card.image)} /></div>` : ""}<div class="info-card-body">
-              <h3>${card.title}</h3>
-              <p>${card.text}</p>
+              <h3>${card.title}</h3>${card.availability && card.availability.length ? renderAvailability(card.availability, card.lang || "fr") : ""}<p>${card.text}</p>
             </div>
           </a>`
           )
