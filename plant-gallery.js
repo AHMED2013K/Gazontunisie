@@ -6,8 +6,20 @@
     var current = 0;
     var timer;
 
+    function load(index) {
+      var slide = slides[(index + slides.length) % slides.length];
+      var image = slide.querySelector("img[data-gallery-src]");
+      if (image) {
+        image.src = image.dataset.gallerySrc;
+        image.removeAttribute("data-gallery-src");
+      }
+    }
+
     function show(index) {
       current = (index + slides.length) % slides.length;
+      load(current);
+      load(current + 1);
+      load(current - 1);
       slides.forEach(function (slide, i) { slide.classList.toggle("is-active", i === current); });
       dots.forEach(function (dot, i) { dot.setAttribute("aria-selected", i === current ? "true" : "false"); });
     }
@@ -21,6 +33,7 @@
     gallery.addEventListener("mouseleave", start);
     gallery.addEventListener("focusin", stop);
     gallery.addEventListener("focusout", start);
+    show(0);
     if (!window.matchMedia || !window.matchMedia("(prefers-reduced-motion: reduce)").matches) start();
   });
 })();

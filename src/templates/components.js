@@ -146,7 +146,7 @@ function renderProductGallery({ id, h2, intro, items, lang = "fr" }) {
       ${h2 ? `<h2>${h2}</h2>` : ""}${intro ? `<p>${intro}</p>` : ""}
       <div class="product-gallery-frame">
         ${items.map((item, index) => `<figure class="product-gallery-slide${index === 0 ? " is-active" : ""}" data-gallery-slide>
-          <img src="${item.image}" alt="${item.alt}" loading="${index === 0 ? "eager" : "lazy"}" decoding="async"${sizeAttrs(item.image)} />
+          <img ${index === 0 ? `src="${item.image}"` : `data-gallery-src="${item.image}"`} alt="${item.alt}" loading="${index === 0 ? "eager" : "lazy"}"${index === 0 ? ' fetchpriority="high"' : ""} decoding="async"${sizeAttrs(item.image)} />
           <figcaption><strong>${item.label}</strong><a class="pill-button" data-conversion="whatsapp-product" href="${buildWhatsAppUrl(item.message)}" target="_blank" rel="noreferrer">${labels.order}</a></figcaption>
         </figure>`).join("")}
         <button class="product-gallery-control product-gallery-prev" type="button" data-gallery-prev aria-label="${labels.previous}">‹</button>
