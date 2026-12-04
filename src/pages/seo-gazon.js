@@ -124,7 +124,7 @@ function pageFor(topic, angle, lang, index) {
     basePath,
     lang,
     title: `${c.title} | Gazon Tunisie`,
-    metaDescription: `${c.intro} Prix à partir de 9 DT/m² dès 50 m², livraison sur devis en Tunisie.`,
+    metaDescription: `${c.intro} Prix à partir de 9.9 DT/m² dès 50 m², livraison sur devis en Tunisie.`,
     eyebrow: lang === "en" ? "Lawn guide" : lang === "ar" ? "دليل العشب" : "Guide gazon",
     h1: c.title,
     intro: c.intro,

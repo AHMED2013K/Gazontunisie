@@ -17,7 +17,7 @@ const villes = [
       fr: {
         metaTitle: "Gazon naturel & Palmier Grand Tunis - Gazon Tunisie",
         metaDescription:
-          "Gazon naturel et palmiers décoratifs livrés partout à Grand Tunis (Tunis, Ariana, Ben Arous, Manouba). Gazon 15 ou 9 DT/m² selon la surface, palmier 490 DT/m.",
+          "Gazon naturel et palmiers décoratifs livrés partout à Grand Tunis (Tunis, Ariana, Ben Arous, Manouba). Gazon 15 ou 9.9 DT/m² selon la surface, palmier 490 DT/m.",
         h1: "Gazon naturel et palmier dans le Grand Tunis",
         intro:
           "Le Grand Tunis (Tunis, Ariana, Ben Arous et Manouba) est l'une des régions que nous desservons pour le gazon naturel en rouleau. Que vous aménagiez un jardin de villa à La Marsa, un espace vert à Ariana ou les abords d'un local professionnel à Ben Arous, notre équipe organise la livraison et peut vous conseiller sur la pose.",
@@ -33,7 +33,7 @@ const villes = [
       en: {
         metaTitle: "Natural Lawn & Palm Tree Greater Tunis - Gazon Tunisie",
         metaDescription:
-          "Natural lawn and decorative palm trees delivered across Greater Tunis (Tunis, Ariana, Ben Arous, Manouba). Lawn 15 or 9 DT/sqm depending on area, palm tree 490 DT/m.",
+          "Natural lawn and decorative palm trees delivered across Greater Tunis (Tunis, Ariana, Ben Arous, Manouba). Lawn 15 or 9.9 DT/sqm depending on area, palm tree 490 DT/m.",
         h1: "Natural lawn and palm tree in Greater Tunis",
         intro:
           "Greater Tunis (Tunis, Ariana, Ben Arous and Manouba) is one of the regions we serve for natural rolled lawn. Whether you are landscaping a villa garden in La Marsa, a green space in Ariana, or the surroundings of a business premises in Ben Arous, our team organises delivery and can advise you on installation.",
@@ -49,7 +49,7 @@ const villes = [
       ar: {
         metaTitle: "عشب طبيعي ونخيل تونس الكبرى - Gazon Tunisie",
         metaDescription:
-          "عشب طبيعي ونخيل زينة يُوصَّلان في كامل تونس الكبرى (تونس، أريانة، بن عروس، منوبة). عشب بسعر 15 أو 9 دينار/م² حسب المساحة، نخلة بسعر 490 دينار/م.",
+          "عشب طبيعي ونخيل زينة يُوصَّلان في كامل تونس الكبرى (تونس، أريانة، بن عروس، منوبة). عشب بسعر 15 أو 9.9 دينار/م² حسب المساحة، نخلة بسعر 490 دينار/م.",
         h1: "عشب طبيعي ونخيل في تونس الكبرى",
         intro:
           "تُعد تونس الكبرى (تونس، أريانة، بن عروس ومنوبة) إحدى الجهات التي نخدمها للعشب الطبيعي على شكل لفائف. سواء كنتم تُهيّئون حديقة فيلا بالمرسى أو مساحة خضراء بأريانة أو محيط مقر مهني ببن عروس، يتكفل فريقنا بتنظيم التوصيل ويمكنه إرشادكم حول التركيب.",
@@ -72,7 +72,7 @@ const villes = [
       fr: {
         metaTitle: "Gazon naturel & Palmier Nabeul | Livraison en Tunisie - Gazon Tunisie",
         metaDescription:
-          "Gazon Tunisie est basé à Nabeul : gazon naturel 15 ou 9 DT/m² selon la surface, palmiers décoratifs 490 DT/m, livrés dans toute la région.",
+          "Gazon Tunisie est basé à Nabeul : gazon naturel 15 ou 9.9 DT/m² selon la surface, palmiers décoratifs 490 DT/m, livrés dans toute la région.",
         h1: "Gazon naturel et palmier à Nabeul",
         intro:
           "Nabeul est la région où se trouve notre dépôt Gazon Tunisie. C'est ici que nous préparons chaque commande de gazon en rouleau et de palmiers avant expédition, ce qui nous vaut les délais les plus courts de tout notre réseau et les frais de livraison les plus bas de Tunisie.",
@@ -88,7 +88,7 @@ const villes = [
       en: {
         metaTitle: "Natural Lawn & Palm Tree Nabeul | Gazon Tunisie",
         metaDescription:
-          "Gazon Tunisie is based in Nabeul: natural lawn 15 or 9 DT/sqm depending on area, decorative palm trees 490 DT/m, delivered across the region.",
+          "Gazon Tunisie is based in Nabeul: natural lawn 15 or 9.9 DT/sqm depending on area, decorative palm trees 490 DT/m, delivered across the region.",
         h1: "Natural lawn and palm tree in Nabeul",
         intro:
           "Nabeul is home to our Gazon Tunisie depot. This is where every order of rolled lawn and palm trees is prepared before shipping, which is why we offer the shortest lead times in our entire network and the lowest delivery fees in Tunisia.",
@@ -104,7 +104,7 @@ const villes = [
       ar: {
         metaTitle: "عشب طبيعي ونخيل نابل | التوصيل في تونس - Gazon Tunisie",
         metaDescription:
-          "Gazon Tunisie مقرها نابل: عشب طبيعي بسعر 15 أو 9 دينار/م² حسب المساحة ونخيل زينة بسعر 490 دينار/م يُوصَّلان في كل الجهة.",
+          "Gazon Tunisie مقرها نابل: عشب طبيعي بسعر 15 أو 9.9 دينار/م² حسب المساحة ونخيل زينة بسعر 490 دينار/م يُوصَّلان في كل الجهة.",
         h1: "عشب طبيعي ونخيل في نابل",
         intro:
           "نابل هي المنطقة التي يوجد بها مستودع Gazon Tunisie. هنا نُحضّر كل طلبية من العشب الطبيعي والنخيل قبل الشحن، مما يمنحنا أقصر الآجال في كل شبكتنا وأدنى مصاريف توصيل في تونس.",
@@ -127,7 +127,7 @@ const villes = [
       fr: {
         metaTitle: "Gazon naturel & Palmier Sousse | Livraison sur devis - Gazon Tunisie",
         metaDescription:
-          "Gazon naturel 15 ou 9 DT/m² selon la surface, palmiers décoratifs 490 DT/m, livrés à Sousse. Livraison organisée sur devis, contactez Gazon Tunisie par WhatsApp.",
+          "Gazon naturel 15 ou 9.9 DT/m² selon la surface, palmiers décoratifs 490 DT/m, livrés à Sousse. Livraison organisée sur devis, contactez Gazon Tunisie par WhatsApp.",
         h1: "Gazon naturel et palmier à Sousse",
         intro:
           "Sousse et sa région (Port El Kantaoui, Kalâa Kebira, Hammam Sousse) font partie des zones que nous desservons régulièrement pour le gazon naturel en rouleau et les palmiers décoratifs. La livraison y est organisée sur devis : nous calculons le tarif exact selon votre adresse et le volume de la commande.",
@@ -142,7 +142,7 @@ const villes = [
       en: {
         metaTitle: "Natural Lawn & Palm Tree Sousse | Gazon Tunisie",
         metaDescription:
-          "Natural lawn 15 or 9 DT/sqm depending on area, decorative palm trees 490 DT/m, delivered to Sousse. Delivery arranged on quote, contact Gazon Tunisie on WhatsApp.",
+          "Natural lawn 15 or 9.9 DT/sqm depending on area, decorative palm trees 490 DT/m, delivered to Sousse. Delivery arranged on quote, contact Gazon Tunisie on WhatsApp.",
         h1: "Natural lawn and palm tree in Sousse",
         intro:
           "Sousse and its area (Port El Kantaoui, Kalâa Kebira, Hammam Sousse) are among the zones we regularly serve with natural rolled lawn and decorative palm trees. Delivery there is arranged on quote: we calculate the exact rate based on your address and order volume.",
@@ -157,7 +157,7 @@ const villes = [
       ar: {
         metaTitle: "عشب طبيعي ونخيل سوسة | توصيل حسب الطلب - Gazon Tunisie",
         metaDescription:
-          "عشب طبيعي بسعر 15 أو 9 دينار/م² حسب المساحة ونخيل زينة بسعر 490 دينار/م يُوصَّلان إلى سوسة. توصيل مُنظّم حسب الطلب، تواصلوا مع Gazon Tunisie عبر واتساب.",
+          "عشب طبيعي بسعر 15 أو 9.9 دينار/م² حسب المساحة ونخيل زينة بسعر 490 دينار/م يُوصَّلان إلى سوسة. توصيل مُنظّم حسب الطلب، تواصلوا مع Gazon Tunisie عبر واتساب.",
         h1: "عشب طبيعي ونخيل في سوسة",
         intro:
           "تُعد سوسة وجهتها (بورت الكانتاوي، قلعة كبيرة، حمام سوسة) من بين المناطق التي نخدمها بانتظام بالعشب الطبيعي على شكل لفائف والنخيل الزينة. يُنظَّم التوصيل هناك حسب الطلب: نحسب التعريفة الدقيقة حسب عنوانكم وحجم الطلبية.",
@@ -387,7 +387,7 @@ const villes = [
       fr: {
         metaTitle: "Gazon naturel & Palmier Hammamet - Gazon Tunisie",
         metaDescription:
-          "Gazon naturel 15 ou 9 DT/m² selon la surface, palmiers décoratifs 490 DT/m, livrés à Hammamet, idéal pour villas et hôtels. Commandez via Gazon Tunisie.",
+          "Gazon naturel 15 ou 9.9 DT/m² selon la surface, palmiers décoratifs 490 DT/m, livrés à Hammamet, idéal pour villas et hôtels. Commandez via Gazon Tunisie.",
         h1: "Gazon naturel et palmier à Hammamet",
         intro:
           "Hammamet fait partie du gouvernorat de Nabeul, l'une des régions que nous desservons pour le gazon naturel et le palmier décoratif. Ville touristique par excellence, Hammamet compte de nombreuses villas, résidences et complexes hôteliers pour lesquels le gazon en rouleau et le palmier décoratif sont des choix d'aménagement très demandés.",
@@ -402,7 +402,7 @@ const villes = [
       en: {
         metaTitle: "Natural Lawn & Palm Tree Hammamet - Gazon Tunisie",
         metaDescription:
-          "Natural lawn 15 or 9 DT/sqm depending on area, decorative palm trees 490 DT/m, delivered to Hammamet, ideal for villas and hotels. Order with Gazon Tunisie.",
+          "Natural lawn 15 or 9.9 DT/sqm depending on area, decorative palm trees 490 DT/m, delivered to Hammamet, ideal for villas and hotels. Order with Gazon Tunisie.",
         h1: "Natural lawn and palm tree in Hammamet",
         intro:
           "Hammamet is part of Nabeul governorate, one of the regions we serve for natural lawn and the decorative palm tree. A quintessential tourist town, Hammamet has many villas, residences and hotel complexes for which rolled lawn and decorative palm trees are highly sought-after landscaping choices.",
@@ -417,7 +417,7 @@ const villes = [
       ar: {
         metaTitle: "عشب طبيعي ونخيل الحمامات - Gazon Tunisie",
         metaDescription:
-          "عشب طبيعي بسعر 15 أو 9 دينار/م² حسب المساحة ونخيل زينة بسعر 490 دينار/م يُوصَّلان إلى الحمامات، مثالي للفيلات والفنادق. اطلبوا عبر Gazon Tunisie.",
+          "عشب طبيعي بسعر 15 أو 9.9 دينار/م² حسب المساحة ونخيل زينة بسعر 490 دينار/م يُوصَّلان إلى الحمامات، مثالي للفيلات والفنادق. اطلبوا عبر Gazon Tunisie.",
         h1: "عشب طبيعي ونخيل في الحمامات",
         intro:
           "تنتمي الحمامات إلى ولاية نابل، إحدى الجهات التي نخدمها للعشب الطبيعي ونخيل الزينة. مدينة سياحية بامتياز، تضم الحمامات العديد من الفيلات والمساكن والمجمعات الفندقية التي يُعد فيها العشب على شكل لفائف والنخيل الزينة خيارات تهيئة مطلوبة جداً.",
@@ -439,7 +439,7 @@ const villes = [
       fr: {
         metaTitle: "Gazon naturel & Palmier Tunis | Livraison en Tunisie - Gazon Tunisie",
         metaDescription:
-          "Gazon naturel 15 ou 9 DT/m² selon la surface, palmiers décoratifs 490 DT/m, livrés à Tunis ville. Devis rapide par WhatsApp avec Gazon Tunisie.",
+          "Gazon naturel 15 ou 9.9 DT/m² selon la surface, palmiers décoratifs 490 DT/m, livrés à Tunis ville. Devis rapide par WhatsApp avec Gazon Tunisie.",
         h1: "Gazon naturel et palmier à Tunis",
         intro:
           "Tunis ville fait partie du Grand Tunis, l'une des régions que nous desservons pour le gazon naturel et le palmier décoratif. Entre appartements avec terrasse et villas avec jardin, la capitale a des besoins d'aménagement très variés que nous accompagnons au quotidien.",
@@ -454,7 +454,7 @@ const villes = [
       en: {
         metaTitle: "Natural Lawn & Palm Tree Tunis | Gazon Tunisie",
         metaDescription:
-          "Natural lawn 15 or 9 DT/sqm depending on area, decorative palm trees 490 DT/m, delivered to Tunis city. Fast quote on WhatsApp with Gazon Tunisie.",
+          "Natural lawn 15 or 9.9 DT/sqm depending on area, decorative palm trees 490 DT/m, delivered to Tunis city. Fast quote on WhatsApp with Gazon Tunisie.",
         h1: "Natural lawn and palm tree in Tunis",
         intro:
           "Tunis city is part of Greater Tunis, one of the regions we serve for natural lawn and the decorative palm tree. Between apartments with a terrace and villas with a garden, the capital has very varied landscaping needs that we support daily.",
@@ -469,7 +469,7 @@ const villes = [
       ar: {
         metaTitle: "عشب طبيعي ونخيل تونس | التوصيل في تونس - Gazon Tunisie",
         metaDescription:
-          "عشب طبيعي بسعر 15 أو 9 دينار/م² حسب المساحة ونخيل زينة بسعر 490 دينار/م يُوصَّلان إلى مدينة تونس. عرض سعر سريع عبر واتساب مع Gazon Tunisie.",
+          "عشب طبيعي بسعر 15 أو 9.9 دينار/م² حسب المساحة ونخيل زينة بسعر 490 دينار/م يُوصَّلان إلى مدينة تونس. عرض سعر سريع عبر واتساب مع Gazon Tunisie.",
         h1: "عشب طبيعي ونخيل في تونس",
         intro:
           "تنتمي مدينة تونس إلى تونس الكبرى، إحدى الجهات التي نخدمها للعشب الطبيعي ونخيل الزينة. بين شقق ذات تراس وفيلات ذات حديقة، تتنوع احتياجات تهيئة العاصمة كثيراً ونرافقها يومياً.",
@@ -491,7 +491,7 @@ const villes = [
       fr: {
         metaTitle: "Gazon naturel & Palmier Ariana | Livraison en Tunisie - Gazon Tunisie",
         metaDescription:
-          "Gazon naturel 15 ou 9 DT/m² selon la surface, palmiers décoratifs 490 DT/m, livrés à Ariana. Ville verte du Grand Tunis, devis rapide par WhatsApp.",
+          "Gazon naturel 15 ou 9.9 DT/m² selon la surface, palmiers décoratifs 490 DT/m, livrés à Ariana. Ville verte du Grand Tunis, devis rapide par WhatsApp.",
         h1: "Gazon naturel et palmier à Ariana",
         intro:
           "Ariana fait partie du Grand Tunis, l'une des régions que nous desservons pour le gazon naturel et le palmier décoratif. Surnommée historiquement la ville des jardins, Ariana compte de nombreuses villas avec espaces verts pour lesquelles le gazon et le palmier sont des choix d'aménagement naturels.",
@@ -506,7 +506,7 @@ const villes = [
       en: {
         metaTitle: "Natural Lawn & Palm Tree Ariana | Gazon Tunisie",
         metaDescription:
-          "Natural lawn 15 or 9 DT/sqm depending on area, decorative palm trees 490 DT/m, delivered to Ariana. Greater Tunis' garden city, fast quote on WhatsApp.",
+          "Natural lawn 15 or 9.9 DT/sqm depending on area, decorative palm trees 490 DT/m, delivered to Ariana. Greater Tunis' garden city, fast quote on WhatsApp.",
         h1: "Natural lawn and palm tree in Ariana",
         intro:
           "Ariana is part of Greater Tunis, one of the regions we serve for natural lawn and the decorative palm tree. Historically known as the city of gardens, Ariana has many villas with green spaces for which lawn and palm trees are natural landscaping choices.",
@@ -521,7 +521,7 @@ const villes = [
       ar: {
         metaTitle: "عشب طبيعي ونخيل أريانة | التوصيل في تونس - Gazon Tunisie",
         metaDescription:
-          "عشب طبيعي بسعر 15 أو 9 دينار/م² حسب المساحة ونخيل زينة بسعر 490 دينار/م يُوصَّلان إلى أريانة. مدينة الحدائق في تونس الكبرى، عرض سعر سريع عبر واتساب.",
+          "عشب طبيعي بسعر 15 أو 9.9 دينار/م² حسب المساحة ونخيل زينة بسعر 490 دينار/م يُوصَّلان إلى أريانة. مدينة الحدائق في تونس الكبرى، عرض سعر سريع عبر واتساب.",
         h1: "عشب طبيعي ونخيل في أريانة",
         intro:
           "تنتمي أريانة إلى تونس الكبرى، إحدى الجهات التي نخدمها للعشب الطبيعي ونخيل الزينة. المعروفة تاريخياً بمدينة الحدائق، تضم أريانة العديد من الفيلات ذات المساحات الخضراء التي يُعد فيها العشب والنخيل خيارات تهيئة طبيعية.",
@@ -543,7 +543,7 @@ const villes = [
       fr: {
         metaTitle: "Gazon naturel & Palmier La Marsa | Livraison en Tunisie - Gazon Tunisie",
         metaDescription:
-          "Gazon naturel 15 ou 9 DT/m² selon la surface, palmiers décoratifs 490 DT/m, livrés à La Marsa. Idéal pour les villas en bord de mer, devis via WhatsApp.",
+          "Gazon naturel 15 ou 9.9 DT/m² selon la surface, palmiers décoratifs 490 DT/m, livrés à La Marsa. Idéal pour les villas en bord de mer, devis via WhatsApp.",
         h1: "Gazon naturel et palmier à La Marsa",
         intro:
           "La Marsa fait partie du Grand Tunis, l'une des régions que nous desservons pour le gazon naturel et le palmier décoratif. Cette banlieue balnéaire prisée compte de nombreuses villas avec jardins en bord de mer, où le palmier décoratif est un choix d'aménagement particulièrement recherché.",
@@ -558,7 +558,7 @@ const villes = [
       en: {
         metaTitle: "Natural Lawn & Palm Tree La Marsa | Gazon Tunisie",
         metaDescription:
-          "Natural lawn 15 or 9 DT/sqm depending on area, decorative palm trees 490 DT/m, delivered to La Marsa. Ideal for seaside villas, quote via WhatsApp.",
+          "Natural lawn 15 or 9.9 DT/sqm depending on area, decorative palm trees 490 DT/m, delivered to La Marsa. Ideal for seaside villas, quote via WhatsApp.",
         h1: "Natural lawn and palm tree in La Marsa",
         intro:
           "La Marsa is part of Greater Tunis, one of the regions we serve for natural lawn and the decorative palm tree. This sought-after seaside suburb has many villas with gardens by the sea, where the decorative palm tree is a particularly popular landscaping choice.",
@@ -573,7 +573,7 @@ const villes = [
       ar: {
         metaTitle: "عشب طبيعي ونخيل المرسى | التوصيل في تونس - Gazon Tunisie",
         metaDescription:
-          "عشب طبيعي بسعر 15 أو 9 دينار/م² حسب المساحة ونخيل زينة بسعر 490 دينار/م يُوصَّلان إلى المرسى. مثالي للفيلات الساحلية، عرض سعر عبر واتساب.",
+          "عشب طبيعي بسعر 15 أو 9.9 دينار/م² حسب المساحة ونخيل زينة بسعر 490 دينار/م يُوصَّلان إلى المرسى. مثالي للفيلات الساحلية، عرض سعر عبر واتساب.",
         h1: "عشب طبيعي ونخيل في المرسى",
         intro:
           "تنتمي المرسى إلى تونس الكبرى، إحدى الجهات التي نخدمها للعشب الطبيعي ونخيل الزينة. تضم هذه الضاحية الساحلية المرغوبة العديد من الفيلات ذات الحدائق المطلة على البحر، حيث يُعد نخيل الزينة خياراً مطلوباً بشكل خاص.",

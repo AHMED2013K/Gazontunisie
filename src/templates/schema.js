@@ -49,7 +49,7 @@ function localBusiness({ areaServed } = {}) {
     ],
     telephone: SITE.phoneE164,
     email: SITE.email,
-    priceRange: "9 DT - 500 DT",
+    priceRange: "9.9 DT - 500 DT",
     currenciesAccepted: "TND",
     paymentAccepted: "Acompte à la confirmation, solde à la livraison ou après la pose",
     address: {
@@ -132,7 +132,7 @@ function breadcrumbList(items) {
 // déclarée à Google.
 // `priceHigh` : à passer uniquement pour un produit à tarif dégressif. Le schema
 // devient alors une fourchette (AggregateOffer lowPrice/highPrice) au lieu d'un
-// prix unique — déclarer 9 DT/m² seul serait faux pour une commande sous le seuil.
+// prix unique — déclarer 9,9 DT/m² seul serait faux pour une commande sous le seuil.
 function product({ key, name, price, priceHigh, currency, unit, description, image, path }) {
   const isRange = typeof priceHigh === "number" && priceHigh !== price;
   const offer = {

@@ -12,7 +12,7 @@ const HUB_TEXT = {
     h1: "Nos produits",
     intro: "Gazon Tunisie se concentre sur trois solutions pour vos extérieurs : gazon Paspalum, gazon américain et palmier décoratif. Demandez votre devis sur WhatsApp avec votre surface et votre adresse.",
     cards: [
-      ["Gazon Paspalum", "À partir de 9 DT/m² dès 50 m². Sous 50 m² : sur devis.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
+      ["Gazon Paspalum", "À partir de 9.9 DT/m² dès 50 m². Sous 50 m² : sur devis.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
       ["Gazon américain", "Une solution naturelle à comparer selon votre terrain.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
       ["Palmier", "500 DT/m, sur devis avec prix de livraison.", "/palmier-tunisie/", "/palmier-classique.jpeg"],
       ["Arbres de décoration", "Strelitzia Augusta dès 250 TND et olivier bonsaï dès 4 000 TND, sur devis.", "/produits/arbres/", "/palmier-classique.jpeg"],
@@ -33,7 +33,7 @@ const HUB_TEXT = {
     h1: "Our products",
     intro: "Gazon Tunisie focuses on three outdoor solutions: Paspalum lawn, American lawn and decorative palm trees. Request your WhatsApp quote with your area and address.",
     cards: [
-      ["Paspalum lawn", "From 9 DT/sqm from 50 sqm. Under 50 sqm: quoted.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
+      ["Paspalum lawn", "From 9.9 DT/sqm from 50 sqm. Under 50 sqm: quoted.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
       ["American lawn", "A natural solution to compare according to your land.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
       ["Palm tree", "500 DT/m, quoted with delivery price.", "/palmier-tunisie/", "/palmier-classique.jpeg"],
       ["Decorative trees", "Strelitzia Augusta from 250 TND and bonsai olive tree from 4,000 TND, quoted.", "/produits/arbres/", "/palmier-classique.jpeg"],
@@ -54,7 +54,7 @@ const HUB_TEXT = {
     h1: "منتجاتنا",
     intro: "تركز Gazon Tunisie على ثلاثة حلول للمساحات الخارجية: عشب باسبالوم، عشب أمريكي ونخيل زينة. اطلبوا عرض السعر عبر واتساب مع المساحة والعنوان.",
     cards: [
-      ["عشب باسبالوم", "ابتداءً من 9 دينار/م² من 50 م². أقل من ذلك: عرض سعر.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
+      ["عشب باسبالوم", "ابتداءً من 9.9 دينار/م² من 50 م². أقل من ذلك: عرض سعر.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
       ["عشب أمريكي", "حل طبيعي تتم مقارنته حسب أرضكم.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
       ["نخلة", "500 دينار/م، مع عرض سعر ومصاريف التوصيل.", "/palmier-tunisie/", "/palmier-classique.jpeg"],
       ["أشجار زينة", "ستريليتزيا أوغوستا ابتداءً من 250 دينار وزيتون بونساي ابتداءً من 4000 دينار، حسب العرض.", "/produits/arbres/", "/palmier-classique.jpeg"],
@@ -98,10 +98,10 @@ const CATEGORY_TEXT = {
   gazon: {
     fr: {
       title: "Gazon naturel | Catégorie produit - Gazon Tunisie",
-      metaDescription: "La catégorie gazon naturel de Gazon Tunisie : gazon en rouleau à 15 ou 9 DT/m² selon la surface, livré partout en Tunisie avec des frais selon votre adresse.",
+      metaDescription: "La catégorie gazon naturel de Gazon Tunisie : gazon en rouleau à 15 ou 9.9 DT/m² selon la surface, livré partout en Tunisie avec des frais selon votre adresse.",
       eyebrow: "Catégorie",
       h1: "Gazon naturel",
-      intro: "Notre catégorie gazon regroupe le gazon naturel en rouleau, vendu 15 DT/m² sous 50 m² et 9 DT/m² à partir de 50 m², partout en Tunisie. Les frais de livraison sont calculés selon votre adresse et communiqués avant confirmation.",
+      intro: "Notre catégorie gazon regroupe le gazon naturel en rouleau, vendu 15 DT/m² sous 50 m² et 9.9 DT/m² à partir de 50 m², partout en Tunisie. Les frais de livraison sont calculés selon votre adresse et communiqués avant confirmation.",
       label: "Gazon",
       relatedH2: "Voir aussi",
       related: [
@@ -113,10 +113,10 @@ const CATEGORY_TEXT = {
     },
     en: {
       title: "Natural Lawn | Product Category - Gazon Tunisie",
-      metaDescription: "Gazon Tunisie's natural lawn category: rolled lawn at 15 or 9 DT/sqm depending on area, delivered across Tunisia with fees quoted by address.",
+      metaDescription: "Gazon Tunisie's natural lawn category: rolled lawn at 15 or 9.9 DT/sqm depending on area, delivered across Tunisia with fees quoted by address.",
       eyebrow: "Category",
       h1: "Natural lawn",
-      intro: "Our lawn category covers natural rolled lawn, sold at 15 DT/sqm under 50 sqm and 9 DT/sqm from 50 sqm, across Tunisia. Delivery fees are calculated for your address and confirmed before you order.",
+      intro: "Our lawn category covers natural rolled lawn, sold at 15 DT/sqm under 50 sqm and 9.9 DT/sqm from 50 sqm, across Tunisia. Delivery fees are calculated for your address and confirmed before you order.",
       label: "Lawn",
       relatedH2: "See also",
       related: [
@@ -128,10 +128,10 @@ const CATEGORY_TEXT = {
     },
     ar: {
       title: "عشب طبيعي | فئة المنتج - Gazon Tunisie",
-      metaDescription: "فئة العشب الطبيعي من Gazon Tunisie: عشب على شكل لفائف بسعر 15 أو 9 دينار/م² حسب المساحة، يُوصَّل في كل تونس بمصاريف حسب عنوانكم.",
+      metaDescription: "فئة العشب الطبيعي من Gazon Tunisie: عشب على شكل لفائف بسعر 15 أو 9.9 دينار/م² حسب المساحة، يُوصَّل في كل تونس بمصاريف حسب عنوانكم.",
       eyebrow: "الفئة",
       h1: "عشب طبيعي",
-      intro: "تضم فئة العشب لدينا العشب الطبيعي على شكل لفائف، يُباع بسعر 15 دينار/م² دون 50 م² و9 دينار/م² ابتداءً من 50 م²، في كل تونس. تُحتسب مصاريف التوصيل حسب عنوانكم وتُبلَّغ قبل تأكيد الطلب.",
+      intro: "تضم فئة العشب لدينا العشب الطبيعي على شكل لفائف، يُباع بسعر 15 دينار/م² دون 50 م² و9.9 دينار/م² ابتداءً من 50 م²، في كل تونس. تُحتسب مصاريف التوصيل حسب عنوانكم وتُبلَّغ قبل تأكيد الطلب.",
       label: "العشب",
       relatedH2: "شاهدوا أيضاً",
       related: [
@@ -196,9 +196,9 @@ function categoryPage(key, basePath, lang) {
   const isGazon = key === "gazon";
   const content = isGazon
     ? {
-        fr: { priceH2: "Prix du gazon naturel", headers: ["Produit", "Tarif", "Livraison"], rows: [["Gazon Paspalum ou américain", "À partir de 9 DT/m² dès 50 m² ; sous 50 m² sur devis", "Selon votre adresse"], ["Pose de gazon", "Sur devis selon le terrain", "Grand Tunis, Nabeul et autres zones"]], ctaH2: "Demandez votre devis de gazon", ctaText: "Envoyez votre ville, votre surface et une photo du terrain sur WhatsApp.", ctaButton: "Commander sur WhatsApp", ctaMessage: "Bonjour Gazon Tunisie, je souhaite un devis pour du gazon naturel. Ma ville et ma surface sont : ", faqH2: "Questions fréquentes sur le gazon", faq: [["Quel est le prix du gazon ?", "Le tarif commence à 9 DT/m² dès 50 m². Pour une surface inférieure, le prix est établi sur devis. La livraison dépend de l’adresse."], ["Où livrez-vous le gazon ?", "Nous organisons la livraison à Grombalia, Nabeul, Hammamet, Grand Tunis et dans les autres régions selon l’adresse et la quantité."], ["Comment commander ?", "Envoyez votre ville, votre surface, le type de gazon souhaité et une photo du terrain par WhatsApp."]] },
-        en: { priceH2: "Natural lawn price", headers: ["Product", "Price", "Delivery"], rows: [["Paspalum or American lawn", "From 9 DT/sqm from 50 sqm; under 50 sqm quoted", "According to your address"], ["Lawn installation", "Quoted according to the land", "Greater Tunis, Nabeul and other areas"]], ctaH2: "Request your lawn quote", ctaText: "Send your city, area and a photo of the land on WhatsApp.", ctaButton: "Order on WhatsApp", ctaMessage: "Hello Gazon Tunisie, I would like a quote for natural lawn. My city and area are: ", faqH2: "Frequently asked questions about lawn", faq: [["What is the lawn price?", "Pricing starts from 9 DT/sqm from 50 sqm. For a smaller area, the price is quoted. Delivery depends on the address."], ["Where do you deliver lawn?", "We arrange delivery to Grombalia, Nabeul, Hammamet, Greater Tunis and other regions according to address and quantity."], ["How do I order?", "Send your city, area, desired lawn type and a photo of the land on WhatsApp."]] },
-        ar: { priceH2: "سعر العشب الطبيعي", headers: ["المنتج", "السعر", "التوصيل"], rows: [["عشب الباسبالوم أو الأمريكي", "ابتداءً من 9 دنانير/م² من 50 م²؛ أقل من 50 م² حسب العرض", "حسب عنوانكم"], ["تركيب العشب", "حسب عرض السعر وطبيعة الأرض", "تونس الكبرى ونابل ومناطق أخرى"]], ctaH2: "اطلبوا عرض سعر العشب", ctaText: "أرسلوا مدينتكم ومساحتكم وصورة الأرض عبر واتساب.", ctaButton: "اطلبوا عبر واتساب", ctaMessage: "مرحباً Gazon Tunisie، أريد عرض سعر لعشب طبيعي. مدينتي ومساحتي: ", faqH2: "أسئلة شائعة حول العشب", faq: [["ما هو سعر العشب؟", "يبدأ السعر من 9 دنانير/م² من 50 م². أما المساحات الأصغر فتُحتسب حسب عرض السعر. يعتمد التوصيل على العنوان."], ["أين توصلون العشب؟", "ننظم التوصيل إلى قرمبالية ونابل والحمامات وتونس الكبرى ومناطق أخرى حسب العنوان والكمية."], ["كيف أطلب؟", "أرسلوا المدينة والمساحة ونوع العشب المطلوب وصورة الأرض عبر واتساب."]] },
+        fr: { priceH2: "Prix du gazon naturel", headers: ["Produit", "Tarif", "Livraison"], rows: [["Gazon Paspalum ou américain", "À partir de 9.9 DT/m² dès 50 m² ; sous 50 m² sur devis", "Selon votre adresse"], ["Pose de gazon", "Sur devis selon le terrain", "Grand Tunis, Nabeul et autres zones"]], ctaH2: "Demandez votre devis de gazon", ctaText: "Envoyez votre ville, votre surface et une photo du terrain sur WhatsApp.", ctaButton: "Commander sur WhatsApp", ctaMessage: "Bonjour Gazon Tunisie, je souhaite un devis pour du gazon naturel. Ma ville et ma surface sont : ", faqH2: "Questions fréquentes sur le gazon", faq: [["Quel est le prix du gazon ?", "Le tarif commence à 9.9 DT/m² dès 50 m². Pour une surface inférieure, le prix est établi sur devis. La livraison dépend de l’adresse."], ["Où livrez-vous le gazon ?", "Nous organisons la livraison à Grombalia, Nabeul, Hammamet, Grand Tunis et dans les autres régions selon l’adresse et la quantité."], ["Comment commander ?", "Envoyez votre ville, votre surface, le type de gazon souhaité et une photo du terrain par WhatsApp."]] },
+        en: { priceH2: "Natural lawn price", headers: ["Product", "Price", "Delivery"], rows: [["Paspalum or American lawn", "From 9.9 DT/sqm from 50 sqm; under 50 sqm quoted", "According to your address"], ["Lawn installation", "Quoted according to the land", "Greater Tunis, Nabeul and other areas"]], ctaH2: "Request your lawn quote", ctaText: "Send your city, area and a photo of the land on WhatsApp.", ctaButton: "Order on WhatsApp", ctaMessage: "Hello Gazon Tunisie, I would like a quote for natural lawn. My city and area are: ", faqH2: "Frequently asked questions about lawn", faq: [["What is the lawn price?", "Pricing starts from 9.9 DT/sqm from 50 sqm. For a smaller area, the price is quoted. Delivery depends on the address."], ["Where do you deliver lawn?", "We arrange delivery to Grombalia, Nabeul, Hammamet, Greater Tunis and other regions according to address and quantity."], ["How do I order?", "Send your city, area, desired lawn type and a photo of the land on WhatsApp."]] },
+        ar: { priceH2: "سعر العشب الطبيعي", headers: ["المنتج", "السعر", "التوصيل"], rows: [["عشب الباسبالوم أو الأمريكي", "ابتداءً من 9.9 دنانير/م² من 50 م²؛ أقل من 50 م² حسب العرض", "حسب عنوانكم"], ["تركيب العشب", "حسب عرض السعر وطبيعة الأرض", "تونس الكبرى ونابل ومناطق أخرى"]], ctaH2: "اطلبوا عرض سعر العشب", ctaText: "أرسلوا مدينتكم ومساحتكم وصورة الأرض عبر واتساب.", ctaButton: "اطلبوا عبر واتساب", ctaMessage: "مرحباً Gazon Tunisie، أريد عرض سعر لعشب طبيعي. مدينتي ومساحتي: ", faqH2: "أسئلة شائعة حول العشب", faq: [["ما هو سعر العشب؟", "يبدأ السعر من 9.9 دنانير/م² من 50 م². أما المساحات الأصغر فتُحتسب حسب عرض السعر. يعتمد التوصيل على العنوان."], ["أين توصلون العشب؟", "ننظم التوصيل إلى قرمبالية ونابل والحمامات وتونس الكبرى ومناطق أخرى حسب العنوان والكمية."], ["كيف أطلب؟", "أرسلوا المدينة والمساحة ونوع العشب المطلوب وصورة الأرض عبر واتساب."]] },
       }[lang]
     : {
         fr: { priceH2: "Prix du palmier décoratif", headers: ["Produit", "Tarif", "Livraison"], rows: [["Palmier décoratif", "500 DT/m", "Selon votre adresse"], ["Plantation de palmier", "Sur devis selon le terrain", "Grand Tunis, Nabeul et autres zones"]], ctaH2: "Demandez le prix de votre palmier", ctaText: "Indiquez la hauteur souhaitée, votre ville et une photo de l’emplacement.", ctaButton: "Demander le prix sur WhatsApp", ctaMessage: "Bonjour Gazon Tunisie, je souhaite connaître le prix d'un palmier décoratif et de sa livraison. Ma ville est : ", faqH2: "Questions fréquentes sur le palmier", faq: [["Quel est le prix du palmier ?", "Le palmier décoratif est proposé à 500 DT/m. La livraison est calculée selon votre adresse."], ["Livrez-vous à Grombalia, Nabeul et Grand Tunis ?", "Oui, la livraison est organisée selon l’adresse, la taille du palmier et les conditions d’accès."], ["Comment demander un prix exact ?", "Envoyez votre ville, la hauteur souhaitée et une photo de l’emplacement par WhatsApp."]] },

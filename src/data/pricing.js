@@ -18,7 +18,7 @@ const GAZON_TYPES = [
 // Seuil (en m²) à partir duquel le tarif dégressif s'applique.
 const GAZON_TIER_THRESHOLD = 50;
 const GAZON_PRICE_BELOW = null; // Sur devis pour une surface < 50 m²
-const GAZON_PRICE_FROM = 9; // DT/m² pour une surface >= 50 m²
+const GAZON_PRICE_FROM = 9.9; // DT/m² pour une surface >= 50 m²
 
 // Packs terre végétale : la terre n'est jamais vendue seule, uniquement
 // adossée à une surface de gazon. Volume = surface x épaisseur.
