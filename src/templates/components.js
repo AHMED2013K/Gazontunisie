@@ -111,8 +111,7 @@ function renderCards({ h2, intro, cards }) {
           .map(
             (card) => `
           <a class="info-card" href="${card.path}">
-            ${card.image ? `<div class="info-card-image"><img src="${card.image}" alt="${card.title}" loading="lazy" decoding="async"${sizeAttrs(card.image)} /></div>` : ""}
-            <div class="info-card-body">
+            ${card.image ? `<div class="info-card-image"><img src="${card.image}" alt="${card.title}" loading="lazy" decoding="async"${sizeAttrs(card.image)} /></div>` : ""}<div class="info-card-body">
               <h3>${card.title}</h3>
               <p>${card.text}</p>
             </div>

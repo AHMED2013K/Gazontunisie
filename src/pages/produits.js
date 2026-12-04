@@ -15,7 +15,8 @@ const HUB_TEXT = {
       ["Gazon Paspalum", "À partir de 9.9 DT/m² dès 50 m². Sous 50 m² : sur devis.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
       ["Gazon américain", "Une solution naturelle à comparer selon votre terrain.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
       ["Palmier", "500 DT/m, sur devis avec prix de livraison.", "/palmier-tunisie/", "/palmier-classique.jpeg"],
-      ["Arbres de décoration", "Strelitzia Augusta dès 250 TND et olivier bonsaï dès 4 000 TND, sur devis.", "/produits/arbres/", "/palmier-classique.jpeg"],
+      ["Strelitzia Augusta", "À partir de 250 TND, selon disponibilité et emplacement.", "/produits/arbres/", null, "strelitzia"],
+      ["Olivier bonsaï", "À partir de 4 000 TND, selon disponibilité et emplacement.", "/produits/arbres/", null, "olivierBonsai"],
     ],
     relatedH2: "Nos pages les plus demandées",
     related: [
@@ -36,7 +37,8 @@ const HUB_TEXT = {
       ["Paspalum lawn", "From 9.9 DT/sqm from 50 sqm. Under 50 sqm: quoted.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
       ["American lawn", "A natural solution to compare according to your land.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
       ["Palm tree", "500 DT/m, quoted with delivery price.", "/palmier-tunisie/", "/palmier-classique.jpeg"],
-      ["Decorative trees", "Strelitzia Augusta from 250 TND and bonsai olive tree from 4,000 TND, quoted.", "/produits/arbres/", "/palmier-classique.jpeg"],
+      ["Strelitzia Augusta", "From 250 TND, subject to availability and location.", "/produits/arbres/", null, "strelitzia"],
+      ["Bonsai olive tree", "From 4,000 TND, subject to availability and location.", "/produits/arbres/", null, "olivierBonsai"],
     ],
     relatedH2: "Our most requested pages",
     related: [
@@ -57,7 +59,8 @@ const HUB_TEXT = {
       ["عشب باسبالوم", "ابتداءً من 9.9 دينار/م² من 50 م². أقل من ذلك: عرض سعر.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
       ["عشب أمريكي", "حل طبيعي تتم مقارنته حسب أرضكم.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
       ["نخلة", "500 دينار/م، مع عرض سعر ومصاريف التوصيل.", "/palmier-tunisie/", "/palmier-classique.jpeg"],
-      ["أشجار زينة", "ستريليتزيا أوغوستا ابتداءً من 250 دينار وزيتون بونساي ابتداءً من 4000 دينار، حسب العرض.", "/produits/arbres/", "/palmier-classique.jpeg"],
+      ["ستريليتزيا أوغوستا", "ابتداءً من 250 دينار، حسب التوفر والموقع.", "/produits/arbres/", null, "strelitzia"],
+      ["زيتون بونساي", "ابتداءً من 4000 دينار، حسب التوفر والموقع.", "/produits/arbres/", null, "olivierBonsai"],
     ],
     relatedH2: "أكثر صفحاتنا طلباً",
     related: [
@@ -79,6 +82,7 @@ function hubPage(lang) {
     eyebrow: t.eyebrow,
     h1: t.h1,
     intro: t.intro,
+    availability: ["paspalum", "americain", "terre", "palmier", "strelitzia", "olivierBonsai"],
     breadcrumb: [{ label: t.label, path: localizedPath("/produits/", lang) }],
     sections: [
       {
@@ -579,6 +583,7 @@ const LIGHT_CATEGORY_TEXT = {
 function lightCategoryPage(key, lang) {
   const t = LIGHT_CATEGORY_TEXT[key][lang];
   const basePath = `/produits/${key}/`;
+  const availability = key === "arbres" ? ["strelitzia", "olivierBonsai"] : undefined;
   return renderContentPage({
     basePath,
     lang,
@@ -587,6 +592,7 @@ function lightCategoryPage(key, lang) {
     eyebrow: t.eyebrow,
     h1: t.h1,
     intro: t.intro,
+    availability,
     heroImage: t.heroImage ? { src: t.heroImage, alt: t.h1 } : undefined,
     breadcrumb: [
       { label: HUB_TEXT[lang].label, path: localizedPath("/produits/", lang) },
