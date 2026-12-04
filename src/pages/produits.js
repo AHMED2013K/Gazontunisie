@@ -13,7 +13,7 @@ const HUB_TEXT = {
     intro: "Gazon Tunisie se concentre sur trois solutions pour vos extérieurs : gazon Paspalum, gazon américain et palmier décoratif. Demandez votre devis sur WhatsApp avec votre surface et votre adresse.",
     cards: [
       ["Gazon Paspalum", "À partir de 9.9 DT/m² dès 50 m². Sous 50 m² : sur devis.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
-      ["Gazon américain", "Une solution naturelle à comparer selon votre terrain.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
+      ["Gazon américain", "À partir de 9.9 DT/m² dès 50 m², au même tarif que le Paspalum.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
       ["Palmier", "500 DT/m, sur devis avec prix de livraison.", "/palmier-tunisie/", "/palmier-classique.jpeg"],
       ["Strelitzia Augusta", "À partir de 250 TND, selon disponibilité et emplacement.", "/produits/arbres/", null, "strelitzia"],
       ["Olivier bonsaï", "À partir de 4 000 TND, selon disponibilité et emplacement.", "/produits/arbres/", null, "olivierBonsai"],
@@ -35,7 +35,7 @@ const HUB_TEXT = {
     intro: "Gazon Tunisie focuses on three outdoor solutions: Paspalum lawn, American lawn and decorative palm trees. Request your WhatsApp quote with your area and address.",
     cards: [
       ["Paspalum lawn", "From 9.9 DT/sqm from 50 sqm. Under 50 sqm: quoted.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
-      ["American lawn", "A natural solution to compare according to your land.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
+      ["American lawn", "From 9.9 DT/sqm from 50 sqm, at the same rate as Paspalum.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
       ["Palm tree", "500 DT/m, quoted with delivery price.", "/palmier-tunisie/", "/palmier-classique.jpeg"],
       ["Strelitzia Augusta", "From 250 TND, subject to availability and location.", "/produits/arbres/", null, "strelitzia"],
       ["Bonsai olive tree", "From 4,000 TND, subject to availability and location.", "/produits/arbres/", null, "olivierBonsai"],
@@ -57,7 +57,7 @@ const HUB_TEXT = {
     intro: "تركز Gazon Tunisie على ثلاثة حلول للمساحات الخارجية: عشب باسبالوم، عشب أمريكي ونخيل زينة. اطلبوا عرض السعر عبر واتساب مع المساحة والعنوان.",
     cards: [
       ["عشب باسبالوم", "ابتداءً من 9.9 دينار/م² من 50 م². أقل من ذلك: عرض سعر.", "/gazon-paspalum/", "/paspalum-04.jpeg"],
-      ["عشب أمريكي", "حل طبيعي تتم مقارنته حسب أرضكم.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
+      ["عشب أمريكي", "ابتداءً من 9.9 دينار/م² من 50 م²، بنفس سعر الباسبالوم.", "/gazon-americain/", "/chantier-americain-after.jpeg"],
       ["نخلة", "500 دينار/م، مع عرض سعر ومصاريف التوصيل.", "/palmier-tunisie/", "/palmier-classique.jpeg"],
       ["ستريليتزيا أوغوستا", "ابتداءً من 250 دينار، حسب التوفر والموقع.", "/produits/arbres/", null, "strelitzia"],
       ["زيتون بونساي", "ابتداءً من 4000 دينار، حسب التوفر والموقع.", "/produits/arbres/", null, "olivierBonsai"],

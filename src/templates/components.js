@@ -132,7 +132,7 @@ function renderAvailability(keys, lang = "fr") {
     const item = SITE.inventory[key];
     if (!item) return "";
     const status = item.available ? statusLabels.available[lang] : statusLabels.out[lang];
-    return `<span class="availability-badge ${item.available ? "is-available" : "is-out-of-stock"}"><strong>${item[lang] || item.fr} : ${status}</strong><small>${dateLabels[lang]} : ${SITE.inventory.lastUpdated}</small></span>`;
+    return `<span class="availability-badge ${item.available ? "is-available" : "is-out-of-stock"}"><strong>${item[lang] || item.fr} : ${status}</strong><small>${dateLabels[lang]} : ${item.lastUpdated || SITE.inventory.lastUpdated}</small></span>`;
   }).join("")}</div>`;
 }
 
