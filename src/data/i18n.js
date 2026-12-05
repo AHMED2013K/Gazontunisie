@@ -3,7 +3,7 @@
 const LANGUAGES = {
   fr: { code: "fr", label: "FR", name: "Français", htmlLang: "fr", dir: "ltr", prefix: "", locale: "fr_TN" },
   en: { code: "en", label: "EN", name: "English", htmlLang: "en", hreflang: "en-TN", dir: "ltr", prefix: "/en", locale: "en_TN" },
-  ar: { code: "ar", label: "AR", name: "العربية", htmlLang: "ar", hreflang: "ar-TN", dir: "rtl", prefix: "/ar", locale: "ar_TN" },
+  ar: { code: "ar", label: "العربية", name: "العربية", htmlLang: "ar", hreflang: "ar-TN", dir: "rtl", prefix: "/ar", locale: "ar_TN" },
 };
 
 const LANGUAGE_LIST = Object.values(LANGUAGES);
