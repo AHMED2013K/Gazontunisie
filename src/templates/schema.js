@@ -34,6 +34,8 @@ function organization() {
       "Strelitzia Augusta en Tunisie",
       "Olivier bonsaï en Tunisie",
       "Approvisionnement de projets paysagers",
+      "Clôtures et grillages en Tunisie",
+      "Gabions et installation de clôtures",
     ],
   };
 }
@@ -89,6 +91,8 @@ function localBusiness({ areaServed } = {}) {
       "Strelitzia Augusta",
       "Olivier bonsaï",
       "Grain de marbre blanc et compost sur devis",
+      "Vente et installation de grillages",
+      "Gabions en Tunisie",
     ],
   };
 }

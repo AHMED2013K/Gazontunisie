@@ -20,6 +20,18 @@ function getNav(lang) {
       ],
     },
     {
+      label: t.nav.fences,
+      path: localizedPath("/clotures-grillages/", lang),
+      children: [
+        { label: t.fencesMenu.simple, path: localizedPath("/clotures-grillages/grillage-simple-torsion/", lang) },
+        { label: t.fencesMenu.double, path: localizedPath("/clotures-grillages/grillage-double-torsion/", lang) },
+        { label: t.fencesMenu.triple, path: localizedPath("/clotures-grillages/grillage-triple-torsion/", lang) },
+        { label: t.fencesMenu.galvanise, path: localizedPath("/clotures-grillages/fil-galvanise/", lang) },
+        { label: t.fencesMenu.barbele, path: localizedPath("/clotures-grillages/fil-barbele/", lang) },
+        { label: t.fencesMenu.gabions, path: localizedPath("/clotures-grillages/gabions/", lang) },
+      ],
+    },
+    {
       label: t.nav.services,
       path: localizedPath("/services/", lang),
       children: [
@@ -118,6 +130,7 @@ function renderFooter(lang) {
             <li><a href="${localizedPath("/palmier-tunisie/", lang)}">${f.palmierLink}</a></li>
             <li><a href="${localizedPath("/produits/strelitzia-augusta/", lang)}">${f.strelitziaLink}</a></li>
             <li><a href="${localizedPath("/produits/olivier-bonsai/", lang)}">${f.olivierLink}</a></li>
+            <li><a href="${localizedPath("/clotures-grillages/", lang)}">${f.cloturesLink}</a></li>
           </ul>
         </div>
 

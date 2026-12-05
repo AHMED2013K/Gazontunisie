@@ -86,6 +86,13 @@ function buildLlmsTxt() {
 - Fiche Strelitzia Augusta : ${SITE.domain}/produits/strelitzia-augusta/
 - Fiche Olivier bonsaï : ${SITE.domain}/produits/olivier-bonsai/
 - Grain de marbre blanc et compost : disponibles uniquement avec un chantier, sur devis, via ${SITE.domain}/produits/
+- Clôtures, grillages et gabions : ${SITE.domain}/clotures-grillages/
+- Grillage simple torsion : ${SITE.domain}/clotures-grillages/grillage-simple-torsion/
+- Grillage double torsion : ${SITE.domain}/clotures-grillages/grillage-double-torsion/
+- Grillage triple torsion : ${SITE.domain}/clotures-grillages/grillage-triple-torsion/
+- Fil galvanisé : ${SITE.domain}/clotures-grillages/fil-galvanise/
+- Fil barbelé : ${SITE.domain}/clotures-grillages/fil-barbele/
+- Gabions : ${SITE.domain}/clotures-grillages/gabions/
 
 ## Zones prioritaires
 
@@ -208,6 +215,7 @@ function buildForLanguage(lang) {
   require("../src/pages/gazon-cluster").build(registerPage, lang);
   require("../src/pages/palmier-cluster").build(registerPage, lang);
   require("../src/pages/produits").build(registerPage, lang);
+  require("../src/pages/clotures-grillages").build(registerPage, lang);
   require("../src/pages/terre-vegetale").build(registerPage, lang);
   require("../src/pages/services").build(registerPage, lang);
   require("../src/pages/livraison").build(registerPage, lang);

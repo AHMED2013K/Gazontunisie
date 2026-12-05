@@ -1862,6 +1862,14 @@ h1, h2, h3, h4 { font-family: Manrope, Inter, sans-serif; color: var(--v3-deep);
 .premium-product-copy p { max-width: 320px; margin: 0; color: #64736a; font-size: 0.92rem; line-height: 1.6; }
 .premium-product-copy b { position: absolute; right: 24px; bottom: 24px; color: #174d32; font-size: 1.4rem; }
 
+.premium-fences { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(260px, .85fr); gap: 30px; align-items: stretch; margin-top: 110px; padding: clamp(30px, 5vw, 62px); border-radius: 24px; background: #e9e5d9; }
+.premium-fences-copy { max-width: 700px; }
+.premium-fences-copy h2 { margin: 0 0 16px; color: #202923; font-size: clamp(2.2rem, 4vw, 4.7rem); line-height: .98; letter-spacing: -.06em; }
+.premium-fences-copy p { max-width: 620px; margin: 0 0 28px; color: #64736a; line-height: 1.7; }
+.premium-fences-mark { display: grid; place-content: center; gap: 4px; min-height: 240px; border: 1px solid rgba(23,77,50,.16); border-radius: 18px; background: linear-gradient(145deg, #174d32, #2e7d4f); color: #fff; text-align: center; }
+.premium-fences-mark span { font-size: clamp(1.5rem, 4vw, 3.2rem); font-weight: 800; letter-spacing: -.06em; }
+.premium-fences-mark strong { color: #b9d638; font-size: 2.5rem; line-height: .8; }
+
 .premium-story { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: clamp(28px, 7vw, 100px); align-items: center; padding-top: 170px; }
 .premium-story-image { position: relative; min-height: 550px; overflow: hidden; border-radius: 24px; background: #174d32; }
 .premium-story-image img { width: 100%; height: 100%; min-height: 550px; object-fit: cover; }
@@ -1934,6 +1942,8 @@ h1, h2, h3, h4 { font-family: Manrope, Inter, sans-serif; color: var(--v3-deep);
   .premium-product-card:last-child { grid-column: auto; }
   .premium-product-image { height: 230px; }
   .premium-story { padding-top: 88px; }
+  .premium-fences { grid-template-columns: 1fr; margin-top: 78px; padding: 30px 22px; }
+  .premium-fences-mark { min-height: 180px; }
   .premium-story-image, .premium-story-image img { min-height: 300px; }
   .premium-process-grid { grid-template-columns: 1fr 1fr; }
   .premium-step { min-height: 170px; padding: 20px 14px 20px 0; border-bottom: 1px solid rgba(23,77,50,.18); }

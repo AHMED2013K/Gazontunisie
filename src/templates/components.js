@@ -101,9 +101,9 @@ function renderImageText({ h2, paragraphs, image, reverse, cta }) {
     </section>`;
 }
 
-function renderCards({ h2, intro, cards }) {
+function renderCards({ h2, intro, cards, id }) {
   return `
-    <section class="content-block">
+    <section class="content-block"${id ? ` id="${id}"` : ""}>
       ${h2 ? `<h2>${h2}</h2>` : ""}
       ${intro ? `<p>${intro}</p>` : ""}
       <div class="card-grid">
