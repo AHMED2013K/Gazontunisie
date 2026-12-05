@@ -40,6 +40,12 @@ function mainPage(lang) {
   return renderContentPage({
     basePath: "/clotures-grillages/", lang, title: t.title, metaDescription: t.meta, eyebrow: t.eyebrow, h1: t.h1, intro: t.intro,
     breadcrumb: [{ label: t.label, path: localizedPath("/clotures-grillages/", lang) }],
+    service: {
+      name: lang === "fr" ? "Vente et installation de grillages, clôtures et gabions" : lang === "en" ? "Fencing, wire mesh and gabion supply and installation" : "بيع وتركيب السياج والشبك والغابيون",
+      description: t.meta,
+      path: localizedPath("/clotures-grillages/", lang),
+      areaServed: ["Grand Tunis", "Nabeul", "Tunisie"],
+    },
     sections: [
       { type: "cta", heading: t.cta, text: t.intro, buttonLabel: t.cta, whatsappMessage: t.whatsapp, secondary: { label: t.discover, path: `#categories` } },
       { type: "cards", id: "categories", h2: t.productsH2, cards: productCards(lang) },
@@ -47,6 +53,11 @@ function mainPage(lang) {
       { type: "list", h2: lang === "fr" ? "Comment se déroule votre projet ?" : lang === "en" ? "How does your project work?" : "كيف يتم إنجاز مشروعكم؟", items: t.steps, ordered: true },
       { type: "table", h2: t.priceH2, headers: lang === "fr" ? ["Indication", "Conditions"] : lang === "en" ? ["Indication", "Conditions"] : ["المؤشر", "الشروط"], rows: [[lang === "fr" ? "À partir de 30 à 45 DT/ml" : lang === "en" ? "From 30 to 45 DT/ml" : "ابتداءً من 30 إلى 45 ديناراً/م", t.priceText]] },
       { type: "cta", ...cta(lang) },
+      { type: "related", h2: t.relatedH2, links: [
+        { label: lang === "fr" ? "Grand Tunis" : lang === "en" ? "Greater Tunis" : "تونس الكبرى", path: localizedPath("/livraison/grand-tunis/", lang), description: lang === "fr" ? "Demander une étude selon votre terrain" : lang === "en" ? "Request a project assessment" : "اطلبوا دراسة حسب أرضكم" },
+        { label: lang === "fr" ? "Nabeul et Grombalia" : lang === "en" ? "Nabeul and Grombalia" : "نابل وقرمبالية", path: localizedPath("/livraison/nabeul/", lang), description: lang === "fr" ? "Notre base et nos zones proches" : lang === "en" ? "Our base and nearby areas" : "قاعدتنا والمناطق القريبة" },
+        { label: lang === "fr" ? "Contact WhatsApp" : lang === "en" ? "WhatsApp contact" : "التواصل عبر واتساب", path: localizedPath("/contact/", lang), description: lang === "fr" ? "Envoyer longueur, ville et photo" : lang === "en" ? "Send length, city and photo" : "أرسلوا الطول والمدينة والصورة" },
+      ] },
       { type: "faq", h2: t.faqH2, items: t.faq.map(([q, a]) => ({ q, a })) },
     ],
   });

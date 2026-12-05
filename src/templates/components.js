@@ -69,8 +69,7 @@ function renderRelated({ h2, links }) {
   return `
     <section class="content-block related-links">
       <h2>${h2 || "Pages liées"}</h2>
-      <div class="related-grid">
-        ${links
+      <div class="related-grid">${links
           .map(
             (link) => `
           <a class="related-card" href="${link.path}">
