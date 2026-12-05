@@ -77,7 +77,7 @@ const UI = {
     hoursLabel: "Every day, 8am - 7pm",
   },
   ar: {
-    nav: { home: "الرئيسية", products: "منتجاتنا", fences: "السياج والشبك", services: "خدماتنا", delivery: "التوصيل", blog: "المدونة", why: "لماذا نحن", contact: "اتصل بنا" },
+    nav: { home: "الرئيسية", products: "منتجاتنا", fences: "تسييج الأراضي والشبك", services: "خدماتنا", delivery: "التوصيل", blog: "المدونة", why: "لماذا نحن", contact: "اتصل بنا" },
     fencesMenu: { simple: "شبك ملتوي بسيط", double: "شبك ملتوي مزدوج", triple: "شبك ملتوي ثلاثي", galvanise: "سلك مجلفن", barbele: "سلك شائك", gabions: "الغابيون" },
     productsMenu: { gazon: "عشب أمريكي وباسبالوم", palmiers: "نخلة", strelitzia: "ستريليتزيا أوغوستا", olivier: "زيتون بونساي", all: "المنتجات" },
     servicesMenu: { poseGazon: "تركيب العشب", plantationPalmier: "غرس النخيل", all: "كل خدماتنا" },
@@ -91,7 +91,7 @@ const UI = {
       palmierLink: "نخيل زينة تونس",
       strelitziaLink: "ستريليتزيا أوغوستا",
       olivierLink: "زيتون بونساي",
-      cloturesLink: "السياج والشبك",
+      cloturesLink: "تسييج الأراضي والشبك",
       plantesLink: "نباتات داخلية",
       engraisLink: "أسمدة",
       servicesLink: "خدماتنا",

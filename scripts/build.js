@@ -112,6 +112,10 @@ function buildLlmsTxt() {
 ## Demandes professionnelles et en quantité
 
 Gazon Tunisie étudie les demandes de particuliers, paysagistes et projets professionnels. Pour obtenir une réponse exploitable, préciser le produit, la quantité, la ville, la date souhaitée et joindre une photo ou un plan du chantier. Les prix de livraison, pose, compost et grain de marbre blanc sont confirmés sur devis selon le projet.
+
+## Arabic search terms
+
+For Arabic-speaking visitors, the fencing activity covers تسييج الأراضي، سياج الأراضي الفلاحية، شبك الأراضي، شبك حديدي، سياج حدائق، تركيب السياج، سلك مجلفن، سلك شائك and غابيون. The exact product, quantity, location and installation conditions are confirmed by WhatsApp.
 `;
   writeRootFile("llms.txt", content);
 }
