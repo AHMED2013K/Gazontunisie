@@ -2829,6 +2829,48 @@ body.rtl .footer-credits {
   }
 }
 
+/* Mobile final pass for text-only pages (products, fencing categories and FAQs). */
+@media (max-width: 760px) {
+  .page-hero {
+    grid-template-columns: minmax(0, 1fr) !important;
+    min-width: 0;
+  }
+
+  .page-hero-content,
+  .page-hero-media,
+  .content-block,
+  .content-cta,
+  .content-cta > div,
+  .content-cta-actions {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .page-hero h1,
+  .page-hero .hero-copy,
+  .page-hero .eyebrow {
+    width: auto;
+    max-width: 100%;
+  }
+
+  .page-hero-actions,
+  .page-hero-actions .pill-button,
+  .content-cta-actions,
+  .content-cta-actions .pill-button {
+    width: 100%;
+  }
+
+  .content-cta-actions,
+  .page-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .content-table {
+    min-width: 0;
+  }
+}
+
 /* Les ancres internes (#devis...) ne doivent pas atterrir sous l'en-tete
    collant, sinon le titre vise reste cache sur telephone. */
 [id] {
