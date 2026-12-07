@@ -735,13 +735,22 @@ function comparisonPage(kind, lang) {
   const t = T[lang][kind];
   const basePath = kind === "difference" ? "/difference-paspalum-gazon-americain/" : `/gazon-${kind}/`;
   const heroImage = kind === "paspalum" ? "/paspalum-02.jpeg" : kind === "americain" ? "/chantier-americain-after.jpeg" : "/paspalum-03.jpeg";
+  const product = kind === "difference" ? undefined : {
+    key: `gazon-${kind}`,
+    name: t.eyebrow,
+    price: SITE.products.gazon.priceFrom,
+    currency: SITE.products.gazon.currency,
+    unit: SITE.products.gazon.unit,
+    description: `${t.intro} ${t.price}`,
+    image: heroImage,
+  };
   const faqTitle = lang === "en" ? "Frequently asked questions" : lang === "ar" ? "أسئلة شائعة" : "Questions fréquentes";
   const faq = lang === "en"
     ? [{ q: "What is the exact price in Tunisia?", a: t.price }, { q: "Is delivery free?", a: "No. Delivery is quoted according to the address, quantity and access conditions." }, { q: "How can I request the exact price?", a: "Send your city, area and lawn type on WhatsApp, starting with Hello Gazon Tunisie." }]
     : lang === "ar"
       ? [{ q: "ما هو السعر الدقيق في تونس؟", a: t.price }, { q: "هل التوصيل مجاني؟", a: "لا. يتم احتساب التوصيل حسب العنوان والكمية وظروف الوصول." }, { q: "كيف أطلب السعر الدقيق؟", a: "أرسلوا المدينة والمساحة ونوع العشب عبر واتساب، وابدؤوا الرسالة بعبارة مرحباً Gazon Tunisie." }]
       : [{ q: "Quel est le prix exact en Tunisie ?", a: t.price }, { q: "La livraison est-elle gratuite ?", a: "Non. La livraison est sur devis selon l’adresse, la quantité et les conditions d’accès." }, { q: "Comment demander le prix exact ?", a: "Envoyez votre ville, votre surface et le type de gazon sur WhatsApp en commençant par Bonjour Gazon Tunisie." }];
-  return renderContentPage({ basePath, lang, title: t.title, metaDescription: `${t.intro} ${t.price}`, eyebrow: t.eyebrow, h1: t.h1, intro: t.intro, heroImage: { src: heroImage, alt: t.h1 }, breadcrumb: [{ label: t.eyebrow, path: localizedPath(basePath, lang) }], sections: [{ type: "text", h2: t.h2, paragraphs: [t.body, t.price] }, { type: "cta", ...gazonCta(lang) }, { type: "faq", h2: faqTitle, items: faq }] });
+  return renderContentPage({ basePath, lang, title: t.title, metaDescription: `${t.intro} ${t.price}`, eyebrow: t.eyebrow, h1: t.h1, intro: t.intro, heroImage: { src: heroImage, alt: t.h1 }, product, breadcrumb: [{ label: t.eyebrow, path: localizedPath(basePath, lang) }], sections: [{ type: "text", h2: t.h2, paragraphs: [t.body, t.price] }, { type: "cta", ...gazonCta(lang) }, { type: "faq", h2: faqTitle, items: faq }] });
 }
 
 function cityGazonPage(city, lang) {
